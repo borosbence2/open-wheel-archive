@@ -36,6 +36,19 @@ npm run assets -- [car-id ...]    # raw/ → public/cars/<car>/model.glb (meshop
 node tools/contact-sheet.ts out.png <uid-prefix> ...   # thumbnails for curation
 ```
 
+Growing the roster from the catalogue:
+
+```sh
+node tools/wiki-cars.ts                                  # every F1 car article with an infobox → research/wiki-f1-cars.json
+node tools/sketchfab-catalog.ts --extra research/wiki-f1-cars.json   # search Sketchfab for each car, merged into the catalogue
+node tools/match-cars.ts                                 # models ↔ cars, ranked candidates → research/car-matches.json
+node tools/extend-roster.ts                              # review.json decisions → src/data/roster-extra.json + picks
+npm run cardata && node tools/apply-picks.ts && npm run download && npm run assets
+```
+
+Curated cars live in `src/data/roster.ts` with hand-written blurbs; generated ones in
+`src/data/roster-extra.json` get a summary built from their infobox.
+
 `npm run download` needs your Sketchfab API token (sketchfab.com → Settings → Password & API),
 either in the `SKETCHFAB_API_TOKEN` environment variable or in `~/.sketchfab-token`.
 

@@ -3,8 +3,8 @@
 Generated 2026-12-08 by `npm run catalog`. Full data: [research/catalog/sketchfab.json](catalog/sketchfab.json).
 A flag is a reason to look closer, not proof. A clean record is not proof of provenance either (RESEARCH.md §1.1).
 
-- Unique models seen: **1912**; classified as whole F1 cars: **1324**; downloadable: **654**.
-- Downloadable cars without any flag except NC: **290**.
+- Unique models seen: **2183**; classified as whole F1 cars: **1365**; downloadable: **673**.
+- Downloadable cars without any flag except NC: **298**.
 - Cars sharing an identical face count with another uploader's model: **107** (66 with a different licence).
 
 ## By decade (whole cars)
@@ -12,21 +12,21 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | Decade | Cars | Downloadable | Downloadable, unflagged |
 |---|---|---|---|
 | 1950s | 20 | 6 | 5 |
-| 1960s | 24 | 16 | 10 |
-| 1970s | 46 | 23 | 8 |
+| 1960s | 27 | 17 | 10 |
+| 1970s | 48 | 24 | 9 |
 | 1980s | 62 | 25 | 10 |
-| 1990s | 53 | 33 | 11 |
-| 2000s | 103 | 68 | 14 |
-| 2010s | 170 | 84 | 12 |
-| 2020s | 286 | 151 | 42 |
-| unknown | 560 | 248 | 178 |
+| 1990s | 57 | 36 | 13 |
+| 2000s | 104 | 69 | 14 |
+| 2010s | 173 | 87 | 12 |
+| 2020s | 287 | 151 | 42 |
+| unknown | 587 | 258 | 183 |
 
 ## By licence (downloadable cars)
 
 | Licence | Count |
 |---|---|
-| CC Attribution | 561 |
-| CC Attribution-NonCommercial-ShareAlike | 68 |
+| CC Attribution | 578 |
+| CC Attribution-NonCommercial-ShareAlike | 70 |
 | CC Attribution-NonCommercial | 13 |
 | CC Attribution-NonCommercial-NoDerivs | 6 |
 | Free Standard | 5 |
@@ -36,26 +36,34 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Account | Cars |
 |---|---|
-| Tyler_Dave | 157 |
-| excalibur | 59 |
+| Tyler_Dave | 163 |
+| excalibur | 60 |
 | abuhossain844 | 52 |
 | giobiancoFB | 45 |
-| SidewalkNZ | 39 |
+| SidewalkNZ | 41 |
+| outpiston | 30 |
 | heynic | 29 |
-| outpiston | 28 |
 | formulaspeed1 | 26 |
 | ctdp | 21 |
 | MattDoesBlender | 20 |
-| P212 | 15 |
+| P212 | 16 |
 | sarvesh903 | 15 |
 
-## Roster coverage
+## Roster coverage (curated cars)
+
+Generated roster entries are matched by tools/match-cars.ts instead; see research/car-matches.json.
 
 ### Alfa Romeo 158 "Alfetta" (1950): 1 models, 0 downloadable
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [Alfa Romeo GP Tipo 158 "Alfetta"](https://sketchfab.com/3d-models/none-43c889490f4f445ea0ff58613b96e101) | Stefania.Mantovani | view-only |  | 484,776 | — | 0 |  |
+
+### Ferrari 375 F1 (1951): 1 models, 1 downloadable
+
+| Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
+|---|---|---|---|---|---|---|---|
+| [1951 ferrari 375 f1](https://sketchfab.com/3d-models/none-9e1843d31ad54733af8e2e42bb8b7e9d) | amogusstrikesback2 | CC Attribution | ✓ | 35,245 | 2.4 | 22 |  |
 
 ### Mercedes-Benz W196 (1954): 9 models, 4 downloadable
 
@@ -88,13 +96,27 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [1986 BMW M635CSi](https://sketchfab.com/3d-models/none-61d93770624847f08c940e16cf646eeb) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 190,626 | 8.8 | 48 | rip-keyword, non-commercial, volume-uploader:28 |
+| [1986 BMW M635CSi](https://sketchfab.com/3d-models/none-61d93770624847f08c940e16cf646eeb) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 190,626 | 8.8 | 48 | rip-keyword, non-commercial, volume-uploader:30 |
 
 ### Lotus 25 (1962): 1 models, 0 downloadable
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [Lotus 33 F1 - Minecraft](https://sketchfab.com/3d-models/none-2dc54b86683748cfbbe3616c6b035c27) | ashminggu | view-only |  | 22,176 | — | 9 |  |
+
+### BRM P261 (1964): 1 models, 0 downloadable
+
+| Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
+|---|---|---|---|---|---|---|---|
+| [BRM P261 Racing Car Model](https://sketchfab.com/3d-models/none-467feb32cebd4d139173cd595a0a6b31) | GenusDigitise | view-only |  | 1,004,497 | 76.5 | 9 |  |
+
+### Honda RA272 (1965): 3 models, 1 downloadable
+
+| Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
+|---|---|---|---|---|---|---|---|
+| [HONDA RA272 Formula 1 Car 1965](https://sketchfab.com/3d-models/none-45aaa9774fd34af197b90c1f2c9ef577) | Eccemania | Editorial |  | 1,319,590 | 54.3 | 44 |  |
+| [1965 Honda RA272](https://sketchfab.com/3d-models/none-cbff45067f8c44e2b71f8ca7e4036d3c) | Tyler_Dave | CC Attribution | ✓ | 83,544 | 7.7 | 30 | volume-uploader:163 |
+| [Honda RA272 F1 - Minecraft](https://sketchfab.com/3d-models/none-beb76f16183240dfbca00f9b6a8c92f1) | ashminggu | view-only |  | 21,264 | — | 15 |  |
 
 ### Lotus 49 (1967): 14 models, 8 downloadable
 
@@ -103,8 +125,8 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | [Formula 1 // Lotus 49c](https://sketchfab.com/3d-models/none-d08e707e8d4442469f3bfacd5d5d3441) | dark_igorek | CC Attribution | ✓ | 299,622 | 59.7 | 405 |  |
 | [Lotus 49c F1 / www.vecarz.com](https://sketchfab.com/3d-models/none-31b725559f9b478fa891acce8ac39fcd) | heynic | CC Attribution | ✓ | 299,600 | 63.8 | 206 | watermark-site, dup-mesh:VTX_car|ChoochooLi-sketchfab, dup-mesh-licence-mismatch, volume-uploader:29 |
 | [Lotus 49 - Description](https://sketchfab.com/3d-models/none-6b3adbb015494ce59a75f5a005c338a5) | Outlaw_Games | CC Attribution-NonCommercial | ✓ | 1,775,871 | 58.8 | 143 | non-commercial |
-| [Lotus 49C Formula One](https://sketchfab.com/3d-models/none-cccf221d1f3d4f0eaf9ed0d469b7fde3) | VTX_car | CC Attribution-NonCommercial-ShareAlike | ✓ | 299,600 | 62.0 | 56 | non-commercial, dup-mesh:ChoochooLi-sketchfab|heynic, dup-mesh-licence-mismatch |
-| [Lotus 49c F1 Car](https://sketchfab.com/3d-models/none-60828a46f0f24405bf038fb189f027ab) | ChoochooLi-sketchfab | CC Attribution | ✓ | 299,600 | 42.1 | 50 | dup-mesh:VTX_car|heynic, dup-mesh-licence-mismatch |
+| [Lotus 49C Formula One](https://sketchfab.com/3d-models/none-cccf221d1f3d4f0eaf9ed0d469b7fde3) | VTX_car | CC Attribution-NonCommercial-ShareAlike | ✓ | 299,600 | 62.0 | 56 | non-commercial, dup-mesh:heynic|ChoochooLi-sketchfab, dup-mesh-licence-mismatch |
+| [Lotus 49c F1 Car](https://sketchfab.com/3d-models/none-60828a46f0f24405bf038fb189f027ab) | ChoochooLi-sketchfab | CC Attribution | ✓ | 299,600 | 42.1 | 50 | dup-mesh:heynic|VTX_car, dup-mesh-licence-mismatch |
 | [Lotus 49 - Formula 1 [Minecraft]](https://sketchfab.com/3d-models/none-6f9405d010834866a1ec0e281030c40b) | ashminggu | Editorial |  | 21,636 | 3.5 | 36 |  |
 | [Lotus 49](https://sketchfab.com/3d-models/none-9146a7f36cc140f2b9805965ccaade51) | niev | CC Attribution | ✓ | 1,775,893 | 58.8 | 35 |  |
 | [Classic F1 Lotus Type 49](https://sketchfab.com/3d-models/none-41795cf828af43b48a538f6ab8033050) | polysnap | view-only |  | 1,096,826 | — | 34 |  |
@@ -116,8 +138,15 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [AC - lotus 72d](https://sketchfab.com/3d-models/none-d86eefa3734e4653a7cfd851292e3796) | NodeStar | Free Standard | ✓ | 149,602 | 12.2 | 152 | rip-keyword |
-| [1972 Lotus 72D](https://sketchfab.com/3d-models/none-3b1fafbc153746aebad4a245f4acdd52) | Tyler_Dave | CC Attribution | ✓ | 32,995 | 3.4 | 64 | volume-uploader:157 |
+| [1972 Lotus 72D](https://sketchfab.com/3d-models/none-3b1fafbc153746aebad4a245f4acdd52) | Tyler_Dave | CC Attribution | ✓ | 32,995 | 3.4 | 64 | volume-uploader:163 |
 | [Lotus 72D](https://sketchfab.com/3d-models/none-ae53576c96164decb3d824a2e632b4bc) | Sergio.L | view-only |  | 552,934 | — | 38 |  |
+
+### McLaren M23 (1974): 2 models, 1 downloadable
+
+| Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
+|---|---|---|---|---|---|---|---|
+| [McLaren M23 James Hunt (1977)](https://sketchfab.com/3d-models/none-8511275840d6471fa4643eaf114f8591) | RG14 | CC Attribution | ✓ | 259,252 | 7.5 | 21 |  |
+| [McLaren M23-4 Emerson Fittipaldi](https://sketchfab.com/3d-models/none-84d1206ccc004631a6b20c018d9e3a45) | JavierVRT | Editorial |  | 1,388,846 | 64.2 | 11 |  |
 
 ### Tyrrell P34 (1976): 10 models, 6 downloadable
 
@@ -138,13 +167,13 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [Ferrari 312T 1976 / www.vecarz.com](https://sketchfab.com/3d-models/none-bc4c31fdb0d0437186c39065ec04c9a5) | heynic | CC Attribution-NonCommercial-ShareAlike | ✓ | 74,387 | 19.9 | 66 | watermark-site, non-commercial, dup-mesh:Tyler_Dave|escuderiatelmex|F5Fury, dup-mesh-licence-mismatch, volume-uploader:29 |
-| [1976 Ferrari 312T](https://sketchfab.com/3d-models/none-b82c13cee0d24966ae66d0324ac12054) | Tyler_Dave | CC Attribution | ✓ | 74,387 | 5.5 | 36 | dup-mesh:heynic|escuderiatelmex|F5Fury, dup-mesh-licence-mismatch, volume-uploader:157 |
+| [Ferrari 312T 1976 / www.vecarz.com](https://sketchfab.com/3d-models/none-bc4c31fdb0d0437186c39065ec04c9a5) | heynic | CC Attribution-NonCommercial-ShareAlike | ✓ | 74,387 | 19.9 | 66 | watermark-site, non-commercial, dup-mesh:F5Fury|Tyler_Dave|escuderiatelmex, dup-mesh-licence-mismatch, volume-uploader:29 |
+| [1976 Ferrari 312T](https://sketchfab.com/3d-models/none-b82c13cee0d24966ae66d0324ac12054) | Tyler_Dave | CC Attribution | ✓ | 74,387 | 5.5 | 36 | dup-mesh:F5Fury|heynic|escuderiatelmex, dup-mesh-licence-mismatch, volume-uploader:163 |
 | [Ferrari 312T 1975 PS1](https://sketchfab.com/3d-models/none-0705acbbac2e4b4e9572bef7f2047f8a) | Tomas_Dvorak | view-only |  | 995 | — | 7 |  |
-| [1975 Ferrari 312T](https://sketchfab.com/3d-models/none-9c2abcc01d0c4f69bc7f114fbabaad83) | F5Fury | CC Attribution | ✓ | 74,387 | 7.1 | 3 | dup-mesh:Tyler_Dave|heynic|escuderiatelmex, dup-mesh-licence-mismatch |
+| [1975 Ferrari 312T](https://sketchfab.com/3d-models/none-9c2abcc01d0c4f69bc7f114fbabaad83) | F5Fury | CC Attribution | ✓ | 74,387 | 7.1 | 3 | dup-mesh:heynic|Tyler_Dave|escuderiatelmex, dup-mesh-licence-mismatch |
 | [1975 Ferrari 312T](https://sketchfab.com/3d-models/none-5802dcc8b3eb45b49a35ee1e8118110f) | Serzuds | CC Attribution | ✓ | 681,639 | 20.1 | 1 |  |
 
-### Lotus 79 (1978): 3 models, 2 downloadable
+### Lotus 78 (1977): 3 models, 2 downloadable
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
@@ -156,7 +185,7 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [1978 Brabham BT46B](https://sketchfab.com/3d-models/none-18e99a321aca4670a56659b498a2236d) | Tyler_Dave | CC Attribution | ✓ | 126,425 | 15.8 | 22 | dup-mesh:Qwertyazzertyx|Qwertyazzertyx, volume-uploader:157 |
+| [1978 Brabham BT46B](https://sketchfab.com/3d-models/none-18e99a321aca4670a56659b498a2236d) | Tyler_Dave | CC Attribution | ✓ | 126,425 | 15.8 | 22 | dup-mesh:Qwertyazzertyx|Qwertyazzertyx, volume-uploader:163 |
 | [Brabham BT46b texture attempt 2](https://sketchfab.com/3d-models/none-5599c208b2834a7696001b53be6aa4cb) | Qwertyazzertyx | CC Attribution | ✓ | 126,425 | 16.9 | 17 | dup-mesh:Tyler_Dave|Qwertyazzertyx |
 | [Brabham BT46 Formula 1 Racing Car Ready ti Print](https://sketchfab.com/3d-models/none-701c36645bf24e63bd85beeb502b9359) | simed | Standard |  | 511,571 | 14.8 | 16 |  |
 | [Brabham BT46B (in blender it had textures, wtf)](https://sketchfab.com/3d-models/none-05a00632f18646d09d1eb95914869f71) | Qwertyazzertyx | CC Attribution | ✓ | 126,425 | 15.7 | 3 | dup-mesh:Tyler_Dave|Qwertyazzertyx |
@@ -171,10 +200,10 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | [[LOW POLY] McLaren MP4/4 1988](https://sketchfab.com/3d-models/none-47fbe7fcf8b045b8baca5e2cbc2457a8) | debastiani89 | view-only |  | 40,530 | — | 50 |  |
 | [McLaren Mp4/4](https://sketchfab.com/3d-models/none-3a2aaed5d87b4d59878487d326dd199d) | operario | Standard |  | 221,395 | 241.8 | 48 |  |
 | [Ayrton Senna F1 McLaren-Honda MP4/4](https://sketchfab.com/3d-models/none-27e1406278ba4293b065b6220ef4eb93) | Flamestroke | Editorial |  | 140,535 | 9.4 | 39 |  |
-| [1988 Mclaren MP4/4](https://sketchfab.com/3d-models/none-4473b9dc02be4e69be67bb25269ad8cb) | Tyler_Dave | CC Attribution | ✓ | 1,704,262 | 89.8 | 37 | dup-mesh:gustavoaguilerasoto, dup-mesh-licence-mismatch, volume-uploader:157 |
-| [1983 Mclaren MP4/1](https://sketchfab.com/3d-models/none-f277a80464364931be6ae4ac0b52c311) | Tyler_Dave | CC Attribution | ✓ | 129,913 | 12.0 | 35 | volume-uploader:157 |
-| [2008 Mclaren MP4/23](https://sketchfab.com/3d-models/none-bf1096b47dab4cefaedb46006125670e) | Tyler_Dave | CC Attribution | ✓ | 125,327 | 27.0 | 33 | volume-uploader:157 |
-| [2011 McLaren MP4-26](https://sketchfab.com/3d-models/none-90c7cc319392442c97beb5b968657476) | Tyler_Dave | CC Attribution | ✓ | 45,237 | 7.4 | 33 | volume-uploader:157 |
+| [1988 Mclaren MP4/4](https://sketchfab.com/3d-models/none-4473b9dc02be4e69be67bb25269ad8cb) | Tyler_Dave | CC Attribution | ✓ | 1,704,262 | 89.8 | 37 | dup-mesh:gustavoaguilerasoto, dup-mesh-licence-mismatch, volume-uploader:163 |
+| [1983 Mclaren MP4/1](https://sketchfab.com/3d-models/none-f277a80464364931be6ae4ac0b52c311) | Tyler_Dave | CC Attribution | ✓ | 129,913 | 12.0 | 35 | volume-uploader:163 |
+| [2008 Mclaren MP4/23](https://sketchfab.com/3d-models/none-bf1096b47dab4cefaedb46006125670e) | Tyler_Dave | CC Attribution | ✓ | 125,327 | 27.0 | 33 | volume-uploader:163 |
+| [2011 McLaren MP4-26](https://sketchfab.com/3d-models/none-90c7cc319392442c97beb5b968657476) | Tyler_Dave | CC Attribution | ✓ | 45,237 | 7.4 | 33 | volume-uploader:163 |
 
 ### Williams FW14B (1992): 9 models, 3 downloadable
 
@@ -182,7 +211,7 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 |---|---|---|---|---|---|---|---|
 | [Mansell give Senna a lift Silverstone'91](https://sketchfab.com/3d-models/none-c8b69174b10147cb8208acbc79702c42) | giobiancoFB | view-only |  | 2,215,421 | 271.1 | 37 | volume-uploader:45 |
 | [Williams_FW14_1991 Chor-Q toystyle](https://sketchfab.com/3d-models/none-33410bf12d0d49d48b574da5cde09482) | giobiancoFB | view-only |  | 2,034,988 | 177.2 | 36 | volume-uploader:45 |
-| [1992 Williams FW14](https://sketchfab.com/3d-models/none-3f5bce9286154ac38f2010ea931a9fb2) | Tyler_Dave | CC Attribution | ✓ | 56,835 | 9.6 | 29 | dup-mesh:jordansingh2008, volume-uploader:157 |
+| [1992 Williams FW14](https://sketchfab.com/3d-models/none-3f5bce9286154ac38f2010ea931a9fb2) | Tyler_Dave | CC Attribution | ✓ | 56,835 | 9.6 | 29 | dup-mesh:jordansingh2008, volume-uploader:163 |
 | [Williams Racing F1 FW14b 1992](https://sketchfab.com/3d-models/none-f154aee675144df4a47e2c3c9590ed50) | Flamestroke | view-only |  | 918,500 | — | 27 |  |
 | [Williams_FW14 Choro-Q style (toystyle) 3dpaint](https://sketchfab.com/3d-models/none-a681c8e371254aa28bffe77ff96ffdeb) | giobiancoFB | Editorial |  | 2,034,988 | 60.1 | 12 | volume-uploader:45 |
 | [Williams FW14B](https://sketchfab.com/3d-models/none-e84d5941fd354881abdd97ca791e8e2a) | RG14 | CC Attribution | ✓ | 123,446 | 3.9 | 12 |  |
@@ -194,16 +223,16 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [2004 Ferrari F2004](https://sketchfab.com/3d-models/none-827e64acecba4f008759ae30a5bfeecc) | Tyler_Dave | CC Attribution | ✓ | 262,541 | 15.0 | 94 | volume-uploader:157 |
-| [2004 Ferrari F2004](https://sketchfab.com/3d-models/none-bedade52e6f4415e90e656817c5701f8) | Tyler_Dave | CC Attribution | ✓ | 236,033 | 15.7 | 47 | volume-uploader:157 |
-| [2008 Ferrari F2008](https://sketchfab.com/3d-models/none-0476bd73b8d84e0e99d5197140bc22d6) | Tyler_Dave | CC Attribution | ✓ | 174,216 | 20.5 | 40 | volume-uploader:157 |
-| [1997 Ferrari F310](https://sketchfab.com/3d-models/none-b484d18bf1de40f5b664e30ac5e55efa) | Tyler_Dave | CC Attribution | ✓ | 54,263 | 6.2 | 19 | volume-uploader:157 |
+| [2004 Ferrari F2004](https://sketchfab.com/3d-models/none-827e64acecba4f008759ae30a5bfeecc) | Tyler_Dave | CC Attribution | ✓ | 262,541 | 15.0 | 94 | volume-uploader:163 |
+| [2004 Ferrari F2004](https://sketchfab.com/3d-models/none-bedade52e6f4415e90e656817c5701f8) | Tyler_Dave | CC Attribution | ✓ | 236,033 | 15.7 | 47 | volume-uploader:163 |
+| [2008 Ferrari F2008](https://sketchfab.com/3d-models/none-0476bd73b8d84e0e99d5197140bc22d6) | Tyler_Dave | CC Attribution | ✓ | 174,216 | 20.5 | 40 | volume-uploader:163 |
+| [1997 Ferrari F310](https://sketchfab.com/3d-models/none-b484d18bf1de40f5b664e30ac5e55efa) | Tyler_Dave | CC Attribution | ✓ | 54,263 | 6.2 | 19 | volume-uploader:163 |
 
 ### Brawn BGP 001 (2009): 3 models, 3 downloadable
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [2009 Brawn GP](https://sketchfab.com/3d-models/none-4c02d48be0104a79b657e732890e6d54) | Tyler_Dave | CC Attribution | ✓ | 35,258 | 7.4 | 24 | volume-uploader:157 |
+| [2009 Brawn GP](https://sketchfab.com/3d-models/none-4c02d48be0104a79b657e732890e6d54) | Tyler_Dave | CC Attribution | ✓ | 35,258 | 7.4 | 24 | volume-uploader:163 |
 | [Brawn GP](https://sketchfab.com/3d-models/none-fe961100dcd140fb8d8e7545cbb10bd4) | chwashere123 | CC Attribution | ✓ | 833,498 | 24.6 | 14 |  |
 | [2009 Brawn GP 001](https://sketchfab.com/3d-models/none-76cfc66b9ac0438a861192aa39b74f30) | jordansingh2008 | CC Attribution | ✓ | 136,219 | 11.8 | 6 |  |
 
@@ -221,7 +250,7 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [F1 Mercedes W11 2020](https://sketchfab.com/3d-models/none-aeb8ed9bd3e24741a3b06029e8454d54) | attix84work | Editorial |  | 1,029,638 | 53.0 | 140 |  |
-| [2020 F1 Mercedes-Benz W11](https://sketchfab.com/3d-models/none-6c0e669402c34133b4b516f4ca2ba9e4) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 51,491 | 3.4 | 111 | non-commercial, dup-mesh:deepkoss11, dup-mesh-licence-mismatch, volume-uploader:28 |
+| [2020 F1 Mercedes-Benz W11](https://sketchfab.com/3d-models/none-6c0e669402c34133b4b516f4ca2ba9e4) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 51,491 | 3.4 | 111 | non-commercial, dup-mesh:deepkoss11, dup-mesh-licence-mismatch, volume-uploader:30 |
 | [f1 2020 W11](https://sketchfab.com/3d-models/none-26851e91dea742eb82feb00c74d8fd96) | MattDoesBlender | CC Attribution-NonCommercial-ShareAlike | ✓ | 169,508 | 16.1 | 11 | non-commercial, volume-uploader:20 |
 | [Front Wing Mercedes W11](https://sketchfab.com/3d-models/none-5ed52e81e3dc4b92b0dd3f9ba7dadf63) | fulviovigilante20 | view-only |  | 56,660 | — | 10 |  |
 | [Mercedes-AMG F1 W11 EQ Performance](https://sketchfab.com/3d-models/none-738b60da3ab54430a6d1527941e0c87b) | MattDoesBlender | CC Attribution-NonCommercial-ShareAlike | ✓ | 243,291 | 12.1 | 9 | non-commercial, volume-uploader:20 |
@@ -236,10 +265,10 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [Oracle Red Bull F1 Car RB19 2023](https://sketchfab.com/3d-models/none-e4afe46f3aab4b23a418da06fc163821) | redgrund | CC Attribution | ✓ | 674,992 | 54.5 | 264 |  |
-| [F1 2023 Red Bull Racing RB19](https://sketchfab.com/3d-models/none-a55641f7cf924d598c59bfb24a12a87c) | excalibur | view-only |  | 101,701 | — | 216 | volume-uploader:59 |
+| [F1 2023 Red Bull Racing RB19](https://sketchfab.com/3d-models/none-a55641f7cf924d598c59bfb24a12a87c) | excalibur | view-only |  | 101,701 | — | 216 | volume-uploader:60 |
 | [Redbull RB19 Oracle / www.vecarz.com](https://sketchfab.com/3d-models/none-9789fd7386ee4924bf8e7ed54577f8cf) | heynic | CC Attribution-NonCommercial-ShareAlike | ✓ | 354,292 | 27.9 | 158 | watermark-site, non-commercial, volume-uploader:29 |
-| [F1 Red Bull RB19](https://sketchfab.com/3d-models/none-ea3757002f7844238560a557a17e4b9d) | P212 | Standard |  | 1,504,303 | 131.4 | 39 | volume-uploader:15 |
-| [Red Bull RB19 [OLD]](https://sketchfab.com/3d-models/none-92f2a940b8364af2a4f231481c55aa85) | P212 | view-only |  | 589,804 | — | 28 | volume-uploader:15 |
+| [F1 Red Bull RB19](https://sketchfab.com/3d-models/none-ea3757002f7844238560a557a17e4b9d) | P212 | Standard |  | 1,504,303 | 131.4 | 39 | volume-uploader:16 |
+| [Red Bull RB19 [OLD]](https://sketchfab.com/3d-models/none-92f2a940b8364af2a4f231481c55aa85) | P212 | view-only |  | 589,804 | — | 28 | volume-uploader:16 |
 | [2023 F1 Oracle Red Bull Racing RB19](https://sketchfab.com/3d-models/none-40f21cd4a660427dbd6caa797bec4c72) | johnnokomis | Editorial |  | 507,098 | 27.6 | 20 |  |
 | [RedBull RB19](https://sketchfab.com/3d-models/none-24ca56f15fe647f19c65ddeb8e2e9221) | sarvesh903 | Editorial |  | 256,120 | 50.2 | 18 | volume-uploader:15 |
 | [RB19_Verstappen](https://sketchfab.com/3d-models/none-fa39f15a0cbe4386a305596a021789e8) | dondifur | CC Attribution | ✓ | 139,934 | 16.5 | 15 | dup-mesh:luis-0309, dup-mesh-licence-mismatch |
@@ -250,6 +279,6 @@ A flag is a reason to look closer, not proof. A clean record is not proof of pro
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [2026 Mercedes W17](https://sketchfab.com/3d-models/none-b806f1e70aa343219e7158169549b97b) | Tyler_Dave | CC Attribution | ✓ | 267,698 | 30.9 | 125 | dup-mesh:abuhossain844, volume-uploader:157 |
+| [2026 Mercedes W17](https://sketchfab.com/3d-models/none-b806f1e70aa343219e7158169549b97b) | Tyler_Dave | CC Attribution | ✓ | 267,698 | 30.9 | 125 | dup-mesh:abuhossain844, volume-uploader:163 |
 | [2026 Mercedes W17](https://sketchfab.com/3d-models/none-5d32686537994e9eb91e9b424e45601c) | abuhossain844 | CC Attribution | ✓ | 267,698 | 13.0 | 8 | dup-mesh:Tyler_Dave, volume-uploader:52 |
 | [Mercedes-AMG F1 W17](https://sketchfab.com/3d-models/none-da9e601f0e694289a0079fd1cce02c01) | GreenDude. | view-only |  | 243,463 | — | 0 |  |

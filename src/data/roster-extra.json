@@ -1,0 +1,1542 @@
+[
+ {
+  "id": "lancia-d50",
+  "name": "Lancia D50",
+  "year": 1954,
+  "constructor": "Lancia/Ferrari",
+  "wiki": "Lancia D50"
+ },
+ {
+  "id": "lotus-16",
+  "name": "Lotus 16",
+  "year": 1958,
+  "constructor": "Lotus Cars",
+  "wiki": "Lotus 16"
+ },
+ {
+  "id": "ferrari-158",
+  "name": "Ferrari 158",
+  "year": 1964,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari 158"
+ },
+ {
+  "id": "ferrari-312",
+  "name": "Ferrari 312",
+  "year": 1966,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari 312"
+ },
+ {
+  "id": "mclaren-m2b",
+  "name": "McLaren M2B",
+  "year": 1966,
+  "constructor": "Bruce McLaren Motor Racing",
+  "wiki": "McLaren M2B"
+ },
+ {
+  "id": "honda-ra301",
+  "name": "Honda RA301",
+  "year": 1968,
+  "constructor": "Honda R&D",
+  "wiki": "Honda RA301"
+ },
+ {
+  "id": "mclaren-m14a",
+  "name": "McLaren M14A",
+  "year": 1970,
+  "constructor": "McLaren Racing",
+  "wiki": "McLaren M14A"
+ },
+ {
+  "id": "brabham-bt44",
+  "name": "Brabham BT44",
+  "year": 1974,
+  "constructor": "Brabham",
+  "wiki": "Brabham BT44"
+ },
+ {
+  "id": "tyrrell-007",
+  "name": "Tyrrell 007",
+  "year": 1974,
+  "constructor": "Tyrrell",
+  "wiki": "Tyrrell 007"
+ },
+ {
+  "id": "williams-fw07",
+  "name": "Williams FW07",
+  "year": 1979,
+  "constructor": "Williams",
+  "wiki": "Williams FW07"
+ },
+ {
+  "id": "lotus-88",
+  "name": "Lotus 88",
+  "year": 1981,
+  "constructor": "Team Lotus",
+  "wiki": "Lotus 88"
+ },
+ {
+  "id": "mclaren-mp4-1",
+  "name": "McLaren MP4/1",
+  "year": 1981,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4/1"
+ },
+ {
+  "id": "toleman-tg183",
+  "name": "Toleman TG183",
+  "year": 1982,
+  "constructor": "Toleman",
+  "wiki": "Toleman TG183"
+ },
+ {
+  "id": "williams-fw08",
+  "name": "Williams FW08",
+  "year": 1982,
+  "constructor": "Williams",
+  "wiki": "Williams FW08"
+ },
+ {
+  "id": "brabham-bt52",
+  "name": "Brabham BT52",
+  "year": 1983,
+  "constructor": "Brabham",
+  "wiki": "Brabham BT52"
+ },
+ {
+  "id": "renault-re40",
+  "name": "Renault RE40",
+  "year": 1983,
+  "constructor": "Renault",
+  "wiki": "Renault RE40"
+ },
+ {
+  "id": "lotus-97t",
+  "name": "Lotus 97T",
+  "year": 1985,
+  "constructor": "Lotus",
+  "wiki": "Lotus 97T"
+ },
+ {
+  "id": "lotus-98t",
+  "name": "Lotus 98T",
+  "year": 1986,
+  "constructor": "Lotus",
+  "wiki": "Lotus 98T"
+ },
+ {
+  "id": "tyrrell-015",
+  "name": "Tyrrell 015",
+  "year": 1986,
+  "constructor": "Tyrrell",
+  "wiki": "Tyrrell 015"
+ },
+ {
+  "id": "williams-fw11",
+  "name": "Williams FW11",
+  "year": 1986,
+  "constructor": "Williams (chassis)",
+  "wiki": "Williams FW11"
+ },
+ {
+  "id": "benetton-b188",
+  "name": "Benetton B188",
+  "year": 1988,
+  "constructor": "Benetton",
+  "wiki": "Benetton B188"
+ },
+ {
+  "id": "mclaren-mp4-5",
+  "name": "McLaren MP4/5",
+  "year": 1989,
+  "constructor": "McLaren International (chassis)",
+  "wiki": "McLaren MP4/5"
+ },
+ {
+  "id": "benetton-b190",
+  "name": "Benetton B190",
+  "year": 1990,
+  "constructor": "Benetton",
+  "wiki": "Benetton B190"
+ },
+ {
+  "id": "life-f190",
+  "name": "Life F190",
+  "year": 1990,
+  "constructor": "Life",
+  "wiki": "Life F190"
+ },
+ {
+  "id": "jordan-191",
+  "name": "Jordan 191",
+  "year": 1991,
+  "constructor": "Jordan",
+  "wiki": "Jordan 191"
+ },
+ {
+  "id": "mclaren-mp4-6",
+  "name": "McLaren MP4/6",
+  "year": 1991,
+  "constructor": "McLaren International (chassis)",
+  "wiki": "McLaren MP4/6"
+ },
+ {
+  "id": "ligier-js39",
+  "name": "Ligier JS39",
+  "year": 1993,
+  "constructor": "Ligier",
+  "wiki": "Ligier JS39"
+ },
+ {
+  "id": "mclaren-mp4-8",
+  "name": "McLaren MP4/8",
+  "year": 1993,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4/8"
+ },
+ {
+  "id": "benetton-b194",
+  "name": "Benetton B194",
+  "year": 1994,
+  "constructor": "Benetton",
+  "wiki": "Benetton B194"
+ },
+ {
+  "id": "ferrari-412-t1",
+  "name": "Ferrari 412 T1",
+  "year": 1994,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari 412 T1"
+ },
+ {
+  "id": "pacific-pr01",
+  "name": "Pacific PR01",
+  "year": 1994,
+  "constructor": "Pacific Grand Prix",
+  "wiki": "Pacific PR01"
+ },
+ {
+  "id": "williams-fw16",
+  "name": "Williams FW16",
+  "year": 1994,
+  "constructor": "Williams (chassis",
+  "wiki": "Williams FW16"
+ },
+ {
+  "id": "ferrari-f310",
+  "name": "Ferrari F310",
+  "year": 1996,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F310"
+ },
+ {
+  "id": "arrows-a18",
+  "name": "Arrows A18",
+  "year": 1997,
+  "constructor": "Arrows",
+  "wiki": "Arrows A18"
+ },
+ {
+  "id": "benetton-b197",
+  "name": "Benetton B197",
+  "year": 1997,
+  "constructor": "Benetton",
+  "wiki": "Benetton B197"
+ },
+ {
+  "id": "lola-t97-30",
+  "name": "Lola T97/30",
+  "year": 1997,
+  "constructor": "Lola",
+  "wiki": "Lola T97/30"
+ },
+ {
+  "id": "mclaren-mp4-12",
+  "name": "McLaren MP4/12",
+  "year": 1997,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4/12"
+ },
+ {
+  "id": "williams-fw19",
+  "name": "Williams FW19",
+  "year": 1997,
+  "constructor": "Williams (chassis)",
+  "wiki": "Williams FW19"
+ },
+ {
+  "id": "mclaren-mp4-13",
+  "name": "McLaren MP4/13",
+  "year": 1998,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4/13"
+ },
+ {
+  "id": "arrows-a20",
+  "name": "Arrows A20",
+  "year": 1999,
+  "constructor": "Arrows",
+  "wiki": "Arrows A20"
+ },
+ {
+  "id": "bar-01",
+  "name": "BAR 01",
+  "year": 1999,
+  "constructor": "British American Racing",
+  "wiki": "BAR 01"
+ },
+ {
+  "id": "ferrari-f399",
+  "name": "Ferrari F399",
+  "year": 1999,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari F399"
+ },
+ {
+  "id": "ferrari-f1-2000",
+  "name": "Ferrari F1-2000",
+  "year": 2000,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari F1-2000"
+ },
+ {
+  "id": "ferrari-f2001",
+  "name": "Ferrari F2001",
+  "year": 2001,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari F2001"
+ },
+ {
+  "id": "jordan-ej11",
+  "name": "Jordan EJ11",
+  "year": 2001,
+  "constructor": "Jordan Grand Prix",
+  "wiki": "Jordan EJ11"
+ },
+ {
+  "id": "minardi-ps01",
+  "name": "Minardi PS01",
+  "year": 2001,
+  "constructor": "Minardi",
+  "wiki": "Minardi PS01"
+ },
+ {
+  "id": "bar-004",
+  "name": "BAR 004",
+  "year": 2002,
+  "constructor": "BAR",
+  "wiki": "BAR 004"
+ },
+ {
+  "id": "ferrari-f2002",
+  "name": "Ferrari F2002",
+  "year": 2002,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari F2002"
+ },
+ {
+  "id": "jaguar-r3",
+  "name": "Jaguar R3",
+  "year": 2002,
+  "constructor": "Jaguar",
+  "wiki": "Jaguar R3"
+ },
+ {
+  "id": "jordan-ej12",
+  "name": "Jordan EJ12",
+  "year": 2002,
+  "constructor": "Jordan",
+  "wiki": "Jordan EJ12"
+ },
+ {
+  "id": "mclaren-mp4-17",
+  "name": "McLaren MP4-17",
+  "year": 2002,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-17"
+ },
+ {
+  "id": "minardi-ps02",
+  "name": "Minardi PS02",
+  "year": 2002,
+  "constructor": "Minardi",
+  "wiki": "Minardi PS02"
+ },
+ {
+  "id": "renault-r202",
+  "name": "Renault R202",
+  "year": 2002,
+  "constructor": "Renault",
+  "wiki": "Renault R202"
+ },
+ {
+  "id": "sauber-c21",
+  "name": "Sauber C21",
+  "year": 2002,
+  "constructor": "Sauber",
+  "wiki": "Sauber C21"
+ },
+ {
+  "id": "toyota-tf102",
+  "name": "Toyota TF102",
+  "year": 2002,
+  "constructor": "Toyota",
+  "wiki": "Toyota TF102"
+ },
+ {
+  "id": "williams-fw24",
+  "name": "Williams FW24",
+  "year": 2002,
+  "constructor": "Williams",
+  "wiki": "Williams FW24"
+ },
+ {
+  "id": "renault-r23",
+  "name": "Renault R23",
+  "year": 2003,
+  "constructor": "Renault",
+  "wiki": "Renault R23"
+ },
+ {
+  "id": "bar-006",
+  "name": "BAR 006",
+  "year": 2004,
+  "constructor": "BAR-Honda",
+  "wiki": "BAR 006"
+ },
+ {
+  "id": "mclaren-mp4-19",
+  "name": "McLaren MP4-19",
+  "year": 2004,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-19"
+ },
+ {
+  "id": "renault-r24",
+  "name": "Renault R24",
+  "year": 2004,
+  "constructor": "Renault",
+  "wiki": "Renault R24"
+ },
+ {
+  "id": "williams-fw26",
+  "name": "Williams FW26",
+  "year": 2004,
+  "constructor": "Williams",
+  "wiki": "Williams FW26"
+ },
+ {
+  "id": "bar-007",
+  "name": "BAR 007",
+  "year": 2005,
+  "constructor": "BAR-Honda",
+  "wiki": "BAR 007"
+ },
+ {
+  "id": "ferrari-f2005",
+  "name": "Ferrari F2005",
+  "year": 2005,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F2005"
+ },
+ {
+  "id": "jordan-ej15",
+  "name": "Jordan EJ15",
+  "year": 2005,
+  "constructor": "Jordan",
+  "wiki": "Jordan EJ15"
+ },
+ {
+  "id": "mclaren-mp4-20",
+  "name": "McLaren MP4-20",
+  "year": 2005,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-20"
+ },
+ {
+  "id": "minardi-ps05",
+  "name": "Minardi PS05",
+  "year": 2005,
+  "constructor": "Minardi",
+  "wiki": "Minardi PS05"
+ },
+ {
+  "id": "red-bull-rb1",
+  "name": "Red Bull RB1",
+  "year": 2005,
+  "constructor": "Jaguar/Red Bull",
+  "wiki": "Red Bull RB1"
+ },
+ {
+  "id": "renault-r25",
+  "name": "Renault R25",
+  "year": 2005,
+  "constructor": "Renault",
+  "wiki": "Renault R25"
+ },
+ {
+  "id": "sauber-c24",
+  "name": "Sauber C24",
+  "year": 2005,
+  "constructor": "Sauber",
+  "wiki": "Sauber C24"
+ },
+ {
+  "id": "toyota-tf105",
+  "name": "Toyota TF105",
+  "year": 2005,
+  "constructor": "Toyota",
+  "wiki": "Toyota TF105"
+ },
+ {
+  "id": "williams-fw27",
+  "name": "Williams FW27",
+  "year": 2005,
+  "constructor": "Williams",
+  "wiki": "Williams FW27"
+ },
+ {
+  "id": "bmw-sauber-f1-06",
+  "name": "BMW Sauber F1.06",
+  "year": 2006,
+  "constructor": "BMW Sauber",
+  "wiki": "BMW Sauber F1.06"
+ },
+ {
+  "id": "ferrari-248-f1",
+  "name": "Ferrari 248 F1",
+  "year": 2006,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari 248 F1"
+ },
+ {
+  "id": "honda-ra106",
+  "name": "Honda RA106",
+  "year": 2006,
+  "constructor": "Honda",
+  "wiki": "Honda RA106"
+ },
+ {
+  "id": "mclaren-mp4-21",
+  "name": "McLaren MP4-21",
+  "year": 2006,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-21"
+ },
+ {
+  "id": "midland-m16",
+  "name": "Midland M16",
+  "year": 2006,
+  "constructor": "Midland F1 Racing",
+  "wiki": "Midland M16"
+ },
+ {
+  "id": "red-bull-rb2",
+  "name": "Red Bull RB2",
+  "year": 2006,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB2"
+ },
+ {
+  "id": "renault-r26",
+  "name": "Renault R26",
+  "year": 2006,
+  "constructor": "Renault",
+  "wiki": "Renault R26"
+ },
+ {
+  "id": "super-aguri-sa05",
+  "name": "Super Aguri SA05",
+  "year": 2006,
+  "constructor": "Super Aguri",
+  "wiki": "Super Aguri SA05"
+ },
+ {
+  "id": "super-aguri-sa06",
+  "name": "Super Aguri SA06",
+  "year": 2006,
+  "constructor": "Super Aguri",
+  "wiki": "Super Aguri SA06"
+ },
+ {
+  "id": "toro-rosso-str1",
+  "name": "Toro Rosso STR1",
+  "year": 2006,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR1"
+ },
+ {
+  "id": "toyota-tf106",
+  "name": "Toyota TF106",
+  "year": 2006,
+  "constructor": "Toyota",
+  "wiki": "Toyota TF106"
+ },
+ {
+  "id": "williams-fw28",
+  "name": "Williams FW28",
+  "year": 2006,
+  "constructor": "Williams",
+  "wiki": "Williams FW28"
+ },
+ {
+  "id": "bmw-sauber-f1-07",
+  "name": "BMW Sauber F1.07",
+  "year": 2007,
+  "constructor": "BMW Sauber",
+  "wiki": "BMW Sauber F1.07"
+ },
+ {
+  "id": "red-bull-rb3",
+  "name": "Red Bull RB3",
+  "year": 2007,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB3"
+ },
+ {
+  "id": "bmw-sauber-f1-08",
+  "name": "BMW Sauber F1.08",
+  "year": 2008,
+  "constructor": "BMW Sauber",
+  "wiki": "BMW Sauber F1.08"
+ },
+ {
+  "id": "ferrari-f2008",
+  "name": "Ferrari F2008",
+  "year": 2008,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F2008"
+ },
+ {
+  "id": "honda-ra108",
+  "name": "Honda RA108",
+  "year": 2008,
+  "constructor": "Honda",
+  "wiki": "Honda RA108"
+ },
+ {
+  "id": "mclaren-mp4-23",
+  "name": "McLaren MP4-23",
+  "year": 2008,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-23"
+ },
+ {
+  "id": "renault-r28",
+  "name": "Renault R28",
+  "year": 2008,
+  "constructor": "Renault",
+  "wiki": "Renault R28"
+ },
+ {
+  "id": "super-aguri-sa08",
+  "name": "Super Aguri SA08",
+  "year": 2008,
+  "constructor": "Super Aguri F1",
+  "wiki": "Super Aguri SA08"
+ },
+ {
+  "id": "toro-rosso-str3",
+  "name": "Toro Rosso STR3",
+  "year": 2008,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR3"
+ },
+ {
+  "id": "williams-fw30",
+  "name": "Williams FW30",
+  "year": 2008,
+  "constructor": "Williams",
+  "wiki": "Williams FW30"
+ },
+ {
+  "id": "bmw-sauber-f1-09",
+  "name": "BMW Sauber F1.09",
+  "year": 2009,
+  "constructor": "BMW Sauber",
+  "wiki": "BMW Sauber F1.09"
+ },
+ {
+  "id": "ferrari-f60",
+  "name": "Ferrari F60",
+  "year": 2009,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F60"
+ },
+ {
+  "id": "renault-r29",
+  "name": "Renault R29",
+  "year": 2009,
+  "constructor": "Renault",
+  "wiki": "Renault R29"
+ },
+ {
+  "id": "toro-rosso-str4",
+  "name": "Toro Rosso STR4",
+  "year": 2009,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR4"
+ },
+ {
+  "id": "ferrari-f10",
+  "name": "Ferrari F10",
+  "year": 2010,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F10"
+ },
+ {
+  "id": "force-india-vjm03",
+  "name": "Force India VJM03",
+  "year": 2010,
+  "constructor": "Force India",
+  "wiki": "Force India VJM03"
+ },
+ {
+  "id": "hispania-f110",
+  "name": "Hispania F110",
+  "year": 2010,
+  "constructor": "Dallara",
+  "wiki": "Hispania F110"
+ },
+ {
+  "id": "lotus-t127",
+  "name": "Lotus T127",
+  "year": 2010,
+  "constructor": "Lotus",
+  "wiki": "Lotus T127"
+ },
+ {
+  "id": "mclaren-mp4-25",
+  "name": "McLaren MP4-25",
+  "year": 2010,
+  "constructor": "McLaren Racing",
+  "wiki": "McLaren MP4-25"
+ },
+ {
+  "id": "mercedes-mgp-w01",
+  "name": "Mercedes MGP W01",
+  "year": 2010,
+  "constructor": "Brawn GP/Mercedes",
+  "wiki": "Mercedes MGP W01"
+ },
+ {
+  "id": "red-bull-rb6",
+  "name": "Red Bull RB6",
+  "year": 2010,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB6"
+ },
+ {
+  "id": "renault-r30",
+  "name": "Renault R30",
+  "year": 2010,
+  "constructor": "Renault",
+  "wiki": "Renault R30"
+ },
+ {
+  "id": "sauber-c29",
+  "name": "Sauber C29",
+  "year": 2010,
+  "constructor": "BMW Sauber",
+  "wiki": "Sauber C29"
+ },
+ {
+  "id": "toro-rosso-str5",
+  "name": "Toro Rosso STR5",
+  "year": 2010,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR5"
+ },
+ {
+  "id": "virgin-vr-01",
+  "name": "Virgin VR-01",
+  "year": 2010,
+  "constructor": "Virgin Racing",
+  "wiki": "Virgin VR-01"
+ },
+ {
+  "id": "williams-fw32",
+  "name": "Williams FW32",
+  "year": 2010,
+  "constructor": "Williams",
+  "wiki": "Williams FW32"
+ },
+ {
+  "id": "ferrari-150-italia",
+  "name": "Ferrari 150º Italia",
+  "year": 2011,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari 150º Italia"
+ },
+ {
+  "id": "force-india-vjm04",
+  "name": "Force India VJM04",
+  "year": 2011,
+  "constructor": "Force India",
+  "wiki": "Force India VJM04"
+ },
+ {
+  "id": "hispania-f111",
+  "name": "Hispania F111",
+  "year": 2011,
+  "constructor": "HRT",
+  "wiki": "Hispania F111"
+ },
+ {
+  "id": "lotus-t128",
+  "name": "Lotus T128",
+  "year": 2011,
+  "constructor": "Lotus",
+  "wiki": "Lotus T128 (Formula One car)"
+ },
+ {
+  "id": "mclaren-mp4-26",
+  "name": "McLaren MP4-26",
+  "year": 2011,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-26"
+ },
+ {
+  "id": "mercedes-mgp-w02",
+  "name": "Mercedes MGP W02",
+  "year": 2011,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes MGP W02"
+ },
+ {
+  "id": "red-bull-rb7",
+  "name": "Red Bull RB7",
+  "year": 2011,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB7"
+ },
+ {
+  "id": "renault-r31",
+  "name": "Renault R31",
+  "year": 2011,
+  "constructor": "Renault",
+  "wiki": "Renault R31"
+ },
+ {
+  "id": "sauber-c30",
+  "name": "Sauber C30",
+  "year": 2011,
+  "constructor": "Sauber",
+  "wiki": "Sauber C30"
+ },
+ {
+  "id": "toro-rosso-str6",
+  "name": "Toro Rosso STR6",
+  "year": 2011,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR6"
+ },
+ {
+  "id": "caterham-ct01",
+  "name": "Caterham CT01",
+  "year": 2012,
+  "constructor": "Caterham",
+  "wiki": "Caterham CT01"
+ },
+ {
+  "id": "ferrari-f2012",
+  "name": "Ferrari F2012",
+  "year": 2012,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F2012"
+ },
+ {
+  "id": "force-india-vjm05",
+  "name": "Force India VJM05",
+  "year": 2012,
+  "constructor": "Force India",
+  "wiki": "Force India VJM05"
+ },
+ {
+  "id": "hrt-f112",
+  "name": "HRT F112",
+  "year": 2012,
+  "constructor": "HRT",
+  "wiki": "HRT F112"
+ },
+ {
+  "id": "lotus-e20",
+  "name": "Lotus E20",
+  "year": 2012,
+  "constructor": "Lotus",
+  "wiki": "Lotus E20"
+ },
+ {
+  "id": "marussia-mr01",
+  "name": "Marussia MR01",
+  "year": 2012,
+  "constructor": "Marussia",
+  "wiki": "Marussia MR01"
+ },
+ {
+  "id": "mclaren-mp4-27",
+  "name": "McLaren MP4-27",
+  "year": 2012,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-27"
+ },
+ {
+  "id": "mercedes-f1-w03",
+  "name": "Mercedes F1 W03",
+  "year": 2012,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes F1 W03"
+ },
+ {
+  "id": "red-bull-rb8",
+  "name": "Red Bull RB8",
+  "year": 2012,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB8"
+ },
+ {
+  "id": "sauber-c31",
+  "name": "Sauber C31",
+  "year": 2012,
+  "constructor": "Sauber",
+  "wiki": "Sauber C31"
+ },
+ {
+  "id": "toro-rosso-str7",
+  "name": "Toro Rosso STR7",
+  "year": 2012,
+  "constructor": "Toro Rosso",
+  "wiki": "Toro Rosso STR7"
+ },
+ {
+  "id": "williams-fw34",
+  "name": "Williams FW34",
+  "year": 2012,
+  "constructor": "Williams",
+  "wiki": "Williams FW34"
+ },
+ {
+  "id": "ferrari-f138",
+  "name": "Ferrari F138",
+  "year": 2013,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari F138"
+ },
+ {
+  "id": "lotus-e21",
+  "name": "Lotus E21",
+  "year": 2013,
+  "constructor": "Lotus",
+  "wiki": "Lotus E21"
+ },
+ {
+  "id": "marussia-mr02",
+  "name": "Marussia MR02",
+  "year": 2013,
+  "constructor": "Marussia",
+  "wiki": "Marussia MR02"
+ },
+ {
+  "id": "caterham-ct05",
+  "name": "Caterham CT05",
+  "year": 2014,
+  "constructor": "Caterham",
+  "wiki": "Caterham CT05"
+ },
+ {
+  "id": "ferrari-f14-t",
+  "name": "Ferrari F14 T",
+  "year": 2014,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F14 T"
+ },
+ {
+  "id": "lotus-e22",
+  "name": "Lotus E22",
+  "year": 2014,
+  "constructor": "Lotus",
+  "wiki": "Lotus E22"
+ },
+ {
+  "id": "marussia-mr03",
+  "name": "Marussia MR03",
+  "year": 2014,
+  "constructor": "Marussia",
+  "wiki": "Marussia MR03"
+ },
+ {
+  "id": "mclaren-mp4-29",
+  "name": "McLaren MP4-29",
+  "year": 2014,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-29"
+ },
+ {
+  "id": "mercedes-f1-w05-hybrid",
+  "name": "Mercedes F1 W05 Hybrid",
+  "year": 2014,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes F1 W05 Hybrid"
+ },
+ {
+  "id": "red-bull-rb10",
+  "name": "Red Bull RB10",
+  "year": 2014,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB10"
+ },
+ {
+  "id": "sauber-c33",
+  "name": "Sauber C33",
+  "year": 2014,
+  "constructor": "Sauber",
+  "wiki": "Sauber C33"
+ },
+ {
+  "id": "williams-fw36",
+  "name": "Williams FW36",
+  "year": 2014,
+  "constructor": "Williams",
+  "wiki": "Williams FW36"
+ },
+ {
+  "id": "lotus-e23-hybrid",
+  "name": "Lotus E23 Hybrid",
+  "year": 2015,
+  "constructor": "Lotus",
+  "wiki": "Lotus E23 Hybrid"
+ },
+ {
+  "id": "mclaren-mp4-30",
+  "name": "McLaren MP4-30",
+  "year": 2015,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-30"
+ },
+ {
+  "id": "sauber-c34",
+  "name": "Sauber C34",
+  "year": 2015,
+  "constructor": "Sauber",
+  "wiki": "Sauber C34"
+ },
+ {
+  "id": "mclaren-mp4-31",
+  "name": "McLaren MP4-31",
+  "year": 2016,
+  "constructor": "McLaren",
+  "wiki": "McLaren MP4-31"
+ },
+ {
+  "id": "red-bull-rb12",
+  "name": "Red Bull RB12",
+  "year": 2016,
+  "constructor": "Red Bull",
+  "wiki": "Red Bull RB12"
+ },
+ {
+  "id": "williams-fw38",
+  "name": "Williams FW38",
+  "year": 2016,
+  "constructor": "Williams",
+  "wiki": "Williams FW38"
+ },
+ {
+  "id": "force-india-vjm10",
+  "name": "Force India VJM10",
+  "year": 2017,
+  "constructor": "Force India",
+  "wiki": "Force India VJM10"
+ },
+ {
+  "id": "mclaren-mcl32",
+  "name": "McLaren MCL32",
+  "year": 2017,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL32"
+ },
+ {
+  "id": "ferrari-sf71h",
+  "name": "Ferrari SF71H",
+  "year": 2018,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari SF71H"
+ },
+ {
+  "id": "force-india-vjm11",
+  "name": "Force India VJM11",
+  "year": 2018,
+  "constructor": "Force India",
+  "wiki": "Force India VJM11"
+ },
+ {
+  "id": "mclaren-mcl33",
+  "name": "McLaren MCL33",
+  "year": 2018,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL33"
+ },
+ {
+  "id": "red-bull-racing-rb14",
+  "name": "Red Bull Racing RB14",
+  "year": 2018,
+  "constructor": "Red Bull Racing",
+  "wiki": "Red Bull Racing RB14"
+ },
+ {
+  "id": "renault-r-s-18",
+  "name": "Renault R.S.18",
+  "year": 2018,
+  "constructor": "Renault",
+  "wiki": "Renault R.S.18"
+ },
+ {
+  "id": "sauber-c37",
+  "name": "Sauber C37",
+  "year": 2018,
+  "constructor": "Sauber",
+  "wiki": "Sauber C37"
+ },
+ {
+  "id": "williams-fw41",
+  "name": "Williams FW41",
+  "year": 2018,
+  "constructor": "Williams–Mercedes",
+  "wiki": "Williams FW41"
+ },
+ {
+  "id": "alfa-romeo-racing-c38",
+  "name": "Alfa Romeo Racing C38",
+  "year": 2019,
+  "constructor": "Alfa Romeo",
+  "wiki": "Alfa Romeo Racing C38"
+ },
+ {
+  "id": "haas-vf-19",
+  "name": "Haas VF-19",
+  "year": 2019,
+  "constructor": "Haas",
+  "wiki": "Haas VF-19"
+ },
+ {
+  "id": "mclaren-mcl34",
+  "name": "McLaren MCL34",
+  "year": 2019,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL34"
+ },
+ {
+  "id": "mercedes-amg-f1-w10-eq-power",
+  "name": "Mercedes AMG F1 W10 EQ Power+",
+  "year": 2019,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes AMG F1 W10 EQ Power+"
+ },
+ {
+  "id": "racing-point-rp19",
+  "name": "Racing Point RP19",
+  "year": 2019,
+  "constructor": "Racing Point",
+  "wiki": "Racing Point RP19"
+ },
+ {
+  "id": "red-bull-racing-rb15",
+  "name": "Red Bull Racing RB15",
+  "year": 2019,
+  "constructor": "Red Bull Racing (chassis)",
+  "wiki": "Red Bull Racing RB15"
+ },
+ {
+  "id": "renault-r-s-19",
+  "name": "Renault R.S.19",
+  "year": 2019,
+  "constructor": "Renault",
+  "wiki": "Renault R.S.19"
+ },
+ {
+  "id": "williams-fw42",
+  "name": "Williams FW42",
+  "year": 2019,
+  "constructor": "Williams",
+  "wiki": "Williams FW42"
+ },
+ {
+  "id": "alfa-romeo-racing-c39",
+  "name": "Alfa Romeo Racing C39",
+  "year": 2020,
+  "constructor": "Alfa Romeo Racing",
+  "wiki": "Alfa Romeo Racing C39"
+ },
+ {
+  "id": "alphatauri-at01",
+  "name": "AlphaTauri AT01",
+  "year": 2020,
+  "constructor": "AlphaTauri",
+  "wiki": "AlphaTauri AT01"
+ },
+ {
+  "id": "ferrari-sf1000",
+  "name": "Ferrari SF1000",
+  "year": 2020,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari SF1000"
+ },
+ {
+  "id": "haas-vf-20",
+  "name": "Haas VF-20",
+  "year": 2020,
+  "constructor": "Haas F1 Team",
+  "wiki": "Haas VF-20"
+ },
+ {
+  "id": "mclaren-mcl35",
+  "name": "McLaren MCL35",
+  "year": 2020,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL35"
+ },
+ {
+  "id": "racing-point-rp20",
+  "name": "Racing Point RP20",
+  "year": 2020,
+  "constructor": "Racing Point",
+  "wiki": "Racing Point RP20"
+ },
+ {
+  "id": "red-bull-racing-rb16",
+  "name": "Red Bull Racing RB16",
+  "year": 2020,
+  "constructor": "Red Bull Racing (chassis)",
+  "wiki": "Red Bull Racing RB16"
+ },
+ {
+  "id": "renault-r-s-20",
+  "name": "Renault R.S.20",
+  "year": 2020,
+  "constructor": "Renault",
+  "wiki": "Renault R.S.20"
+ },
+ {
+  "id": "williams-fw43",
+  "name": "Williams FW43",
+  "year": 2020,
+  "constructor": "Williams",
+  "wiki": "Williams FW43"
+ },
+ {
+  "id": "alfa-romeo-racing-c41",
+  "name": "Alfa Romeo Racing C41",
+  "year": 2021,
+  "constructor": "Alfa Romeo Racing",
+  "wiki": "Alfa Romeo Racing C41"
+ },
+ {
+  "id": "alphatauri-at02",
+  "name": "AlphaTauri AT02",
+  "year": 2021,
+  "constructor": "AlphaTauri",
+  "wiki": "AlphaTauri AT02"
+ },
+ {
+  "id": "alpine-a521",
+  "name": "Alpine A521",
+  "year": 2021,
+  "constructor": "Alpine",
+  "wiki": "Alpine A521"
+ },
+ {
+  "id": "aston-martin-amr21",
+  "name": "Aston Martin AMR21",
+  "year": 2021,
+  "constructor": "Aston Martin",
+  "wiki": "Aston Martin AMR21"
+ },
+ {
+  "id": "ferrari-sf21",
+  "name": "Ferrari SF21",
+  "year": 2021,
+  "constructor": "Ferrari",
+  "wiki": "Ferrari SF21"
+ },
+ {
+  "id": "haas-vf-21",
+  "name": "Haas VF-21",
+  "year": 2021,
+  "constructor": "Haas F1 Team",
+  "wiki": "Haas VF-21"
+ },
+ {
+  "id": "mercedes-w12",
+  "name": "Mercedes W12",
+  "year": 2021,
+  "constructor": "Mercedes AMG Petronas F1 Team",
+  "wiki": "Mercedes W12"
+ },
+ {
+  "id": "alfa-romeo-c42",
+  "name": "Alfa Romeo C42",
+  "year": 2022,
+  "constructor": "Alfa Romeo",
+  "wiki": "Alfa Romeo C42"
+ },
+ {
+  "id": "alpine-a522",
+  "name": "Alpine A522",
+  "year": 2022,
+  "constructor": "Alpine",
+  "wiki": "Alpine A522"
+ },
+ {
+  "id": "aston-martin-amr22",
+  "name": "Aston Martin AMR22",
+  "year": 2022,
+  "constructor": "Aston Martin",
+  "wiki": "Aston Martin AMR22"
+ },
+ {
+  "id": "ferrari-f1-75",
+  "name": "Ferrari F1-75",
+  "year": 2022,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari F1-75"
+ },
+ {
+  "id": "mclaren-mcl36",
+  "name": "McLaren MCL36",
+  "year": 2022,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL36"
+ },
+ {
+  "id": "mercedes-w13",
+  "name": "Mercedes W13",
+  "year": 2022,
+  "constructor": "Mercedes-AMG Petronas Formula One Team",
+  "wiki": "Mercedes W13"
+ },
+ {
+  "id": "red-bull-racing-rb18",
+  "name": "Red Bull Racing RB18",
+  "year": 2022,
+  "constructor": "Red Bull Racing (chassis)",
+  "wiki": "Red Bull Racing RB18"
+ },
+ {
+  "id": "alfa-romeo-c43",
+  "name": "Alfa Romeo C43",
+  "year": 2023,
+  "constructor": "Alfa Romeo",
+  "wiki": "Alfa Romeo C43"
+ },
+ {
+  "id": "alphatauri-at04",
+  "name": "AlphaTauri AT04",
+  "year": 2023,
+  "constructor": "AlphaTauri",
+  "wiki": "AlphaTauri AT04"
+ },
+ {
+  "id": "alpine-a523",
+  "name": "Alpine A523",
+  "year": 2023,
+  "constructor": "Alpine (chassis)",
+  "wiki": "Alpine A523"
+ },
+ {
+  "id": "aston-martin-amr23",
+  "name": "Aston Martin AMR23",
+  "year": 2023,
+  "constructor": "Aston",
+  "wiki": "Aston Martin AMR23"
+ },
+ {
+  "id": "ferrari-sf-23",
+  "name": "Ferrari SF-23",
+  "year": 2023,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari SF-23"
+ },
+ {
+  "id": "mclaren-mcl60",
+  "name": "McLaren MCL60",
+  "year": 2023,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL60"
+ },
+ {
+  "id": "mercedes-w14",
+  "name": "Mercedes W14",
+  "year": 2023,
+  "constructor": "Mercedes-AMG Petronas Formula One Team",
+  "wiki": "Mercedes W14"
+ },
+ {
+  "id": "williams-fw45",
+  "name": "Williams FW45",
+  "year": 2023,
+  "constructor": "Williams",
+  "wiki": "Williams FW45"
+ },
+ {
+  "id": "aston-martin-amr24",
+  "name": "Aston Martin AMR24",
+  "year": 2024,
+  "constructor": "Aston",
+  "wiki": "Aston Martin AMR24"
+ },
+ {
+  "id": "ferrari-sf-24",
+  "name": "Ferrari SF-24",
+  "year": 2024,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari SF-24"
+ },
+ {
+  "id": "haas-vf-24",
+  "name": "Haas VF-24",
+  "year": 2024,
+  "constructor": "Haas F1 Team",
+  "wiki": "Haas VF-24"
+ },
+ {
+  "id": "mclaren-mcl38",
+  "name": "McLaren MCL38",
+  "year": 2024,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL38"
+ },
+ {
+  "id": "mercedes-w15",
+  "name": "Mercedes W15",
+  "year": 2024,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes W15"
+ },
+ {
+  "id": "rb-vcarb-01",
+  "name": "RB VCARB 01",
+  "year": 2024,
+  "constructor": "RB",
+  "wiki": "RB VCARB 01"
+ },
+ {
+  "id": "red-bull-racing-rb20",
+  "name": "Red Bull Racing RB20",
+  "year": 2024,
+  "constructor": "Red Bull Racing (chassis)",
+  "wiki": "Red Bull Racing RB20"
+ },
+ {
+  "id": "williams-fw46",
+  "name": "Williams FW46",
+  "year": 2024,
+  "constructor": "Williams",
+  "wiki": "Williams FW46"
+ },
+ {
+  "id": "alpine-a525",
+  "name": "Alpine A525",
+  "year": 2025,
+  "constructor": "Alpine",
+  "wiki": "Alpine A525"
+ },
+ {
+  "id": "aston-martin-amr25",
+  "name": "Aston Martin AMR25",
+  "year": 2025,
+  "constructor": "Aston",
+  "wiki": "Aston Martin AMR25"
+ },
+ {
+  "id": "ferrari-sf-25",
+  "name": "Ferrari SF-25",
+  "year": 2025,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari SF-25"
+ },
+ {
+  "id": "mclaren-mcl39",
+  "name": "McLaren MCL39",
+  "year": 2025,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL39"
+ },
+ {
+  "id": "mercedes-w16",
+  "name": "Mercedes W16",
+  "year": 2025,
+  "constructor": "Mercedes",
+  "wiki": "Mercedes W16"
+ },
+ {
+  "id": "red-bull-racing-rb21",
+  "name": "Red Bull Racing RB21",
+  "year": 2025,
+  "constructor": "Red Bull Racing (chassis)",
+  "wiki": "Red Bull Racing RB21"
+ },
+ {
+  "id": "williams-fw47",
+  "name": "Williams FW47",
+  "year": 2025,
+  "constructor": "Williams",
+  "wiki": "Williams FW47"
+ },
+ {
+  "id": "aston-martin-amr26",
+  "name": "Aston Martin AMR26",
+  "year": 2026,
+  "constructor": "Aston",
+  "wiki": "Aston Martin AMR26"
+ },
+ {
+  "id": "audi-r26",
+  "name": "Audi R26",
+  "year": 2026,
+  "constructor": "Audi",
+  "wiki": "Audi R26"
+ },
+ {
+  "id": "cadillac-mac-26",
+  "name": "Cadillac MAC-26",
+  "year": 2026,
+  "constructor": "Cadillac",
+  "wiki": "Cadillac MAC-26"
+ },
+ {
+  "id": "ferrari-sf-26",
+  "name": "Ferrari SF-26",
+  "year": 2026,
+  "constructor": "Scuderia Ferrari",
+  "wiki": "Ferrari SF-26"
+ },
+ {
+  "id": "haas-vf-26",
+  "name": "Haas VF-26",
+  "year": 2026,
+  "constructor": "Haas F1 Team",
+  "wiki": "Haas VF-26"
+ },
+ {
+  "id": "mclaren-mcl40",
+  "name": "McLaren MCL40",
+  "year": 2026,
+  "constructor": "McLaren",
+  "wiki": "McLaren MCL40"
+ },
+ {
+  "id": "red-bull-racing-rb22",
+  "name": "Red Bull Racing RB22",
+  "year": 2026,
+  "constructor": "Red Bull Racing",
+  "wiki": "Red Bull Racing RB22"
+ },
+ {
+  "id": "williams-fw48",
+  "name": "Williams FW48",
+  "year": 2026,
+  "constructor": "Williams F1 Team",
+  "wiki": "Williams FW48"
+ }
+]

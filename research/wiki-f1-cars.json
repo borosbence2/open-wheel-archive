@@ -1,0 +1,7307 @@
+[
+ {
+  "title": "BMW 269",
+  "name": "BMW 269",
+  "constructor": "",
+  "year": null,
+  "maker": "bmw",
+  "codes": [
+   "269"
+  ]
+ },
+ {
+  "title": "BRM P153",
+  "name": "BRM P153",
+  "constructor": "",
+  "year": null,
+  "maker": "brm",
+  "codes": [
+   "p153"
+  ]
+ },
+ {
+  "title": "BRM P230",
+  "name": "BRM P230",
+  "constructor": "British Racing Motors",
+  "year": null,
+  "maker": "brm",
+  "codes": [
+   "p230"
+  ]
+ },
+ {
+  "title": "Cooper Mark IV",
+  "name": "Cooper Mark IV",
+  "constructor": "Cooper Car Company",
+  "year": null,
+  "maker": "cooper",
+  "codes": []
+ },
+ {
+  "title": "Cooper T53",
+  "name": "Cooper T53",
+  "constructor": "Cooper Car Company",
+  "year": null,
+  "maker": "cooper",
+  "codes": [
+   "t53"
+  ]
+ },
+ {
+  "title": "DAMS GD-01",
+  "name": "DAMS GD-01",
+  "constructor": "DAMS",
+  "year": null,
+  "maker": "dams",
+  "codes": [
+   "gd01"
+  ]
+ },
+ {
+  "title": "EL Special",
+  "name": "EL Special",
+  "constructor": "",
+  "year": null,
+  "maker": "el",
+  "codes": []
+ },
+ {
+  "title": "Ferrari Sigma",
+  "name": "Ferrari Sigma",
+  "constructor": "Pininfarina",
+  "year": null,
+  "maker": "ferrari",
+  "codes": []
+ },
+ {
+  "title": "Hesketh 308E",
+  "name": "Hesketh 308E",
+  "constructor": "Hesketh Racing",
+  "year": null,
+  "maker": "hesketh",
+  "codes": [
+   "308e"
+  ]
+ },
+ {
+  "title": "Honda RC100",
+  "name": "Honda RC-F1 1.5X (Honda RC101 / RC1B-101)",
+  "constructor": "Honda",
+  "year": null,
+  "maker": "honda",
+  "codes": [
+   "rc100"
+  ]
+ },
+ {
+  "title": "HWM 51",
+  "name": "HWM 51",
+  "constructor": "HWM",
+  "year": null,
+  "maker": "hwm",
+  "codes": [
+   "51"
+  ]
+ },
+ {
+  "title": "Larrousse LH95",
+  "name": "Larrousse LH95",
+  "constructor": "Larrousse",
+  "year": null,
+  "maker": "larrousse",
+  "codes": [
+   "lh95"
+  ]
+ },
+ {
+  "title": "Lola B10/30",
+  "name": "Lola B10/30",
+  "constructor": "Lola",
+  "year": null,
+  "maker": "lola",
+  "codes": [
+   "b1030"
+  ]
+ },
+ {
+  "title": "Lola T95/30",
+  "name": "Lola T95/30",
+  "constructor": "Lola",
+  "year": null,
+  "maker": "lola",
+  "codes": [
+   "t9530"
+  ]
+ },
+ {
+  "title": "Lotus 112",
+  "name": "Lotus 112",
+  "constructor": "Lotus",
+  "year": null,
+  "maker": "lotus",
+  "codes": [
+   "112"
+  ]
+ },
+ {
+  "title": "Manor MNR1",
+  "name": "Manor MNR1",
+  "constructor": "Marussia",
+  "year": null,
+  "maker": "manor",
+  "codes": [
+   "mnr1"
+  ]
+ },
+ {
+  "title": "Manor MRT07",
+  "name": "Manor MRT07",
+  "constructor": "Manor",
+  "year": null,
+  "maker": "manor",
+  "codes": [
+   "mrt07"
+  ]
+ },
+ {
+  "title": "McLaren MP4-18",
+  "name": "McLaren MP4-18",
+  "constructor": "McLaren",
+  "year": null,
+  "maker": "mclaren",
+  "codes": [
+   "mp418"
+  ]
+ },
+ {
+  "title": "Minardi PS04",
+  "name": "Minardi PS04",
+  "constructor": "Minardi",
+  "year": null,
+  "maker": "minardi",
+  "codes": [
+   "ps04"
+  ]
+ },
+ {
+  "title": "Prost AP05",
+  "name": "Prost AP05",
+  "constructor": "Prost",
+  "year": null,
+  "maker": "prost",
+  "codes": [
+   "ap05"
+  ]
+ },
+ {
+  "title": "Simca-Gordini T11",
+  "name": "Simca-Gordini T11",
+  "constructor": "Gordini",
+  "year": null,
+  "maker": "simca",
+  "codes": [
+   "t11"
+  ]
+ },
+ {
+  "title": "Simca-Gordini T15",
+  "name": "Simca-Gordini T15",
+  "constructor": "Gordini",
+  "year": null,
+  "maker": "simca",
+  "codes": [
+   "t15"
+  ]
+ },
+ {
+  "title": "Toyota TF101",
+  "name": "Toyota TF101",
+  "constructor": "Toyota",
+  "year": null,
+  "maker": "toyota",
+  "codes": [
+   "tf101"
+  ]
+ },
+ {
+  "title": "Toyota TF110",
+  "name": "Toyota TF110",
+  "constructor": "Toyota",
+  "year": null,
+  "maker": "toyota",
+  "codes": [
+   "tf110"
+  ]
+ },
+ {
+  "title": "Tyrrell 002",
+  "name": "Tyrrell 002",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": null,
+  "maker": "tyrrell",
+  "codes": [
+   "002"
+  ]
+ },
+ {
+  "title": "BRM Type 15",
+  "name": "BRM Type 15",
+  "constructor": "British Racing Motors",
+  "year": 1950,
+  "maker": "brm",
+  "codes": [
+   "15",
+   "type15"
+  ]
+ },
+ {
+  "title": "Ferrari 125 F1",
+  "name": "Ferrari 125 F1",
+  "constructor": "Ferrari",
+  "year": 1950,
+  "maker": "ferrari",
+  "codes": [
+   "125"
+  ]
+ },
+ {
+  "title": "Ferrari 375 F1",
+  "name": "Ferrari 375 F1",
+  "constructor": "Ferrari",
+  "year": 1950,
+  "maker": "ferrari",
+  "codes": [
+   "375"
+  ]
+ },
+ {
+  "title": "Maserati 4CL and 4CLT",
+  "name": "Maserati 4CL",
+  "constructor": "Maserati",
+  "year": 1950,
+  "maker": "maserati",
+  "codes": [
+   "4cl"
+  ]
+ },
+ {
+  "title": "Talbot-Lago T26C",
+  "name": "Talbot-Lago T26C",
+  "constructor": "",
+  "year": 1950,
+  "maker": "talbot",
+  "codes": [
+   "t26c"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 158/159 Alfetta",
+  "name": "Alfa Romeo 158, 159, 159A, 159B, 159M",
+  "constructor": "Alfa Romeo",
+  "year": 1951,
+  "maker": "alfa",
+  "codes": [
+   "158",
+   "159"
+  ]
+ },
+ {
+  "title": "Ferrari 212 F1",
+  "name": "Ferrari 212 F1",
+  "constructor": "Ferrari",
+  "year": 1951,
+  "maker": "ferrari",
+  "codes": [
+   "212"
+  ]
+ },
+ {
+  "title": "Maserati A6GCM",
+  "name": "Maserati A6GCM",
+  "constructor": "",
+  "year": 1951,
+  "maker": "maserati",
+  "codes": [
+   "a6gcm"
+  ]
+ },
+ {
+  "title": "Ferrari Tipo 500",
+  "name": "Ferrari 500",
+  "constructor": "Ferrari",
+  "year": 1952,
+  "maker": "ferrari",
+  "codes": [
+   "500",
+   "tipo500"
+  ]
+ },
+ {
+  "title": "Gordini T16",
+  "name": "Gordini T16",
+  "constructor": "Gordini",
+  "year": 1952,
+  "maker": "gordini",
+  "codes": [
+   "t16"
+  ]
+ },
+ {
+  "title": "Ferrari 553",
+  "name": "Ferrari 553",
+  "constructor": "Ferrari",
+  "year": 1953,
+  "maker": "ferrari",
+  "codes": [
+   "553"
+  ]
+ },
+ {
+  "title": "Lancia D50",
+  "name": "Lancia D50/Ferrari D50",
+  "constructor": "Lancia/Ferrari",
+  "year": 1954,
+  "maker": "lancia",
+  "codes": [
+   "d50"
+  ]
+ },
+ {
+  "title": "Maserati 250F",
+  "name": "Maserati 250F",
+  "constructor": "Maserati",
+  "year": 1954,
+  "maker": "maserati",
+  "codes": [
+   "250f"
+  ]
+ },
+ {
+  "title": "Mercedes-Benz W196",
+  "name": "Mercedes-Benz W196",
+  "constructor": "Mercedes",
+  "year": 1954,
+  "maker": "mercedes",
+  "codes": [
+   "w196"
+  ]
+ },
+ {
+  "title": "Vanwall Grand Prix",
+  "name": "Vanwall Grand Prix",
+  "constructor": "Vanwall",
+  "year": 1954,
+  "maker": "vanwall",
+  "codes": []
+ },
+ {
+  "title": "Connaught Type B",
+  "name": "Connaught Type B",
+  "constructor": "Connaught Engineering",
+  "year": 1955,
+  "maker": "connaught",
+  "codes": []
+ },
+ {
+  "title": "Gordini T32",
+  "name": "Gordini T32",
+  "constructor": "Gordini",
+  "year": 1955,
+  "maker": "gordini",
+  "codes": [
+   "t32"
+  ]
+ },
+ {
+  "title": "BRM P25",
+  "name": "BRM Type 25",
+  "constructor": "British Racing Motors",
+  "year": 1956,
+  "maker": "brm",
+  "codes": [
+   "p25"
+  ]
+ },
+ {
+  "title": "Porsche 718",
+  "name": "Porsche 718",
+  "constructor": "Porsche",
+  "year": 1957,
+  "maker": "porsche",
+  "codes": [
+   "718"
+  ]
+ },
+ {
+  "title": "Cooper T45",
+  "name": "Cooper T45",
+  "constructor": "Cooper Car Company",
+  "year": 1958,
+  "maker": "cooper",
+  "codes": [
+   "t45"
+  ]
+ },
+ {
+  "title": "Ferrari 246 F1",
+  "name": "Ferrari 246 F1",
+  "constructor": "Ferrari",
+  "year": 1958,
+  "maker": "ferrari",
+  "codes": [
+   "246"
+  ]
+ },
+ {
+  "title": "Lotus 12",
+  "name": "Lotus 12",
+  "constructor": "Team Lotus",
+  "year": 1958,
+  "maker": "lotus",
+  "codes": [
+   "12"
+  ]
+ },
+ {
+  "title": "Lotus 16",
+  "name": "Lotus 16",
+  "constructor": "Lotus Cars",
+  "year": 1958,
+  "maker": "lotus",
+  "codes": [
+   "16"
+  ]
+ },
+ {
+  "title": "Aston Martin DBR4",
+  "name": "Aston Martin DBR4",
+  "constructor": "Aston Martin",
+  "year": 1959,
+  "maker": "aston",
+  "codes": [
+   "dbr4"
+  ]
+ },
+ {
+  "title": "Connaught Type C",
+  "name": "Connaught Type C",
+  "constructor": "Connaught Engineering",
+  "year": 1959,
+  "maker": "connaught",
+  "codes": []
+ },
+ {
+  "title": "Cooper T51",
+  "name": "Cooper T51",
+  "constructor": "Cooper Car Company",
+  "year": 1959,
+  "maker": "cooper",
+  "codes": [
+   "t51"
+  ]
+ },
+ {
+  "title": "Aston Martin DBR5",
+  "name": "Aston Martin DBR5",
+  "constructor": "Aston Martin",
+  "year": 1960,
+  "maker": "aston",
+  "codes": [
+   "dbr5"
+  ]
+ },
+ {
+  "title": "BRM P48",
+  "name": "BRM P48",
+  "constructor": "British Racing Motors",
+  "year": 1960,
+  "maker": "brm",
+  "codes": [
+   "p48"
+  ]
+ },
+ {
+  "title": "Ferrari 246 P",
+  "name": "Ferrari 246 P",
+  "constructor": "Ferrari",
+  "year": 1960,
+  "maker": "ferrari",
+  "codes": [
+   "246"
+  ]
+ },
+ {
+  "title": "Lotus 18",
+  "name": "Lotus 18",
+  "constructor": "Team Lotus",
+  "year": 1960,
+  "maker": "lotus",
+  "codes": [
+   "18"
+  ]
+ },
+ {
+  "title": "BRM P57",
+  "name": "BRM P48/57",
+  "constructor": "British Racing Motors",
+  "year": 1961,
+  "maker": "brm",
+  "codes": [
+   "p57"
+  ]
+ },
+ {
+  "title": "Cooper T55",
+  "name": "Cooper T55",
+  "constructor": "Cooper Car Company",
+  "year": 1961,
+  "maker": "cooper",
+  "codes": [
+   "t55"
+  ]
+ },
+ {
+  "title": "Cooper T58",
+  "name": "Cooper T58",
+  "constructor": "Cooper",
+  "year": 1961,
+  "maker": "cooper",
+  "codes": [
+   "t58"
+  ]
+ },
+ {
+  "title": "Ferguson P99",
+  "name": "Ferguson P99",
+  "constructor": "Ferguson",
+  "year": 1961,
+  "maker": "ferguson",
+  "codes": [
+   "p99"
+  ]
+ },
+ {
+  "title": "Ferrari 156 F1",
+  "name": "Ferrari 156",
+  "constructor": "Ferrari",
+  "year": 1961,
+  "maker": "ferrari",
+  "codes": [
+   "156"
+  ]
+ },
+ {
+  "title": "Porsche 787",
+  "name": "Porsche 787",
+  "constructor": "Porsche",
+  "year": 1961,
+  "maker": "porsche",
+  "codes": [
+   "787"
+  ]
+ },
+ {
+  "title": "Brabham BT3",
+  "name": "Brabham BT3",
+  "constructor": "Motor Racing Developments",
+  "year": 1962,
+  "maker": "brabham",
+  "codes": [
+   "bt3"
+  ]
+ },
+ {
+  "title": "Cooper T60",
+  "name": "Cooper T60",
+  "constructor": "Cooper Car Company",
+  "year": 1962,
+  "maker": "cooper",
+  "codes": [
+   "t60"
+  ]
+ },
+ {
+  "title": "Lola Mk4",
+  "name": "Lola Mk4/4A",
+  "constructor": "Lola Cars",
+  "year": 1962,
+  "maker": "lola",
+  "codes": [
+   "mk4"
+  ]
+ },
+ {
+  "title": "Lotus 24",
+  "name": "Lotus 24",
+  "constructor": "Team Lotus",
+  "year": 1962,
+  "maker": "lotus",
+  "codes": [
+   "24"
+  ]
+ },
+ {
+  "title": "Lotus 25",
+  "name": "Lotus 25",
+  "constructor": "Team Lotus",
+  "year": 1962,
+  "maker": "lotus",
+  "codes": [
+   "25"
+  ]
+ },
+ {
+  "title": "Porsche 804",
+  "name": "Porsche 804",
+  "constructor": "Porsche",
+  "year": 1962,
+  "maker": "porsche",
+  "codes": [
+   "804"
+  ]
+ },
+ {
+  "title": "Zerex Special",
+  "name": "Zerex Special",
+  "constructor": "Cooper Car Company (originally)",
+  "year": 1962,
+  "maker": "zerex",
+  "codes": []
+ },
+ {
+  "title": "Brabham BT7",
+  "name": "Brabham BT7",
+  "constructor": "Motor Racing Developments",
+  "year": 1963,
+  "maker": "brabham",
+  "codes": [
+   "bt7"
+  ]
+ },
+ {
+  "title": "BRM P61",
+  "name": "BRM P61",
+  "constructor": "British Racing Motors",
+  "year": 1963,
+  "maker": "brm",
+  "codes": [
+   "p61"
+  ]
+ },
+ {
+  "title": "Cooper T66",
+  "name": "Cooper T66",
+  "constructor": "Cooper Car Company",
+  "year": 1963,
+  "maker": "cooper",
+  "codes": [
+   "t66"
+  ]
+ },
+ {
+  "title": "Brabham BT10",
+  "name": "Brabham BT10",
+  "constructor": "Brabham",
+  "year": 1964,
+  "maker": "brabham",
+  "codes": [
+   "bt10"
+  ]
+ },
+ {
+  "title": "Brabham BT11",
+  "name": "Repco Brabham BT11",
+  "constructor": "Motor Racing Developments",
+  "year": 1964,
+  "maker": "brabham",
+  "codes": [
+   "bt11"
+  ]
+ },
+ {
+  "title": "BRM P261",
+  "name": "BRM P261",
+  "constructor": "British Racing Motors",
+  "year": 1964,
+  "maker": "brm",
+  "codes": [
+   "p261"
+  ]
+ },
+ {
+  "title": "BRM P67",
+  "name": "BRM P67",
+  "constructor": "British Racing Motors",
+  "year": 1964,
+  "maker": "brm",
+  "codes": [
+   "p67"
+  ]
+ },
+ {
+  "title": "Cooper T73",
+  "name": "Cooper T73",
+  "constructor": "Cooper Car Company",
+  "year": 1964,
+  "maker": "cooper",
+  "codes": [
+   "t73"
+  ]
+ },
+ {
+  "title": "Cooper T77",
+  "name": "Cooper T77",
+  "constructor": "Cooper Car Company",
+  "year": 1964,
+  "maker": "cooper",
+  "codes": [
+   "t77"
+  ]
+ },
+ {
+  "title": "Ferrari 158",
+  "name": "Ferrari 158",
+  "constructor": "Ferrari",
+  "year": 1964,
+  "maker": "ferrari",
+  "codes": [
+   "158"
+  ]
+ },
+ {
+  "title": "Honda RA271",
+  "name": "Honda RA271",
+  "constructor": "Honda Motor Co., Ltd.",
+  "year": 1964,
+  "maker": "honda",
+  "codes": [
+   "ra271"
+  ]
+ },
+ {
+  "title": "Lotus 33",
+  "name": "Lotus 33",
+  "constructor": "Team Lotus",
+  "year": 1964,
+  "maker": "lotus",
+  "codes": [
+   "33"
+  ]
+ },
+ {
+  "title": "Honda RA272",
+  "name": "Honda RA272",
+  "constructor": "Honda",
+  "year": 1965,
+  "maker": "honda",
+  "codes": [
+   "ra272"
+  ]
+ },
+ {
+  "title": "Brabham BT19",
+  "name": "Brabham BT19",
+  "constructor": "Motor Racing Developments",
+  "year": 1966,
+  "maker": "brabham",
+  "codes": [
+   "bt19"
+  ]
+ },
+ {
+  "title": "Brabham BT20",
+  "name": "Brabham BT20",
+  "constructor": "Brabham",
+  "year": 1966,
+  "maker": "brabham",
+  "codes": [
+   "bt20"
+  ]
+ },
+ {
+  "title": "BRM P83",
+  "name": "BRM P83",
+  "constructor": "British Racing Motors",
+  "year": 1966,
+  "maker": "brm",
+  "codes": [
+   "p83"
+  ]
+ },
+ {
+  "title": "Cooper T81",
+  "name": "Cooper T81",
+  "constructor": "Cooper Car Company",
+  "year": 1966,
+  "maker": "cooper",
+  "codes": [
+   "t81"
+  ]
+ },
+ {
+  "title": "Eagle Mk1",
+  "name": "Eagle Mk1 (T1G)",
+  "constructor": "All American Racers",
+  "year": 1966,
+  "maker": "eagle",
+  "codes": [
+   "mk1"
+  ]
+ },
+ {
+  "title": "Ferrari 246 F1-66",
+  "name": "Ferrari 246 Tasman",
+  "constructor": "Scuderia Ferrari",
+  "year": 1966,
+  "maker": "ferrari",
+  "codes": [
+   "246"
+  ]
+ },
+ {
+  "title": "Ferrari 312",
+  "name": "Ferrari 312",
+  "constructor": "Scuderia Ferrari",
+  "year": 1966,
+  "maker": "ferrari",
+  "codes": [
+   "312"
+  ]
+ },
+ {
+  "title": "Honda RA273",
+  "name": "Honda RA273",
+  "constructor": "Honda",
+  "year": 1966,
+  "maker": "honda",
+  "codes": [
+   "ra273"
+  ]
+ },
+ {
+  "title": "Lotus 43",
+  "name": "Lotus 43",
+  "constructor": "Team Lotus",
+  "year": 1966,
+  "maker": "lotus",
+  "codes": [
+   "43"
+  ]
+ },
+ {
+  "title": "Matra MS5",
+  "name": "Matra MS5",
+  "constructor": "Matra Sports",
+  "year": 1966,
+  "maker": "matra",
+  "codes": [
+   "ms5"
+  ]
+ },
+ {
+  "title": "McLaren M2B",
+  "name": "McLaren M2B",
+  "constructor": "Bruce McLaren Motor Racing",
+  "year": 1966,
+  "maker": "mclaren",
+  "codes": [
+   "m2b"
+  ]
+ },
+ {
+  "title": "Brabham BT24",
+  "name": "Brabham BT24",
+  "constructor": "Motor Racing Developments",
+  "year": 1967,
+  "maker": "brabham",
+  "codes": [
+   "bt24"
+  ]
+ },
+ {
+  "title": "BRM P115",
+  "name": "BRM P115",
+  "constructor": "British Racing Motors",
+  "year": 1967,
+  "maker": "brm",
+  "codes": [
+   "p115"
+  ]
+ },
+ {
+  "title": "Cooper T86",
+  "name": "Cooper T86",
+  "constructor": "Cooper Car Company",
+  "year": 1967,
+  "maker": "cooper",
+  "codes": [
+   "t86"
+  ]
+ },
+ {
+  "title": "Honda RA300",
+  "name": "Honda RA300",
+  "constructor": "Honda R&D",
+  "year": 1967,
+  "maker": "honda",
+  "codes": [
+   "ra300"
+  ]
+ },
+ {
+  "title": "Lotus 49",
+  "name": "Lotus 49",
+  "constructor": "Lotus",
+  "year": 1967,
+  "maker": "lotus",
+  "codes": [
+   "49"
+  ]
+ },
+ {
+  "title": "Matra MS7",
+  "name": "Matra MS7",
+  "constructor": "Matra",
+  "year": 1967,
+  "maker": "matra",
+  "codes": [
+   "ms7"
+  ]
+ },
+ {
+  "title": "McLaren M4B",
+  "name": "McLaren M4B",
+  "constructor": "Trojan (manufacturer)",
+  "year": 1967,
+  "maker": "mclaren",
+  "codes": [
+   "m4b"
+  ]
+ },
+ {
+  "title": "McLaren M5A",
+  "name": "McLaren M5A",
+  "constructor": "Bruce McLaren Motor Racing",
+  "year": 1967,
+  "maker": "mclaren",
+  "codes": [
+   "m5a"
+  ]
+ },
+ {
+  "title": "Alpine A350",
+  "name": "Alpine A350",
+  "constructor": "",
+  "year": 1968,
+  "maker": "alpine",
+  "codes": [
+   "a350"
+  ]
+ },
+ {
+  "title": "Brabham BT26",
+  "name": "Brabham BT26",
+  "constructor": "Motor Racing Developments",
+  "year": 1968,
+  "maker": "brabham",
+  "codes": [
+   "bt26"
+  ]
+ },
+ {
+  "title": "BRM P126",
+  "name": "BRM P126",
+  "constructor": "British Racing Motors",
+  "year": 1968,
+  "maker": "brm",
+  "codes": [
+   "p126"
+  ]
+ },
+ {
+  "title": "BRM P133",
+  "name": "BRM P133",
+  "constructor": "British Racing Motors",
+  "year": 1968,
+  "maker": "brm",
+  "codes": [
+   "p133"
+  ]
+ },
+ {
+  "title": "BRM P138",
+  "name": "BRM P138",
+  "constructor": "British Racing Motors",
+  "year": 1968,
+  "maker": "brm",
+  "codes": [
+   "p138"
+  ]
+ },
+ {
+  "title": "Honda RA301",
+  "name": "Honda RA301",
+  "constructor": "Honda R&D",
+  "year": 1968,
+  "maker": "honda",
+  "codes": [
+   "ra301"
+  ]
+ },
+ {
+  "title": "Honda RA302",
+  "name": "Honda RA302",
+  "constructor": "Honda R&D",
+  "year": 1968,
+  "maker": "honda",
+  "codes": [
+   "ra302"
+  ]
+ },
+ {
+  "title": "Lotus 56",
+  "name": "Lotus 56",
+  "constructor": "Team Lotus",
+  "year": 1968,
+  "maker": "lotus",
+  "codes": [
+   "56"
+  ]
+ },
+ {
+  "title": "Matra MS10",
+  "name": "Matra MS10",
+  "constructor": "Matra",
+  "year": 1968,
+  "maker": "matra",
+  "codes": [
+   "ms10"
+  ]
+ },
+ {
+  "title": "Matra MS11",
+  "name": "Matra MS11",
+  "constructor": "Matra",
+  "year": 1968,
+  "maker": "matra",
+  "codes": [
+   "ms11"
+  ]
+ },
+ {
+  "title": "Matra MS9",
+  "name": "Matra MS9",
+  "constructor": "Matra",
+  "year": 1968,
+  "maker": "matra",
+  "codes": [
+   "ms9"
+  ]
+ },
+ {
+  "title": "McLaren M7A",
+  "name": "McLaren M7A",
+  "constructor": "McLaren",
+  "year": 1968,
+  "maker": "mclaren",
+  "codes": [
+   "m7a"
+  ]
+ },
+ {
+  "title": "BRM P139",
+  "name": "BRM P139",
+  "constructor": "British Racing Motors",
+  "year": 1969,
+  "maker": "brm",
+  "codes": [
+   "p139"
+  ]
+ },
+ {
+  "title": "Lotus 63",
+  "name": "Lotus 63",
+  "constructor": "Team Lotus",
+  "year": 1969,
+  "maker": "lotus",
+  "codes": [
+   "63"
+  ]
+ },
+ {
+  "title": "Matra MS80",
+  "name": "Matra MS80",
+  "constructor": "Matra",
+  "year": 1969,
+  "maker": "matra",
+  "codes": [
+   "ms80"
+  ]
+ },
+ {
+  "title": "Matra MS84",
+  "name": "Matra MS84",
+  "constructor": "Matra",
+  "year": 1969,
+  "maker": "matra",
+  "codes": [
+   "ms84"
+  ]
+ },
+ {
+  "title": "Brabham BT33",
+  "name": "Brabham BT33",
+  "constructor": "Motor Racing Developments",
+  "year": 1970,
+  "maker": "brabham",
+  "codes": [
+   "bt33"
+  ]
+ },
+ {
+  "title": "Ferrari 312B",
+  "name": "Ferrari 312B",
+  "constructor": "Scuderia Ferrari",
+  "year": 1970,
+  "maker": "ferrari",
+  "codes": [
+   "312b"
+  ]
+ },
+ {
+  "title": "Lotus 72",
+  "name": "Lotus 72",
+  "constructor": "Team Lotus",
+  "year": 1970,
+  "maker": "lotus",
+  "codes": [
+   "72"
+  ]
+ },
+ {
+  "title": "March 701",
+  "name": "March 701",
+  "constructor": "March Engineering",
+  "year": 1970,
+  "maker": "march",
+  "codes": [
+   "701"
+  ]
+ },
+ {
+  "title": "Matra MS120",
+  "name": "Matra MS120",
+  "constructor": "Matra",
+  "year": 1970,
+  "maker": "matra",
+  "codes": [
+   "ms120"
+  ]
+ },
+ {
+  "title": "McLaren M14A",
+  "name": "McLaren M14A",
+  "constructor": "McLaren Racing",
+  "year": 1970,
+  "maker": "mclaren",
+  "codes": [
+   "m14a"
+  ]
+ },
+ {
+  "title": "Surtees TS7",
+  "name": "Surtees TS7",
+  "constructor": "Surtees",
+  "year": 1970,
+  "maker": "surtees",
+  "codes": [
+   "ts7"
+  ]
+ },
+ {
+  "title": "Tyrrell 001",
+  "name": "Tyrrell 001",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1970,
+  "maker": "tyrrell",
+  "codes": [
+   "001"
+  ]
+ },
+ {
+  "title": "Brabham BT34",
+  "name": "Brabham BT34",
+  "constructor": "Brabham",
+  "year": 1971,
+  "maker": "brabham",
+  "codes": [
+   "bt34"
+  ]
+ },
+ {
+  "title": "BRM P160",
+  "name": "BRM P160",
+  "constructor": "British Racing Motors",
+  "year": 1971,
+  "maker": "brm",
+  "codes": [
+   "p160"
+  ]
+ },
+ {
+  "title": "March 711",
+  "name": "March 711",
+  "constructor": "March Engineering",
+  "year": 1971,
+  "maker": "march",
+  "codes": [
+   "711"
+  ]
+ },
+ {
+  "title": "McLaren M19A",
+  "name": "McLaren M19A",
+  "constructor": "McLaren Racing",
+  "year": 1971,
+  "maker": "mclaren",
+  "codes": [
+   "m19a"
+  ]
+ },
+ {
+  "title": "Surtees TS9",
+  "name": "Surtees TS9",
+  "constructor": "Surtees",
+  "year": 1971,
+  "maker": "surtees",
+  "codes": [
+   "ts9"
+  ]
+ },
+ {
+  "title": "Tyrrell 003",
+  "name": "Tyrrell 003",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1971,
+  "maker": "tyrrell",
+  "codes": [
+   "003"
+  ]
+ },
+ {
+  "title": "Brabham BT37",
+  "name": "Brabham BT37",
+  "constructor": "Brabham",
+  "year": 1972,
+  "maker": "brabham",
+  "codes": [
+   "bt37"
+  ]
+ },
+ {
+  "title": "BRM P180",
+  "name": "BRM P180",
+  "constructor": "British Racing Motors",
+  "year": 1972,
+  "maker": "brm",
+  "codes": [
+   "p180"
+  ]
+ },
+ {
+  "title": "March 721",
+  "name": "March 721",
+  "constructor": "",
+  "year": 1972,
+  "maker": "march",
+  "codes": [
+   "721"
+  ]
+ },
+ {
+  "title": "Surtees TS14",
+  "name": "Surtees TS14",
+  "constructor": "Surtees",
+  "year": 1972,
+  "maker": "surtees",
+  "codes": [
+   "ts14"
+  ]
+ },
+ {
+  "title": "Tyrrell 004",
+  "name": "Tyrrell 004",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1972,
+  "maker": "tyrrell",
+  "codes": [
+   "004"
+  ]
+ },
+ {
+  "title": "Tyrrell 005",
+  "name": "Tyrrell 005",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1972,
+  "maker": "tyrrell",
+  "codes": [
+   "005"
+  ]
+ },
+ {
+  "title": "Tyrrell 006",
+  "name": "Tyrrell 006",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1972,
+  "maker": "tyrrell",
+  "codes": [
+   "006"
+  ]
+ },
+ {
+  "title": "Brabham BT42",
+  "name": "Brabham BT42",
+  "constructor": "",
+  "year": 1973,
+  "maker": "brabham",
+  "codes": [
+   "bt42"
+  ]
+ },
+ {
+  "title": "March 731",
+  "name": "March 731",
+  "constructor": "March Engineering",
+  "year": 1973,
+  "maker": "march",
+  "codes": [
+   "731"
+  ]
+ },
+ {
+  "title": "McLaren M23",
+  "name": "McLaren M23",
+  "constructor": "McLaren Racing",
+  "year": 1973,
+  "maker": "mclaren",
+  "codes": [
+   "m23"
+  ]
+ },
+ {
+  "title": "Shadow DN1",
+  "name": "Shadow DN1",
+  "constructor": "Shadow Racing Cars",
+  "year": 1973,
+  "maker": "shadow",
+  "codes": [
+   "dn1"
+  ]
+ },
+ {
+  "title": "Williams FW",
+  "name": "Iso–Marlboro IR",
+  "constructor": "Iso–Marlboro/Williams",
+  "year": 1973,
+  "maker": "williams",
+  "codes": []
+ },
+ {
+  "title": "Brabham BT44",
+  "name": "Brabham BT44",
+  "constructor": "Brabham",
+  "year": 1974,
+  "maker": "brabham",
+  "codes": [
+   "bt44"
+  ]
+ },
+ {
+  "title": "BRM P201",
+  "name": "BRM P201",
+  "constructor": "British Racing Motors",
+  "year": 1974,
+  "maker": "brm",
+  "codes": [
+   "p201"
+  ]
+ },
+ {
+  "title": "Chris Amon Racing",
+  "name": "Amon AF101",
+  "constructor": "Chris Amon Racing",
+  "year": 1974,
+  "maker": "chris",
+  "codes": []
+ },
+ {
+  "title": "Lola T370",
+  "name": "Lola T370",
+  "constructor": "Lola",
+  "year": 1974,
+  "maker": "lola",
+  "codes": [
+   "t370"
+  ]
+ },
+ {
+  "title": "Lotus 76",
+  "name": "Lotus 76 (John Player Special Mk.I)",
+  "constructor": "Team Lotus",
+  "year": 1974,
+  "maker": "lotus",
+  "codes": [
+   "76"
+  ]
+ },
+ {
+  "title": "March 741",
+  "name": "March 741",
+  "constructor": "",
+  "year": 1974,
+  "maker": "march",
+  "codes": [
+   "741"
+  ]
+ },
+ {
+  "title": "Parnelli VPJ4",
+  "name": "Parnelli VPJ4",
+  "constructor": "Parnelli",
+  "year": 1974,
+  "maker": "parnelli",
+  "codes": [
+   "vpj4"
+  ]
+ },
+ {
+  "title": "Penske PC1",
+  "name": "Penske PC1",
+  "constructor": "Team Penske",
+  "year": 1974,
+  "maker": "penske",
+  "codes": [
+   "pc1"
+  ]
+ },
+ {
+  "title": "Shadow DN3",
+  "name": "Shadow DN3",
+  "constructor": "Shadow Racing Cars",
+  "year": 1974,
+  "maker": "shadow",
+  "codes": [
+   "dn3"
+  ]
+ },
+ {
+  "title": "Surtees TS16",
+  "name": "Surtees TS16",
+  "constructor": "Surtees",
+  "year": 1974,
+  "maker": "surtees",
+  "codes": [
+   "ts16"
+  ]
+ },
+ {
+  "title": "Tyrrell 007",
+  "name": "Tyrrell 007",
+  "constructor": "Tyrrell",
+  "year": 1974,
+  "maker": "tyrrell",
+  "codes": [
+   "007"
+  ]
+ },
+ {
+  "title": "Ferrari 312T",
+  "name": "Ferrari 312T",
+  "constructor": "Scuderia Ferrari",
+  "year": 1975,
+  "maker": "ferrari",
+  "codes": [
+   "312t"
+  ]
+ },
+ {
+  "title": "Fittipaldi FD",
+  "name": "Fittipaldi FD",
+  "constructor": "Fittipaldi",
+  "year": 1975,
+  "maker": "fittipaldi",
+  "codes": []
+ },
+ {
+  "title": "Hesketh 308C",
+  "name": "Hesketh 308C",
+  "constructor": "Hesketh/Wolf–Williams",
+  "year": 1975,
+  "maker": "hesketh",
+  "codes": [
+   "308c"
+  ]
+ },
+ {
+  "title": "Hill GH1",
+  "name": "Hill GH1 (Lola T371)",
+  "constructor": "Lola/Hill",
+  "year": 1975,
+  "maker": "hill",
+  "codes": [
+   "gh1"
+  ]
+ },
+ {
+  "title": "March 751",
+  "name": "March 751",
+  "constructor": "",
+  "year": 1975,
+  "maker": "march",
+  "codes": [
+   "751"
+  ]
+ },
+ {
+  "title": "Shadow DN5",
+  "name": "Shadow DN5",
+  "constructor": "Shadow Racing Cars",
+  "year": 1975,
+  "maker": "shadow",
+  "codes": [
+   "dn5"
+  ]
+ },
+ {
+  "title": "Shadow DN7",
+  "name": "Shadow DN7",
+  "constructor": "Shadow Racing Cars",
+  "year": 1975,
+  "maker": "shadow",
+  "codes": [
+   "dn7"
+  ]
+ },
+ {
+  "title": "Williams FW04",
+  "name": "Williams FW04",
+  "constructor": "Williams / Wolf–Williams / McGuire",
+  "year": 1975,
+  "maker": "williams",
+  "codes": [
+   "fw04"
+  ]
+ },
+ {
+  "title": "Brabham BT45",
+  "name": "Brabham BT45",
+  "constructor": "Brabham",
+  "year": 1976,
+  "maker": "brabham",
+  "codes": [
+   "bt45"
+  ]
+ },
+ {
+  "title": "Ligier JS5",
+  "name": "Ligier JS5",
+  "constructor": "Ligier",
+  "year": 1976,
+  "maker": "ligier",
+  "codes": [
+   "js5"
+  ]
+ },
+ {
+  "title": "Lotus 77",
+  "name": "Lotus 77 (John Player Special Mk.II)",
+  "constructor": "Team Lotus",
+  "year": 1976,
+  "maker": "lotus",
+  "codes": [
+   "77"
+  ]
+ },
+ {
+  "title": "March 761",
+  "name": "March 761",
+  "constructor": "March Engineering",
+  "year": 1976,
+  "maker": "march",
+  "codes": [
+   "761"
+  ]
+ },
+ {
+  "title": "McLaren M26",
+  "name": "McLaren M26",
+  "constructor": "McLaren Racing",
+  "year": 1976,
+  "maker": "mclaren",
+  "codes": [
+   "m26"
+  ]
+ },
+ {
+  "title": "Penske PC3",
+  "name": "Penske PC3",
+  "constructor": "Penske",
+  "year": 1976,
+  "maker": "penske",
+  "codes": [
+   "pc3"
+  ]
+ },
+ {
+  "title": "Penske PC4",
+  "name": "Penske PC4",
+  "constructor": "Team Penske",
+  "year": 1976,
+  "maker": "penske",
+  "codes": [
+   "pc4"
+  ]
+ },
+ {
+  "title": "Shadow DN8",
+  "name": "Shadow DN8",
+  "constructor": "Shadow Racing Cars",
+  "year": 1976,
+  "maker": "shadow",
+  "codes": [
+   "dn8"
+  ]
+ },
+ {
+  "title": "Surtees TS19",
+  "name": "Surtees TS19",
+  "constructor": "Surtees",
+  "year": 1976,
+  "maker": "surtees",
+  "codes": [
+   "ts19"
+  ]
+ },
+ {
+  "title": "Tyrrell P34",
+  "name": "Tyrrell P34",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1976,
+  "maker": "tyrrell",
+  "codes": [
+   "p34"
+  ]
+ },
+ {
+  "title": "BRM P207",
+  "name": "BRM P207",
+  "constructor": "British Racing Motors",
+  "year": 1977,
+  "maker": "brm",
+  "codes": [
+   "p207"
+  ]
+ },
+ {
+  "title": "Fittipaldi F5",
+  "name": "Fittipaldi F5/F5A",
+  "constructor": "Fittipaldi Automotive",
+  "year": 1977,
+  "maker": "fittipaldi",
+  "codes": [
+   "f5"
+  ]
+ },
+ {
+  "title": "Ligier JS7",
+  "name": "Ligier JS7",
+  "constructor": "Ligier",
+  "year": 1977,
+  "maker": "ligier",
+  "codes": [
+   "js7"
+  ]
+ },
+ {
+  "title": "Lotus 78",
+  "name": "Lotus 78 (John Player Special Mk. III)",
+  "constructor": "Team Lotus",
+  "year": 1977,
+  "maker": "lotus",
+  "codes": [
+   "78"
+  ]
+ },
+ {
+  "title": "Renault RS01",
+  "name": "Renault RS01",
+  "constructor": "Renault",
+  "year": 1977,
+  "maker": "renault",
+  "codes": [
+   "rs01"
+  ]
+ },
+ {
+  "title": "Wolf WR1",
+  "name": "Wolf WR1-4",
+  "constructor": "Walter Wolf Racing",
+  "year": 1977,
+  "maker": "wolf",
+  "codes": [
+   "wr1"
+  ]
+ },
+ {
+  "title": "Wolf WR5",
+  "name": "Wolf WR5/6",
+  "constructor": "Walter Wolf Racing",
+  "year": 1977,
+  "maker": "wolf",
+  "codes": [
+   "wr5"
+  ]
+ },
+ {
+  "title": "Arrows A1",
+  "name": "Arrows A1",
+  "constructor": "Arrows Grand Prix International",
+  "year": 1978,
+  "maker": "arrows",
+  "codes": [
+   "a1"
+  ]
+ },
+ {
+  "title": "Arrows FA1",
+  "name": "Arrows FA1",
+  "constructor": "Arrows",
+  "year": 1978,
+  "maker": "arrows",
+  "codes": [
+   "fa1"
+  ]
+ },
+ {
+  "title": "ATS D1",
+  "name": "ATS D1",
+  "constructor": "ATS",
+  "year": 1978,
+  "maker": "ats",
+  "codes": [
+   "d1"
+  ]
+ },
+ {
+  "title": "ATS HS1",
+  "name": "ATS HS1",
+  "constructor": "ATS",
+  "year": 1978,
+  "maker": "ats",
+  "codes": [
+   "hs1"
+  ]
+ },
+ {
+  "title": "Brabham BT46",
+  "name": "Brabham BT46",
+  "constructor": "Brabham",
+  "year": 1978,
+  "maker": "brabham",
+  "codes": [
+   "bt46"
+  ]
+ },
+ {
+  "title": "Ligier JS9",
+  "name": "Ligier JS9",
+  "constructor": "Ligier",
+  "year": 1978,
+  "maker": "ligier",
+  "codes": [
+   "js9"
+  ]
+ },
+ {
+  "title": "Lotus 79",
+  "name": "Lotus 79 (John Player Special Mk. IV)",
+  "constructor": "Team Lotus",
+  "year": 1978,
+  "maker": "lotus",
+  "codes": [
+   "79"
+  ]
+ },
+ {
+  "title": "Shadow DN9",
+  "name": "Shadow DN9",
+  "constructor": "Shadow Racing Cars",
+  "year": 1978,
+  "maker": "shadow",
+  "codes": [
+   "dn9"
+  ]
+ },
+ {
+  "title": "Surtees TS20",
+  "name": "Surtees TS20",
+  "constructor": "Surtees",
+  "year": 1978,
+  "maker": "surtees",
+  "codes": [
+   "ts20"
+  ]
+ },
+ {
+  "title": "Tyrrell 008",
+  "name": "Tyrrell 008",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1978,
+  "maker": "tyrrell",
+  "codes": [
+   "008"
+  ]
+ },
+ {
+  "title": "Williams FW06",
+  "name": "Williams FW06",
+  "constructor": "Williams",
+  "year": 1978,
+  "maker": "williams",
+  "codes": [
+   "fw06"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 177",
+  "name": "Alfa Romeo 177",
+  "constructor": "Alfa Romeo",
+  "year": 1979,
+  "maker": "alfa",
+  "codes": [
+   "177"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 179",
+  "name": "Alfa Romeo 179",
+  "constructor": "Alfa Romeo",
+  "year": 1979,
+  "maker": "alfa",
+  "codes": [
+   "179"
+  ]
+ },
+ {
+  "title": "Arrows A2",
+  "name": "Arrows A2",
+  "constructor": "Arrows",
+  "year": 1979,
+  "maker": "arrows",
+  "codes": [
+   "a2"
+  ]
+ },
+ {
+  "title": "ATS D2",
+  "name": "ATS D2",
+  "constructor": "ATS",
+  "year": 1979,
+  "maker": "ats",
+  "codes": [
+   "d2"
+  ]
+ },
+ {
+  "title": "Brabham BT48",
+  "name": "Brabham BT48",
+  "constructor": "Brabham",
+  "year": 1979,
+  "maker": "brabham",
+  "codes": [
+   "bt48"
+  ]
+ },
+ {
+  "title": "Brabham BT49",
+  "name": "Brabham BT49",
+  "constructor": "Brabham",
+  "year": 1979,
+  "maker": "brabham",
+  "codes": [
+   "bt49"
+  ]
+ },
+ {
+  "title": "Ensign N179",
+  "name": "Ensign N179",
+  "constructor": "Team Ensign",
+  "year": 1979,
+  "maker": "ensign",
+  "codes": [
+   "n179"
+  ]
+ },
+ {
+  "title": "Fittipaldi F6",
+  "name": "Fittipaldi F6/F6A",
+  "constructor": "Fittipaldi Automotive",
+  "year": 1979,
+  "maker": "fittipaldi",
+  "codes": [
+   "f6"
+  ]
+ },
+ {
+  "title": "Ligier JS11",
+  "name": "Ligier JS11",
+  "constructor": "Ligier",
+  "year": 1979,
+  "maker": "ligier",
+  "codes": [
+   "js11"
+  ]
+ },
+ {
+  "title": "Lotus 80",
+  "name": "Lotus 80",
+  "constructor": "Team Lotus",
+  "year": 1979,
+  "maker": "lotus",
+  "codes": [
+   "80"
+  ]
+ },
+ {
+  "title": "McLaren M28",
+  "name": "McLaren M28",
+  "constructor": "McLaren",
+  "year": 1979,
+  "maker": "mclaren",
+  "codes": [
+   "m28"
+  ]
+ },
+ {
+  "title": "McLaren M29",
+  "name": "McLaren M29",
+  "constructor": "McLaren",
+  "year": 1979,
+  "maker": "mclaren",
+  "codes": [
+   "m29"
+  ]
+ },
+ {
+  "title": "Renault RS10",
+  "name": "Renault RS10 (RS10 RS11 RS12)",
+  "constructor": "Renault",
+  "year": 1979,
+  "maker": "renault",
+  "codes": [
+   "rs10"
+  ]
+ },
+ {
+  "title": "Tyrrell 009",
+  "name": "Tyrrell 009",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1979,
+  "maker": "tyrrell",
+  "codes": [
+   "009"
+  ]
+ },
+ {
+  "title": "Williams FW07",
+  "name": "Williams FW07",
+  "constructor": "Williams",
+  "year": 1979,
+  "maker": "williams",
+  "codes": [
+   "fw07"
+  ]
+ },
+ {
+  "title": "Wolf WR7",
+  "name": "Wolf WR7",
+  "constructor": "Wolf/Fittipaldi",
+  "year": 1979,
+  "maker": "wolf",
+  "codes": [
+   "wr7"
+  ]
+ },
+ {
+  "title": "Arrows A3",
+  "name": "Arrows A3",
+  "constructor": "Arrows",
+  "year": 1980,
+  "maker": "arrows",
+  "codes": [
+   "a3"
+  ]
+ },
+ {
+  "title": "Lotus 81",
+  "name": "Lotus 81",
+  "constructor": "Lotus",
+  "year": 1980,
+  "maker": "lotus",
+  "codes": [
+   "81"
+  ]
+ },
+ {
+  "title": "McLaren M30",
+  "name": "McLaren M30",
+  "constructor": "McLaren",
+  "year": 1980,
+  "maker": "mclaren",
+  "codes": [
+   "m30"
+  ]
+ },
+ {
+  "title": "Renault RE20",
+  "name": "Renault RE20",
+  "constructor": "Renault",
+  "year": 1980,
+  "maker": "renault",
+  "codes": [
+   "re20"
+  ]
+ },
+ {
+  "title": "Shadow DN11",
+  "name": "Shadow DN11",
+  "constructor": "Shadow Racing Cars",
+  "year": 1980,
+  "maker": "shadow",
+  "codes": [
+   "dn11"
+  ]
+ },
+ {
+  "title": "Shadow DN12",
+  "name": "Shadow DN12",
+  "constructor": "Shadow Racing Cars",
+  "year": 1980,
+  "maker": "shadow",
+  "codes": [
+   "dn12"
+  ]
+ },
+ {
+  "title": "Tyrrell 010",
+  "name": "Tyrrell 010",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1980,
+  "maker": "tyrrell",
+  "codes": [
+   "010"
+  ]
+ },
+ {
+  "title": "ATS D5",
+  "name": "ATS HGS1",
+  "constructor": "ATS",
+  "year": 1981,
+  "maker": "ats",
+  "codes": [
+   "d5"
+  ]
+ },
+ {
+  "title": "Ferrari 126C",
+  "name": "Ferrari 126C",
+  "constructor": "Scuderia Ferrari",
+  "year": 1981,
+  "maker": "ferrari",
+  "codes": [
+   "126c"
+  ]
+ },
+ {
+  "title": "Ligier JS17",
+  "name": "Ligier JS17",
+  "constructor": "Ligier",
+  "year": 1981,
+  "maker": "ligier",
+  "codes": [
+   "js17"
+  ]
+ },
+ {
+  "title": "Lotus 87",
+  "name": "Lotus 87",
+  "constructor": "Lotus",
+  "year": 1981,
+  "maker": "lotus",
+  "codes": [
+   "87"
+  ]
+ },
+ {
+  "title": "Lotus 88",
+  "name": "Lotus 88",
+  "constructor": "Team Lotus",
+  "year": 1981,
+  "maker": "lotus",
+  "codes": [
+   "88"
+  ]
+ },
+ {
+  "title": "March 811",
+  "name": "March 811",
+  "constructor": "March Engineering",
+  "year": 1981,
+  "maker": "march",
+  "codes": [
+   "811"
+  ]
+ },
+ {
+  "title": "McLaren MP4/1",
+  "name": "McLaren MP4",
+  "constructor": "McLaren",
+  "year": 1981,
+  "maker": "mclaren",
+  "codes": [
+   "mp41"
+  ]
+ },
+ {
+  "title": "Renault RE30",
+  "name": "Renault RE30",
+  "constructor": "Renault",
+  "year": 1981,
+  "maker": "renault",
+  "codes": [
+   "re30"
+  ]
+ },
+ {
+  "title": "Toleman TG181",
+  "name": "Toleman TG181",
+  "constructor": "Toleman",
+  "year": 1981,
+  "maker": "toleman",
+  "codes": [
+   "tg181"
+  ]
+ },
+ {
+  "title": "Tyrrell 011",
+  "name": "Tyrrell 011",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1981,
+  "maker": "tyrrell",
+  "codes": [
+   "011"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 182",
+  "name": "Alfa Romeo 182",
+  "constructor": "Alfa Romeo",
+  "year": 1982,
+  "maker": "alfa",
+  "codes": [
+   "182"
+  ]
+ },
+ {
+  "title": "Arrows A4",
+  "name": "Arrows A4",
+  "constructor": "Arrows",
+  "year": 1982,
+  "maker": "arrows",
+  "codes": [
+   "a4"
+  ]
+ },
+ {
+  "title": "Arrows A5",
+  "name": "Arrows A5",
+  "constructor": "Arrows",
+  "year": 1982,
+  "maker": "arrows",
+  "codes": [
+   "a5"
+  ]
+ },
+ {
+  "title": "Brabham BT50",
+  "name": "Brabham BT50",
+  "constructor": "Brabham",
+  "year": 1982,
+  "maker": "brabham",
+  "codes": [
+   "bt50"
+  ]
+ },
+ {
+  "title": "Ligier JS19",
+  "name": "Ligier JS19",
+  "constructor": "Ligier",
+  "year": 1982,
+  "maker": "ligier",
+  "codes": [
+   "js19"
+  ]
+ },
+ {
+  "title": "Lotus 91",
+  "name": "Lotus 91",
+  "constructor": "Lotus",
+  "year": 1982,
+  "maker": "lotus",
+  "codes": [
+   "91"
+  ]
+ },
+ {
+  "title": "March 821",
+  "name": "March 821",
+  "constructor": "RAM Racing (March Engineering)",
+  "year": 1982,
+  "maker": "march",
+  "codes": [
+   "821"
+  ]
+ },
+ {
+  "title": "Toleman TG183",
+  "name": "Toleman TG183",
+  "constructor": "Toleman",
+  "year": 1982,
+  "maker": "toleman",
+  "codes": [
+   "tg183"
+  ]
+ },
+ {
+  "title": "Williams FW08",
+  "name": "Williams FW08",
+  "constructor": "Williams",
+  "year": 1982,
+  "maker": "williams",
+  "codes": [
+   "fw08"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 183T",
+  "name": "Alfa Romeo 183T",
+  "constructor": "Alfa Romeo",
+  "year": 1983,
+  "maker": "alfa",
+  "codes": [
+   "183t"
+  ]
+ },
+ {
+  "title": "Arrows A6",
+  "name": "Arrows A6",
+  "constructor": "Arrows",
+  "year": 1983,
+  "maker": "arrows",
+  "codes": [
+   "a6"
+  ]
+ },
+ {
+  "title": "ATS D6",
+  "name": "ATS D6",
+  "constructor": "ATS",
+  "year": 1983,
+  "maker": "ats",
+  "codes": [
+   "d6"
+  ]
+ },
+ {
+  "title": "Brabham BT52",
+  "name": "Brabham BT52",
+  "constructor": "Brabham",
+  "year": 1983,
+  "maker": "brabham",
+  "codes": [
+   "bt52"
+  ]
+ },
+ {
+  "title": "Ligier JS21",
+  "name": "Ligier JS21",
+  "constructor": "Ligier",
+  "year": 1983,
+  "maker": "ligier",
+  "codes": [
+   "js21"
+  ]
+ },
+ {
+  "title": "Lotus 92",
+  "name": "Lotus 92",
+  "constructor": "Lotus",
+  "year": 1983,
+  "maker": "lotus",
+  "codes": [
+   "92"
+  ]
+ },
+ {
+  "title": "Lotus 93T",
+  "name": "Lotus 93T",
+  "constructor": "Lotus",
+  "year": 1983,
+  "maker": "lotus",
+  "codes": [
+   "93t"
+  ]
+ },
+ {
+  "title": "Lotus 94T",
+  "name": "Lotus 94T",
+  "constructor": "Lotus",
+  "year": 1983,
+  "maker": "lotus",
+  "codes": [
+   "94t"
+  ]
+ },
+ {
+  "title": "RAM 01",
+  "name": "RAM 01",
+  "constructor": "RAM Racing",
+  "year": 1983,
+  "maker": "ram",
+  "codes": [
+   "01"
+  ]
+ },
+ {
+  "title": "Renault RE40",
+  "name": "Renault RE40",
+  "constructor": "Renault",
+  "year": 1983,
+  "maker": "renault",
+  "codes": [
+   "re40"
+  ]
+ },
+ {
+  "title": "Spirit 201",
+  "name": "Spirit 201",
+  "constructor": "Spirit Racing",
+  "year": 1983,
+  "maker": "spirit",
+  "codes": [
+   "201"
+  ]
+ },
+ {
+  "title": "Tyrrell 012",
+  "name": "Tyrrell 012",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1983,
+  "maker": "tyrrell",
+  "codes": [
+   "012"
+  ]
+ },
+ {
+  "title": "Williams FW09",
+  "name": "Williams FW09",
+  "constructor": "Williams",
+  "year": 1983,
+  "maker": "williams",
+  "codes": [
+   "fw09"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 184T",
+  "name": "Alfa Romeo 184T",
+  "constructor": "Alfa Romeo",
+  "year": 1984,
+  "maker": "alfa",
+  "codes": [
+   "184t"
+  ]
+ },
+ {
+  "title": "Arrows A7",
+  "name": "Arrows A7",
+  "constructor": "Arrows",
+  "year": 1984,
+  "maker": "arrows",
+  "codes": [
+   "a7"
+  ]
+ },
+ {
+  "title": "ATS D7",
+  "name": "ATS D7",
+  "constructor": "ATS",
+  "year": 1984,
+  "maker": "ats",
+  "codes": [
+   "d7"
+  ]
+ },
+ {
+  "title": "Brabham BT53",
+  "name": "Brabham BT53",
+  "constructor": "Brabham",
+  "year": 1984,
+  "maker": "brabham",
+  "codes": [
+   "bt53"
+  ]
+ },
+ {
+  "title": "Ligier JS23",
+  "name": "Ligier JS23",
+  "constructor": "Ligier",
+  "year": 1984,
+  "maker": "ligier",
+  "codes": [
+   "js23"
+  ]
+ },
+ {
+  "title": "Lotus 95T",
+  "name": "Lotus 95T",
+  "constructor": "Lotus",
+  "year": 1984,
+  "maker": "lotus",
+  "codes": [
+   "95t"
+  ]
+ },
+ {
+  "title": "McLaren MP4/2",
+  "name": "McLaren MP4/2",
+  "constructor": "McLaren (chassis)",
+  "year": 1984,
+  "maker": "mclaren",
+  "codes": [
+   "mp42"
+  ]
+ },
+ {
+  "title": "RAM 02",
+  "name": "RAM 02",
+  "constructor": "RAM Racing",
+  "year": 1984,
+  "maker": "ram",
+  "codes": [
+   "02"
+  ]
+ },
+ {
+  "title": "Renault RE50",
+  "name": "Renault RE50",
+  "constructor": "Renault",
+  "year": 1984,
+  "maker": "renault",
+  "codes": [
+   "re50"
+  ]
+ },
+ {
+  "title": "Spirit 101",
+  "name": "Spirit 101",
+  "constructor": "Spirit",
+  "year": 1984,
+  "maker": "spirit",
+  "codes": [
+   "101"
+  ]
+ },
+ {
+  "title": "Toleman TG184",
+  "name": "Toleman TG184",
+  "constructor": "Toleman",
+  "year": 1984,
+  "maker": "toleman",
+  "codes": [
+   "tg184"
+  ]
+ },
+ {
+  "title": "Alfa Romeo 185T",
+  "name": "Alfa Romeo 185T",
+  "constructor": "Alfa Romeo",
+  "year": 1985,
+  "maker": "alfa",
+  "codes": [
+   "185t"
+  ]
+ },
+ {
+  "title": "Arrows A8",
+  "name": "Arrows A8",
+  "constructor": "Arrows",
+  "year": 1985,
+  "maker": "arrows",
+  "codes": [
+   "a8"
+  ]
+ },
+ {
+  "title": "Brabham BT54",
+  "name": "Brabham BT54",
+  "constructor": "Brabham",
+  "year": 1985,
+  "maker": "brabham",
+  "codes": [
+   "bt54"
+  ]
+ },
+ {
+  "title": "Ferrari 156/85",
+  "name": "Ferrari 156/85",
+  "constructor": "Scuderia Ferrari",
+  "year": 1985,
+  "maker": "ferrari",
+  "codes": [
+   "156",
+   "85"
+  ]
+ },
+ {
+  "title": "Ligier JS25",
+  "name": "Ligier JS25",
+  "constructor": "Ligier",
+  "year": 1985,
+  "maker": "ligier",
+  "codes": [
+   "js25"
+  ]
+ },
+ {
+  "title": "Lola THL1",
+  "name": "Lola THL1",
+  "constructor": "Team Haas (USA) Ltd.",
+  "year": 1985,
+  "maker": "lola",
+  "codes": [
+   "thl1"
+  ]
+ },
+ {
+  "title": "Lotus 97T",
+  "name": "Lotus 97T",
+  "constructor": "Lotus",
+  "year": 1985,
+  "maker": "lotus",
+  "codes": [
+   "97t"
+  ]
+ },
+ {
+  "title": "Minardi M185",
+  "name": "Minardi M185",
+  "constructor": "Minardi",
+  "year": 1985,
+  "maker": "minardi",
+  "codes": [
+   "m185"
+  ]
+ },
+ {
+  "title": "RAM 03",
+  "name": "RAM 03",
+  "constructor": "RAM Racing",
+  "year": 1985,
+  "maker": "ram",
+  "codes": [
+   "03"
+  ]
+ },
+ {
+  "title": "Renault RE60",
+  "name": "Renault RE60",
+  "constructor": "Renault",
+  "year": 1985,
+  "maker": "renault",
+  "codes": [
+   "re60"
+  ]
+ },
+ {
+  "title": "Toleman TG185",
+  "name": "Toleman TG185",
+  "constructor": "Toleman",
+  "year": 1985,
+  "maker": "toleman",
+  "codes": [
+   "tg185"
+  ]
+ },
+ {
+  "title": "Tyrrell 014",
+  "name": "Tyrrell 014",
+  "constructor": "Tyrrell",
+  "year": 1985,
+  "maker": "tyrrell",
+  "codes": [
+   "014"
+  ]
+ },
+ {
+  "title": "Williams FW10",
+  "name": "Williams FW10",
+  "constructor": "Williams (chassis)",
+  "year": 1985,
+  "maker": "williams",
+  "codes": [
+   "fw10"
+  ]
+ },
+ {
+  "title": "Zakspeed 841",
+  "name": "Zakspeed 841",
+  "constructor": "Zakspeed",
+  "year": 1985,
+  "maker": "zakspeed",
+  "codes": [
+   "841"
+  ]
+ },
+ {
+  "title": "AGS JH21C",
+  "name": "AGS JH21C",
+  "constructor": "",
+  "year": 1986,
+  "maker": "ags",
+  "codes": [
+   "jh21c"
+  ]
+ },
+ {
+  "title": "Arrows A9",
+  "name": "Arrows A9",
+  "constructor": "Arrows",
+  "year": 1986,
+  "maker": "arrows",
+  "codes": [
+   "a9"
+  ]
+ },
+ {
+  "title": "Benetton B186",
+  "name": "Benetton B186",
+  "constructor": "Benetton",
+  "year": 1986,
+  "maker": "benetton",
+  "codes": [
+   "b186"
+  ]
+ },
+ {
+  "title": "Brabham BT55",
+  "name": "Brabham BT55",
+  "constructor": "Brabham",
+  "year": 1986,
+  "maker": "brabham",
+  "codes": [
+   "bt55"
+  ]
+ },
+ {
+  "title": "Ferrari F1/86",
+  "name": "Ferrari F1/86",
+  "constructor": "Scuderia Ferrari",
+  "year": 1986,
+  "maker": "ferrari",
+  "codes": [
+   "f186"
+  ]
+ },
+ {
+  "title": "Ligier JS27",
+  "name": "Ligier JS27",
+  "constructor": "Ligier",
+  "year": 1986,
+  "maker": "ligier",
+  "codes": [
+   "js27"
+  ]
+ },
+ {
+  "title": "Lola THL2",
+  "name": "Lola THL2",
+  "constructor": "Team Haas (USA) Ltd.",
+  "year": 1986,
+  "maker": "lola",
+  "codes": [
+   "thl2"
+  ]
+ },
+ {
+  "title": "Lotus 98T",
+  "name": "Lotus 98T",
+  "constructor": "Lotus",
+  "year": 1986,
+  "maker": "lotus",
+  "codes": [
+   "98t"
+  ]
+ },
+ {
+  "title": "Minardi M186",
+  "name": "Minardi M186",
+  "constructor": "Minardi",
+  "year": 1986,
+  "maker": "minardi",
+  "codes": [
+   "m186"
+  ]
+ },
+ {
+  "title": "Tyrrell 015",
+  "name": "Tyrrell 015",
+  "constructor": "Tyrrell",
+  "year": 1986,
+  "maker": "tyrrell",
+  "codes": [
+   "015"
+  ]
+ },
+ {
+  "title": "Williams FW11",
+  "name": "Williams FW11",
+  "constructor": "Williams (chassis)",
+  "year": 1986,
+  "maker": "williams",
+  "codes": [
+   "fw11"
+  ]
+ },
+ {
+  "title": "Zakspeed 861",
+  "name": "Zakspeed 861",
+  "constructor": "Zakspeed",
+  "year": 1986,
+  "maker": "zakspeed",
+  "codes": [
+   "861"
+  ]
+ },
+ {
+  "title": "AGS JH22",
+  "name": "AGS JH22",
+  "constructor": "AGS",
+  "year": 1987,
+  "maker": "ags",
+  "codes": [
+   "jh22"
+  ]
+ },
+ {
+  "title": "Arrows A10",
+  "name": "Arrows A10",
+  "constructor": "Arrows",
+  "year": 1987,
+  "maker": "arrows",
+  "codes": [
+   "a10"
+  ]
+ },
+ {
+  "title": "Benetton B187",
+  "name": "Benetton B187",
+  "constructor": "Benetton",
+  "year": 1987,
+  "maker": "benetton",
+  "codes": [
+   "b187"
+  ]
+ },
+ {
+  "title": "Brabham BT56",
+  "name": "Brabham BT56",
+  "constructor": "Brabham",
+  "year": 1987,
+  "maker": "brabham",
+  "codes": [
+   "bt56"
+  ]
+ },
+ {
+  "title": "Dallara 3087",
+  "name": "Dallara 3087",
+  "constructor": "Dallara",
+  "year": 1987,
+  "maker": "dallara",
+  "codes": [
+   "3087"
+  ]
+ },
+ {
+  "title": "Ferrari F1/87",
+  "name": "Ferrari F1/87",
+  "constructor": "Ferrari",
+  "year": 1987,
+  "maker": "ferrari",
+  "codes": [
+   "f187"
+  ]
+ },
+ {
+  "title": "Ligier JS29",
+  "name": "Ligier JS29",
+  "constructor": "Ligier",
+  "year": 1987,
+  "maker": "ligier",
+  "codes": [
+   "js29"
+  ]
+ },
+ {
+  "title": "Lola LC87",
+  "name": "Lola LC87",
+  "constructor": "Lola Cars",
+  "year": 1987,
+  "maker": "lola",
+  "codes": [
+   "lc87"
+  ]
+ },
+ {
+  "title": "Lotus 99T",
+  "name": "Lotus 99T",
+  "constructor": "Team Lotus",
+  "year": 1987,
+  "maker": "lotus",
+  "codes": [
+   "99t"
+  ]
+ },
+ {
+  "title": "March 871",
+  "name": "March 871",
+  "constructor": "March Engineering",
+  "year": 1987,
+  "maker": "march",
+  "codes": [
+   "871"
+  ]
+ },
+ {
+  "title": "McLaren MP4/3",
+  "name": "McLaren MP4/3",
+  "constructor": "McLaren (chassis)",
+  "year": 1987,
+  "maker": "mclaren",
+  "codes": [
+   "mp43"
+  ]
+ },
+ {
+  "title": "Minardi M187",
+  "name": "Minardi M187",
+  "constructor": "Minardi",
+  "year": 1987,
+  "maker": "minardi",
+  "codes": [
+   "m187"
+  ]
+ },
+ {
+  "title": "Tyrrell DG016",
+  "name": "Tyrrell DG016",
+  "constructor": "Tyrrell",
+  "year": 1987,
+  "maker": "tyrrell",
+  "codes": [
+   "dg016"
+  ]
+ },
+ {
+  "title": "Zakspeed 871",
+  "name": "Zakspeed 871",
+  "constructor": "Zakspeed",
+  "year": 1987,
+  "maker": "zakspeed",
+  "codes": [
+   "871"
+  ]
+ },
+ {
+  "title": "AGS JH23",
+  "name": "AGS JH23",
+  "constructor": "AGS",
+  "year": 1988,
+  "maker": "ags",
+  "codes": [
+   "jh23"
+  ]
+ },
+ {
+  "title": "Benetton B188",
+  "name": "Benetton B188",
+  "constructor": "Benetton",
+  "year": 1988,
+  "maker": "benetton",
+  "codes": [
+   "b188"
+  ]
+ },
+ {
+  "title": "Dallara F188",
+  "name": "Dallara F188",
+  "constructor": "Dallara",
+  "year": 1988,
+  "maker": "dallara",
+  "codes": [
+   "f188"
+  ]
+ },
+ {
+  "title": "EuroBrun ER188",
+  "name": "EuroBrun ER188",
+  "constructor": "EuroBrun",
+  "year": 1988,
+  "maker": "eurobrun",
+  "codes": [
+   "er188"
+  ]
+ },
+ {
+  "title": "Ligier JS31",
+  "name": "Ligier JS31",
+  "constructor": "Ligier",
+  "year": 1988,
+  "maker": "ligier",
+  "codes": [
+   "js31"
+  ]
+ },
+ {
+  "title": "Lola LC88",
+  "name": "Lola LC88",
+  "constructor": "Lola Cars",
+  "year": 1988,
+  "maker": "lola",
+  "codes": [
+   "lc88"
+  ]
+ },
+ {
+  "title": "Lotus 100T",
+  "name": "Lotus 100T",
+  "constructor": "Team Lotus",
+  "year": 1988,
+  "maker": "lotus",
+  "codes": [
+   "100t"
+  ]
+ },
+ {
+  "title": "March 881",
+  "name": "March 881",
+  "constructor": "March Engineering",
+  "year": 1988,
+  "maker": "march",
+  "codes": [
+   "881"
+  ]
+ },
+ {
+  "title": "McLaren MP4/4",
+  "name": "McLaren MP4/4",
+  "constructor": "McLaren (chassis)",
+  "year": 1988,
+  "maker": "mclaren",
+  "codes": [
+   "mp44"
+  ]
+ },
+ {
+  "title": "Minardi M188",
+  "name": "Minardi M188",
+  "constructor": "Minardi",
+  "year": 1988,
+  "maker": "minardi",
+  "codes": [
+   "m188"
+  ]
+ },
+ {
+  "title": "Osella FA1L",
+  "name": "Osella FA1L",
+  "constructor": "Osella",
+  "year": 1988,
+  "maker": "osella",
+  "codes": [
+   "fa1l"
+  ]
+ },
+ {
+  "title": "Rial ARC1",
+  "name": "Rial ARC1",
+  "constructor": "Rial Racing",
+  "year": 1988,
+  "maker": "rial",
+  "codes": [
+   "arc1"
+  ]
+ },
+ {
+  "title": "Tyrrell 017",
+  "name": "Tyrrell 017",
+  "constructor": "Tyrrell",
+  "year": 1988,
+  "maker": "tyrrell",
+  "codes": [
+   "017"
+  ]
+ },
+ {
+  "title": "Williams FW12",
+  "name": "Williams FW12",
+  "constructor": "Williams (chassis)",
+  "year": 1988,
+  "maker": "williams",
+  "codes": [
+   "fw12"
+  ]
+ },
+ {
+  "title": "Zakspeed 881",
+  "name": "Zakspeed 881",
+  "constructor": "Zakspeed",
+  "year": 1988,
+  "maker": "zakspeed",
+  "codes": [
+   "881"
+  ]
+ },
+ {
+  "title": "AGS JH24",
+  "name": "AGS JH24",
+  "constructor": "AGS",
+  "year": 1989,
+  "maker": "ags",
+  "codes": [
+   "jh24"
+  ]
+ },
+ {
+  "title": "Arrows A11",
+  "name": "Arrows A11",
+  "constructor": "Arrows",
+  "year": 1989,
+  "maker": "arrows",
+  "codes": [
+   "a11"
+  ]
+ },
+ {
+  "title": "Benetton B189",
+  "name": "Benetton B189",
+  "constructor": "Benetton",
+  "year": 1989,
+  "maker": "benetton",
+  "codes": [
+   "b189"
+  ]
+ },
+ {
+  "title": "Brabham BT58",
+  "name": "Brabham BT58",
+  "constructor": "Brabham",
+  "year": 1989,
+  "maker": "brabham",
+  "codes": [
+   "bt58"
+  ]
+ },
+ {
+  "title": "Coloni C3",
+  "name": "Coloni C3",
+  "constructor": "Coloni",
+  "year": 1989,
+  "maker": "coloni",
+  "codes": [
+   "c3"
+  ]
+ },
+ {
+  "title": "Dallara F189",
+  "name": "Dallara F189",
+  "constructor": "Dallara",
+  "year": 1989,
+  "maker": "dallara",
+  "codes": [
+   "f189"
+  ]
+ },
+ {
+  "title": "EuroBrun ER189",
+  "name": "EuroBrun ER189",
+  "constructor": "EuroBrun",
+  "year": 1989,
+  "maker": "eurobrun",
+  "codes": [
+   "er189"
+  ]
+ },
+ {
+  "title": "Ferrari 640",
+  "name": "Ferrari 640",
+  "constructor": "Ferrari",
+  "year": 1989,
+  "maker": "ferrari",
+  "codes": [
+   "640"
+  ]
+ },
+ {
+  "title": "Ligier JS33",
+  "name": "Ligier JS33",
+  "constructor": "Ligier",
+  "year": 1989,
+  "maker": "ligier",
+  "codes": [
+   "js33"
+  ]
+ },
+ {
+  "title": "Lola LC89",
+  "name": "Lola LC89",
+  "constructor": "Lola Cars",
+  "year": 1989,
+  "maker": "lola",
+  "codes": [
+   "lc89"
+  ]
+ },
+ {
+  "title": "Lotus 101",
+  "name": "Lotus 101",
+  "constructor": "Lotus",
+  "year": 1989,
+  "maker": "lotus",
+  "codes": [
+   "101"
+  ]
+ },
+ {
+  "title": "March CG891",
+  "name": "March CG891",
+  "constructor": "March Engineering",
+  "year": 1989,
+  "maker": "march",
+  "codes": [
+   "cg891"
+  ]
+ },
+ {
+  "title": "McLaren MP4/5",
+  "name": "McLaren MP4/5",
+  "constructor": "McLaren International (chassis)",
+  "year": 1989,
+  "maker": "mclaren",
+  "codes": [
+   "mp45"
+  ]
+ },
+ {
+  "title": "Minardi M189",
+  "name": "Minardi M189",
+  "constructor": "Minardi",
+  "year": 1989,
+  "maker": "minardi",
+  "codes": [
+   "m189"
+  ]
+ },
+ {
+  "title": "Rial ARC2",
+  "name": "Rial ARC2",
+  "constructor": "Rial Racing",
+  "year": 1989,
+  "maker": "rial",
+  "codes": [
+   "arc2"
+  ]
+ },
+ {
+  "title": "Tyrrell 018",
+  "name": "Tyrrell 018",
+  "constructor": "Tyrrell",
+  "year": 1989,
+  "maker": "tyrrell",
+  "codes": [
+   "018"
+  ]
+ },
+ {
+  "title": "Williams FW13",
+  "name": "Williams FW13",
+  "constructor": "Williams (chassis)",
+  "year": 1989,
+  "maker": "williams",
+  "codes": [
+   "fw13"
+  ]
+ },
+ {
+  "title": "Zakspeed 891",
+  "name": "Zakspeed 891",
+  "constructor": "Zakspeed",
+  "year": 1989,
+  "maker": "zakspeed",
+  "codes": [
+   "891"
+  ]
+ },
+ {
+  "title": "Benetton B190",
+  "name": "Benetton B190",
+  "constructor": "Benetton",
+  "year": 1990,
+  "maker": "benetton",
+  "codes": [
+   "b190"
+  ]
+ },
+ {
+  "title": "Brabham BT59",
+  "name": "Brabham BT59",
+  "constructor": "Brabham",
+  "year": 1990,
+  "maker": "brabham",
+  "codes": [
+   "bt59"
+  ]
+ },
+ {
+  "title": "Dallara F190",
+  "name": "Dallara F190",
+  "constructor": "Dallara",
+  "year": 1990,
+  "maker": "dallara",
+  "codes": [
+   "f190"
+  ]
+ },
+ {
+  "title": "EuroBrun ER189B",
+  "name": "EuroBrun ER189B",
+  "constructor": "",
+  "year": 1990,
+  "maker": "eurobrun",
+  "codes": [
+   "er189b"
+  ]
+ },
+ {
+  "title": "Ferrari 641",
+  "name": "Ferrari 641",
+  "constructor": "Ferrari",
+  "year": 1990,
+  "maker": "ferrari",
+  "codes": [
+   "641"
+  ]
+ },
+ {
+  "title": "Leyton House CG901",
+  "name": "Leyton House CG901",
+  "constructor": "Leyton House Racing",
+  "year": 1990,
+  "maker": "leyton",
+  "codes": [
+   "cg901"
+  ]
+ },
+ {
+  "title": "Life F190",
+  "name": "Life F190",
+  "constructor": "",
+  "year": 1990,
+  "maker": "life",
+  "codes": [
+   "f190"
+  ]
+ },
+ {
+  "title": "Lola LC90",
+  "name": "Lola LC90",
+  "constructor": "Lola Cars",
+  "year": 1990,
+  "maker": "lola",
+  "codes": [
+   "lc90"
+  ]
+ },
+ {
+  "title": "Lotus 102",
+  "name": "Lotus 102",
+  "constructor": "Lotus",
+  "year": 1990,
+  "maker": "lotus",
+  "codes": [
+   "102"
+  ]
+ },
+ {
+  "title": "Minardi M190",
+  "name": "Minardi M190",
+  "constructor": "Minardi",
+  "year": 1990,
+  "maker": "minardi",
+  "codes": [
+   "m190"
+  ]
+ },
+ {
+  "title": "Tyrrell 019",
+  "name": "Tyrrell 019",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1990,
+  "maker": "tyrrell",
+  "codes": [
+   "019"
+  ]
+ },
+ {
+  "title": "AGS JH25B",
+  "name": "AGS JH25B",
+  "constructor": "AGS-Ford",
+  "year": 1991,
+  "maker": "ags",
+  "codes": [
+   "jh25b"
+  ]
+ },
+ {
+  "title": "Benetton B191",
+  "name": "Benetton B191",
+  "constructor": "Benetton",
+  "year": 1991,
+  "maker": "benetton",
+  "codes": [
+   "b191"
+  ]
+ },
+ {
+  "title": "Brabham BT60",
+  "name": "Brabham BT60Y",
+  "constructor": "Brabham",
+  "year": 1991,
+  "maker": "brabham",
+  "codes": [
+   "bt60"
+  ]
+ },
+ {
+  "title": "Coloni C4",
+  "name": "Coloni C4",
+  "constructor": "Coloni",
+  "year": 1991,
+  "maker": "coloni",
+  "codes": [
+   "c4"
+  ]
+ },
+ {
+  "title": "Dallara F191",
+  "name": "Dallara F191",
+  "constructor": "Dallara",
+  "year": 1991,
+  "maker": "dallara",
+  "codes": [
+   "f191"
+  ]
+ },
+ {
+  "title": "Ferrari 642",
+  "name": "Ferrari 642",
+  "constructor": "Ferrari",
+  "year": 1991,
+  "maker": "ferrari",
+  "codes": [
+   "642"
+  ]
+ },
+ {
+  "title": "Ferrari 643",
+  "name": "Ferrari 643",
+  "constructor": "Ferrari",
+  "year": 1991,
+  "maker": "ferrari",
+  "codes": [
+   "643"
+  ]
+ },
+ {
+  "title": "Footwork FA12",
+  "name": "Footwork FA12",
+  "constructor": "Footwork Arrows",
+  "year": 1991,
+  "maker": "footwork",
+  "codes": [
+   "fa12"
+  ]
+ },
+ {
+  "title": "Jordan 191",
+  "name": "Jordan 191",
+  "constructor": "Jordan",
+  "year": 1991,
+  "maker": "jordan",
+  "codes": [
+   "191"
+  ]
+ },
+ {
+  "title": "Lambo 291",
+  "name": "Lambo 291",
+  "constructor": "Modena Team SpA",
+  "year": 1991,
+  "maker": "lambo",
+  "codes": [
+   "291"
+  ]
+ },
+ {
+  "title": "Leyton House CG911",
+  "name": "Leyton House CG911",
+  "constructor": "Leyton House/March",
+  "year": 1991,
+  "maker": "leyton",
+  "codes": [
+   "cg911"
+  ]
+ },
+ {
+  "title": "Ligier JS35",
+  "name": "Ligier JS35",
+  "constructor": "Ligier",
+  "year": 1991,
+  "maker": "ligier",
+  "codes": [
+   "js35"
+  ]
+ },
+ {
+  "title": "Lola LC91",
+  "name": "Lola LC91",
+  "constructor": "Lola Cars",
+  "year": 1991,
+  "maker": "lola",
+  "codes": [
+   "lc91"
+  ]
+ },
+ {
+  "title": "McLaren MP4/6",
+  "name": "McLaren MP4/6",
+  "constructor": "McLaren International (chassis)",
+  "year": 1991,
+  "maker": "mclaren",
+  "codes": [
+   "mp46"
+  ]
+ },
+ {
+  "title": "Minardi M191",
+  "name": "Minardi M191",
+  "constructor": "Minardi",
+  "year": 1991,
+  "maker": "minardi",
+  "codes": [
+   "m191"
+  ]
+ },
+ {
+  "title": "Tyrrell 020",
+  "name": "Tyrrell 020",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1991,
+  "maker": "tyrrell",
+  "codes": [
+   "020"
+  ]
+ },
+ {
+  "title": "Williams FW14",
+  "name": "Williams FW14",
+  "constructor": "Williams (chassis, transmission, electronics)",
+  "year": 1991,
+  "maker": "williams",
+  "codes": [
+   "fw14"
+  ]
+ },
+ {
+  "title": "Andrea Moda S921",
+  "name": "Andrea Moda S921",
+  "constructor": "Andrea Moda Formula",
+  "year": 1992,
+  "maker": "andrea",
+  "codes": [
+   "s921"
+  ]
+ },
+ {
+  "title": "Benetton B192",
+  "name": "Benetton B192",
+  "constructor": "Benetton",
+  "year": 1992,
+  "maker": "benetton",
+  "codes": [
+   "b192"
+  ]
+ },
+ {
+  "title": "Dallara F192",
+  "name": "Dallara F192",
+  "constructor": "Dallara",
+  "year": 1992,
+  "maker": "dallara",
+  "codes": [
+   "f192"
+  ]
+ },
+ {
+  "title": "Ferrari F92A",
+  "name": "Ferrari F92A",
+  "constructor": "Ferrari",
+  "year": 1992,
+  "maker": "ferrari",
+  "codes": [
+   "f92a"
+  ]
+ },
+ {
+  "title": "Fondmetal GR01",
+  "name": "Fondmetal GR01",
+  "constructor": "Fondmetal",
+  "year": 1992,
+  "maker": "fondmetal",
+  "codes": [
+   "gr01"
+  ]
+ },
+ {
+  "title": "Fondmetal GR02",
+  "name": "Fondmetal GR02",
+  "constructor": "Fondmetal",
+  "year": 1992,
+  "maker": "fondmetal",
+  "codes": [
+   "gr02"
+  ]
+ },
+ {
+  "title": "Footwork FA13",
+  "name": "Footwork FA13",
+  "constructor": "",
+  "year": 1992,
+  "maker": "footwork",
+  "codes": [
+   "fa13"
+  ]
+ },
+ {
+  "title": "Jordan 192",
+  "name": "Jordan 192",
+  "constructor": "Jordan",
+  "year": 1992,
+  "maker": "jordan",
+  "codes": [
+   "192"
+  ]
+ },
+ {
+  "title": "Ligier JS37",
+  "name": "Ligier JS37",
+  "constructor": "Ligier",
+  "year": 1992,
+  "maker": "ligier",
+  "codes": [
+   "js37"
+  ]
+ },
+ {
+  "title": "Lotus 107",
+  "name": "Lotus 107",
+  "constructor": "Team Lotus",
+  "year": 1992,
+  "maker": "lotus",
+  "codes": [
+   "107"
+  ]
+ },
+ {
+  "title": "McLaren MP4/7A",
+  "name": "McLaren MP4/7A",
+  "constructor": "McLaren International (chassis, gearbox)",
+  "year": 1992,
+  "maker": "mclaren",
+  "codes": [
+   "mp47a"
+  ]
+ },
+ {
+  "title": "Minardi M192",
+  "name": "Minardi M192",
+  "constructor": "Minardi",
+  "year": 1992,
+  "maker": "minardi",
+  "codes": [
+   "m192"
+  ]
+ },
+ {
+  "title": "Venturi LC92",
+  "name": "Venturi LC92",
+  "constructor": "Fomet",
+  "year": 1992,
+  "maker": "venturi",
+  "codes": [
+   "lc92"
+  ]
+ },
+ {
+  "title": "Benetton B193",
+  "name": "Benetton B193",
+  "constructor": "Benetton Formula Ltd.",
+  "year": 1993,
+  "maker": "benetton",
+  "codes": [
+   "b193"
+  ]
+ },
+ {
+  "title": "Ferrari F93A",
+  "name": "Ferrari F93A",
+  "constructor": "Ferrari",
+  "year": 1993,
+  "maker": "ferrari",
+  "codes": [
+   "f93a"
+  ]
+ },
+ {
+  "title": "Footwork FA14",
+  "name": "Footwork FA14",
+  "constructor": "",
+  "year": 1993,
+  "maker": "footwork",
+  "codes": [
+   "fa14"
+  ]
+ },
+ {
+  "title": "Jordan 193",
+  "name": "Jordan 193",
+  "constructor": "Jordan",
+  "year": 1993,
+  "maker": "jordan",
+  "codes": [
+   "193"
+  ]
+ },
+ {
+  "title": "Larrousse LH93",
+  "name": "Larrousse LH93",
+  "constructor": "Larrousse",
+  "year": 1993,
+  "maker": "larrousse",
+  "codes": [
+   "lh93"
+  ]
+ },
+ {
+  "title": "Ligier JS39",
+  "name": "Ligier JS39",
+  "constructor": "Ligier",
+  "year": 1993,
+  "maker": "ligier",
+  "codes": [
+   "js39"
+  ]
+ },
+ {
+  "title": "Lola T93/30",
+  "name": "Lola T93/30",
+  "constructor": "Lola Cars",
+  "year": 1993,
+  "maker": "lola",
+  "codes": [
+   "t9330"
+  ]
+ },
+ {
+  "title": "McLaren MP4/8",
+  "name": "McLaren MP4/8",
+  "constructor": "McLaren",
+  "year": 1993,
+  "maker": "mclaren",
+  "codes": [
+   "mp48"
+  ]
+ },
+ {
+  "title": "Minardi M193",
+  "name": "Minardi M193",
+  "constructor": "Minardi",
+  "year": 1993,
+  "maker": "minardi",
+  "codes": [
+   "m193"
+  ]
+ },
+ {
+  "title": "Sauber C12",
+  "name": "Sauber C12",
+  "constructor": "Sauber",
+  "year": 1993,
+  "maker": "sauber",
+  "codes": [
+   "c12"
+  ]
+ },
+ {
+  "title": "Tyrrell 021",
+  "name": "Tyrrell 021",
+  "constructor": "Tyrrell Racing Organisation",
+  "year": 1993,
+  "maker": "tyrrell",
+  "codes": [
+   "021"
+  ]
+ },
+ {
+  "title": "Williams FW15C",
+  "name": "Williams FW15C",
+  "constructor": "Williams (chassis, transmission, electronics)",
+  "year": 1993,
+  "maker": "williams",
+  "codes": [
+   "fw15c"
+  ]
+ },
+ {
+  "title": "Benetton B194",
+  "name": "Benetton B194",
+  "constructor": "Benetton",
+  "year": 1994,
+  "maker": "benetton",
+  "codes": [
+   "b194"
+  ]
+ },
+ {
+  "title": "Ferrari 412 T1",
+  "name": "Ferrari 412 T1",
+  "constructor": "Ferrari",
+  "year": 1994,
+  "maker": "ferrari",
+  "codes": [
+   "412"
+  ]
+ },
+ {
+  "title": "Footwork FA15",
+  "name": "Footwork FA15",
+  "constructor": "",
+  "year": 1994,
+  "maker": "footwork",
+  "codes": [
+   "fa15"
+  ]
+ },
+ {
+  "title": "Jordan 194",
+  "name": "Jordan 194",
+  "constructor": "Jordan",
+  "year": 1994,
+  "maker": "jordan",
+  "codes": [
+   "194"
+  ]
+ },
+ {
+  "title": "Larrousse LH94",
+  "name": "Larrousse LH94",
+  "constructor": "Larrousse",
+  "year": 1994,
+  "maker": "larrousse",
+  "codes": [
+   "lh94"
+  ]
+ },
+ {
+  "title": "Lotus 109",
+  "name": "Lotus 109",
+  "constructor": "Lotus",
+  "year": 1994,
+  "maker": "lotus",
+  "codes": [
+   "109"
+  ]
+ },
+ {
+  "title": "McLaren MP4/9",
+  "name": "McLaren MP4/9",
+  "constructor": "McLaren",
+  "year": 1994,
+  "maker": "mclaren",
+  "codes": [
+   "mp49"
+  ]
+ },
+ {
+  "title": "Minardi M194",
+  "name": "Minardi M194",
+  "constructor": "Minardi",
+  "year": 1994,
+  "maker": "minardi",
+  "codes": [
+   "m194"
+  ]
+ },
+ {
+  "title": "Pacific PR01",
+  "name": "Pacific PR01",
+  "constructor": "Pacific Grand Prix",
+  "year": 1994,
+  "maker": "pacific",
+  "codes": [
+   "pr01"
+  ]
+ },
+ {
+  "title": "Sauber C13",
+  "name": "Sauber C13",
+  "constructor": "Sauber",
+  "year": 1994,
+  "maker": "sauber",
+  "codes": [
+   "c13"
+  ]
+ },
+ {
+  "title": "Simtek S941",
+  "name": "Simtek S941",
+  "constructor": "Simtek",
+  "year": 1994,
+  "maker": "simtek",
+  "codes": [
+   "s941"
+  ]
+ },
+ {
+  "title": "Tyrrell 022",
+  "name": "Tyrrell 022",
+  "constructor": "Tyrrell",
+  "year": 1994,
+  "maker": "tyrrell",
+  "codes": [
+   "022"
+  ]
+ },
+ {
+  "title": "Williams FW16",
+  "name": "Williams FW16",
+  "constructor": "Williams (chassis, transmission, electronics)",
+  "year": 1994,
+  "maker": "williams",
+  "codes": [
+   "fw16"
+  ]
+ },
+ {
+  "title": "Benetton B195",
+  "name": "Benetton B195",
+  "constructor": "Benetton Formula Ltd.",
+  "year": 1995,
+  "maker": "benetton",
+  "codes": [
+   "b195"
+  ]
+ },
+ {
+  "title": "Ferrari 412 T2",
+  "name": "Ferrari 412 T2",
+  "constructor": "Ferrari",
+  "year": 1995,
+  "maker": "ferrari",
+  "codes": [
+   "412"
+  ]
+ },
+ {
+  "title": "Footwork FA16",
+  "name": "Footwork FA16",
+  "constructor": "Footwork",
+  "year": 1995,
+  "maker": "footwork",
+  "codes": [
+   "fa16"
+  ]
+ },
+ {
+  "title": "Forti FG01",
+  "name": "Forti FG01",
+  "constructor": "Forti",
+  "year": 1995,
+  "maker": "forti",
+  "codes": [
+   "fg01"
+  ]
+ },
+ {
+  "title": "Jordan 195",
+  "name": "Jordan 195",
+  "constructor": "Jordan",
+  "year": 1995,
+  "maker": "jordan",
+  "codes": [
+   "195"
+  ]
+ },
+ {
+  "title": "Ligier JS41",
+  "name": "Ligier JS41",
+  "constructor": "Ligier",
+  "year": 1995,
+  "maker": "ligier",
+  "codes": [
+   "js41"
+  ]
+ },
+ {
+  "title": "McLaren MP4/10",
+  "name": "McLaren MP4/10",
+  "constructor": "McLaren",
+  "year": 1995,
+  "maker": "mclaren",
+  "codes": [
+   "mp410"
+  ]
+ },
+ {
+  "title": "Minardi M195",
+  "name": "Minardi M195",
+  "constructor": "Minardi",
+  "year": 1995,
+  "maker": "minardi",
+  "codes": [
+   "m195"
+  ]
+ },
+ {
+  "title": "Pacific PR02",
+  "name": "Pacific PR02",
+  "constructor": "Pacific Grand Prix",
+  "year": 1995,
+  "maker": "pacific",
+  "codes": [
+   "pr02"
+  ]
+ },
+ {
+  "title": "Sauber C14",
+  "name": "Sauber C14",
+  "constructor": "Sauber",
+  "year": 1995,
+  "maker": "sauber",
+  "codes": [
+   "c14"
+  ]
+ },
+ {
+  "title": "Simtek S951",
+  "name": "Simtek S951",
+  "constructor": "Simtek",
+  "year": 1995,
+  "maker": "simtek",
+  "codes": [
+   "s951"
+  ]
+ },
+ {
+  "title": "Tyrrell 023",
+  "name": "Tyrrell 023",
+  "constructor": "Tyrrell",
+  "year": 1995,
+  "maker": "tyrrell",
+  "codes": [
+   "023"
+  ]
+ },
+ {
+  "title": "Williams FW17",
+  "name": "Williams FW17",
+  "constructor": "Williams (chassis, transmission)",
+  "year": 1995,
+  "maker": "williams",
+  "codes": [
+   "fw17"
+  ]
+ },
+ {
+  "title": "Benetton B196",
+  "name": "Benetton B196",
+  "constructor": "Benetton Formula Ltd.",
+  "year": 1996,
+  "maker": "benetton",
+  "codes": [
+   "b196"
+  ]
+ },
+ {
+  "title": "Ferrari F310",
+  "name": "Ferrari F310",
+  "constructor": "Scuderia Ferrari",
+  "year": 1996,
+  "maker": "ferrari",
+  "codes": [
+   "f310"
+  ]
+ },
+ {
+  "title": "Footwork FA17",
+  "name": "Footwork FA17",
+  "constructor": "Footwork",
+  "year": 1996,
+  "maker": "footwork",
+  "codes": [
+   "fa17"
+  ]
+ },
+ {
+  "title": "Forti FG03",
+  "name": "Forti FG03",
+  "constructor": "Forti Corse",
+  "year": 1996,
+  "maker": "forti",
+  "codes": [
+   "fg03"
+  ]
+ },
+ {
+  "title": "Jordan 196",
+  "name": "Jordan 196",
+  "constructor": "Jordan",
+  "year": 1996,
+  "maker": "jordan",
+  "codes": [
+   "196"
+  ]
+ },
+ {
+  "title": "Ligier JS43",
+  "name": "Ligier JS43",
+  "constructor": "Ligier",
+  "year": 1996,
+  "maker": "ligier",
+  "codes": [
+   "js43"
+  ]
+ },
+ {
+  "title": "McLaren MP4/11",
+  "name": "McLaren MP4/11",
+  "constructor": "McLaren",
+  "year": 1996,
+  "maker": "mclaren",
+  "codes": [
+   "mp411"
+  ]
+ },
+ {
+  "title": "Sauber C15",
+  "name": "Sauber C15",
+  "constructor": "Sauber",
+  "year": 1996,
+  "maker": "sauber",
+  "codes": [
+   "c15"
+  ]
+ },
+ {
+  "title": "Tyrrell 024",
+  "name": "Tyrrell 024",
+  "constructor": "Tyrrell",
+  "year": 1996,
+  "maker": "tyrrell",
+  "codes": [
+   "024"
+  ]
+ },
+ {
+  "title": "Williams FW18",
+  "name": "Williams FW18",
+  "constructor": "Williams (chassis, transmission)",
+  "year": 1996,
+  "maker": "williams",
+  "codes": [
+   "fw18"
+  ]
+ },
+ {
+  "title": "Arrows A18",
+  "name": "Arrows A18",
+  "constructor": "Arrows",
+  "year": 1997,
+  "maker": "arrows",
+  "codes": [
+   "a18"
+  ]
+ },
+ {
+  "title": "Benetton B197",
+  "name": "Benetton B197",
+  "constructor": "Benetton",
+  "year": 1997,
+  "maker": "benetton",
+  "codes": [
+   "b197"
+  ]
+ },
+ {
+  "title": "Jordan 197",
+  "name": "Jordan 197",
+  "constructor": "Jordan",
+  "year": 1997,
+  "maker": "jordan",
+  "codes": [
+   "197"
+  ]
+ },
+ {
+  "title": "Lola T97/30",
+  "name": "Lola T97/30",
+  "constructor": "Lola",
+  "year": 1997,
+  "maker": "lola",
+  "codes": [
+   "t9730"
+  ]
+ },
+ {
+  "title": "McLaren MP4/12",
+  "name": "McLaren MP4/12",
+  "constructor": "McLaren",
+  "year": 1997,
+  "maker": "mclaren",
+  "codes": [
+   "mp412"
+  ]
+ },
+ {
+  "title": "Minardi M197",
+  "name": "Minardi M197",
+  "constructor": "Minardi",
+  "year": 1997,
+  "maker": "minardi",
+  "codes": [
+   "m197"
+  ]
+ },
+ {
+  "title": "Prost JS45",
+  "name": "Prost JS45",
+  "constructor": "Ligier/Prost",
+  "year": 1997,
+  "maker": "prost",
+  "codes": [
+   "js45"
+  ]
+ },
+ {
+  "title": "Sauber C16",
+  "name": "Sauber C16",
+  "constructor": "Sauber",
+  "year": 1997,
+  "maker": "sauber",
+  "codes": [
+   "c16"
+  ]
+ },
+ {
+  "title": "Stewart SF01",
+  "name": "Stewart SF01",
+  "constructor": "Stewart",
+  "year": 1997,
+  "maker": "stewart",
+  "codes": [
+   "sf01"
+  ]
+ },
+ {
+  "title": "Tyrrell 025",
+  "name": "Tyrrell 025",
+  "constructor": "Tyrrell",
+  "year": 1997,
+  "maker": "tyrrell",
+  "codes": [
+   "025"
+  ]
+ },
+ {
+  "title": "Williams FW19",
+  "name": "Williams FW19",
+  "constructor": "Williams (chassis)",
+  "year": 1997,
+  "maker": "williams",
+  "codes": [
+   "fw19"
+  ]
+ },
+ {
+  "title": "Arrows A19",
+  "name": "Arrows A19",
+  "constructor": "Arrows",
+  "year": 1998,
+  "maker": "arrows",
+  "codes": [
+   "a19"
+  ]
+ },
+ {
+  "title": "Benetton B198",
+  "name": "Benetton B198",
+  "constructor": "Benetton",
+  "year": 1998,
+  "maker": "benetton",
+  "codes": [
+   "b198"
+  ]
+ },
+ {
+  "title": "Ferrari F300",
+  "name": "Ferrari F300",
+  "constructor": "Ferrari",
+  "year": 1998,
+  "maker": "ferrari",
+  "codes": [
+   "f300"
+  ]
+ },
+ {
+  "title": "Jordan 198",
+  "name": "Jordan 198",
+  "constructor": "Jordan",
+  "year": 1998,
+  "maker": "jordan",
+  "codes": [
+   "198"
+  ]
+ },
+ {
+  "title": "McLaren MP4/13",
+  "name": "McLaren MP4/13",
+  "constructor": "McLaren",
+  "year": 1998,
+  "maker": "mclaren",
+  "codes": [
+   "mp413"
+  ]
+ },
+ {
+  "title": "Minardi M198",
+  "name": "Minardi M198",
+  "constructor": "Minardi",
+  "year": 1998,
+  "maker": "minardi",
+  "codes": [
+   "m198"
+  ]
+ },
+ {
+  "title": "Prost AP01",
+  "name": "Prost AP01",
+  "constructor": "Prost",
+  "year": 1998,
+  "maker": "prost",
+  "codes": [
+   "ap01"
+  ]
+ },
+ {
+  "title": "Sauber C17",
+  "name": "Sauber C17",
+  "constructor": "Sauber",
+  "year": 1998,
+  "maker": "sauber",
+  "codes": [
+   "c17"
+  ]
+ },
+ {
+  "title": "Stewart SF02",
+  "name": "Stewart SF02",
+  "constructor": "Stewart",
+  "year": 1998,
+  "maker": "stewart",
+  "codes": [
+   "sf02"
+  ]
+ },
+ {
+  "title": "Tyrrell 026",
+  "name": "Tyrrell 026",
+  "constructor": "Tyrrell",
+  "year": 1998,
+  "maker": "tyrrell",
+  "codes": [
+   "026"
+  ]
+ },
+ {
+  "title": "Williams FW20",
+  "name": "Williams FW20",
+  "constructor": "Williams",
+  "year": 1998,
+  "maker": "williams",
+  "codes": [
+   "fw20"
+  ]
+ },
+ {
+  "title": "Arrows A20",
+  "name": "Arrows A20",
+  "constructor": "Arrows",
+  "year": 1999,
+  "maker": "arrows",
+  "codes": [
+   "a20"
+  ]
+ },
+ {
+  "title": "BAR 01",
+  "name": "BAR 01",
+  "constructor": "British American Racing",
+  "year": 1999,
+  "maker": "bar",
+  "codes": [
+   "01"
+  ]
+ },
+ {
+  "title": "Benetton B199",
+  "name": "Benetton B199",
+  "constructor": "Benetton",
+  "year": 1999,
+  "maker": "benetton",
+  "codes": [
+   "b199"
+  ]
+ },
+ {
+  "title": "Ferrari F399",
+  "name": "Ferrari F399",
+  "constructor": "Ferrari",
+  "year": 1999,
+  "maker": "ferrari",
+  "codes": [
+   "f399"
+  ]
+ },
+ {
+  "title": "Honda RA099",
+  "name": "Honda RA099",
+  "constructor": "Honda (constructor),",
+  "year": 1999,
+  "maker": "honda",
+  "codes": [
+   "ra099"
+  ]
+ },
+ {
+  "title": "Jordan 199",
+  "name": "Jordan 199",
+  "constructor": "Jordan Grand Prix",
+  "year": 1999,
+  "maker": "jordan",
+  "codes": [
+   "199"
+  ]
+ },
+ {
+  "title": "McLaren MP4/14",
+  "name": "McLaren MP4/14",
+  "constructor": "McLaren",
+  "year": 1999,
+  "maker": "mclaren",
+  "codes": [
+   "mp414"
+  ]
+ },
+ {
+  "title": "Minardi M01",
+  "name": "Minardi M01",
+  "constructor": "Minardi",
+  "year": 1999,
+  "maker": "minardi",
+  "codes": [
+   "m01"
+  ]
+ },
+ {
+  "title": "Prost AP02",
+  "name": "Prost AP02",
+  "constructor": "Prost",
+  "year": 1999,
+  "maker": "prost",
+  "codes": [
+   "ap02"
+  ]
+ },
+ {
+  "title": "Sauber C18",
+  "name": "Sauber C18",
+  "constructor": "Sauber",
+  "year": 1999,
+  "maker": "sauber",
+  "codes": [
+   "c18"
+  ]
+ },
+ {
+  "title": "Stewart SF3",
+  "name": "Stewart SF3",
+  "constructor": "Stewart Grand Prix",
+  "year": 1999,
+  "maker": "stewart",
+  "codes": [
+   "sf3"
+  ]
+ },
+ {
+  "title": "Williams FW21",
+  "name": "Williams FW21",
+  "constructor": "Williams",
+  "year": 1999,
+  "maker": "williams",
+  "codes": [
+   "fw21"
+  ]
+ },
+ {
+  "title": "Arrows A21",
+  "name": "Arrows A21",
+  "constructor": "Arrows",
+  "year": 2000,
+  "maker": "arrows",
+  "codes": [
+   "a21"
+  ]
+ },
+ {
+  "title": "BAR 002",
+  "name": "BAR 002",
+  "constructor": "British American Racing",
+  "year": 2000,
+  "maker": "bar",
+  "codes": [
+   "002"
+  ]
+ },
+ {
+  "title": "Benetton B200",
+  "name": "Benetton B200",
+  "constructor": "Benetton",
+  "year": 2000,
+  "maker": "benetton",
+  "codes": [
+   "b200"
+  ]
+ },
+ {
+  "title": "Ferrari F1-2000",
+  "name": "Ferrari F1-2000",
+  "constructor": "Ferrari",
+  "year": 2000,
+  "maker": "ferrari",
+  "codes": [
+   "f12000"
+  ]
+ },
+ {
+  "title": "Jaguar R1",
+  "name": "Jaguar R1",
+  "constructor": "Jaguar",
+  "year": 2000,
+  "maker": "jaguar",
+  "codes": [
+   "r1"
+  ]
+ },
+ {
+  "title": "Jordan EJ10",
+  "name": "Jordan EJ10",
+  "constructor": "Jordan",
+  "year": 2000,
+  "maker": "jordan",
+  "codes": [
+   "ej10"
+  ]
+ },
+ {
+  "title": "McLaren MP4/15",
+  "name": "McLaren MP4/15",
+  "constructor": "McLaren",
+  "year": 2000,
+  "maker": "mclaren",
+  "codes": [
+   "mp415"
+  ]
+ },
+ {
+  "title": "Minardi M02",
+  "name": "Minardi M02",
+  "constructor": "Minardi",
+  "year": 2000,
+  "maker": "minardi",
+  "codes": [
+   "m02"
+  ]
+ },
+ {
+  "title": "Prost AP03",
+  "name": "Prost AP03",
+  "constructor": "Prost",
+  "year": 2000,
+  "maker": "prost",
+  "codes": [
+   "ap03"
+  ]
+ },
+ {
+  "title": "Sauber C19",
+  "name": "Sauber C19",
+  "constructor": "Sauber",
+  "year": 2000,
+  "maker": "sauber",
+  "codes": [
+   "c19"
+  ]
+ },
+ {
+  "title": "Williams FW22",
+  "name": "Williams FW22",
+  "constructor": "Williams",
+  "year": 2000,
+  "maker": "williams",
+  "codes": [
+   "fw22"
+  ]
+ },
+ {
+  "title": "Arrows A22",
+  "name": "Arrows A22",
+  "constructor": "Arrows",
+  "year": 2001,
+  "maker": "arrows",
+  "codes": [
+   "a22"
+  ]
+ },
+ {
+  "title": "BAR 003",
+  "name": "BAR 003",
+  "constructor": "BAR",
+  "year": 2001,
+  "maker": "bar",
+  "codes": [
+   "003"
+  ]
+ },
+ {
+  "title": "Benetton B201",
+  "name": "Benetton B201",
+  "constructor": "Benetton",
+  "year": 2001,
+  "maker": "benetton",
+  "codes": [
+   "b201"
+  ]
+ },
+ {
+  "title": "Ferrari F2001",
+  "name": "Ferrari F2001",
+  "constructor": "Ferrari",
+  "year": 2001,
+  "maker": "ferrari",
+  "codes": [
+   "f2001"
+  ]
+ },
+ {
+  "title": "Jaguar R2",
+  "name": "Jaguar R2",
+  "constructor": "Jaguar",
+  "year": 2001,
+  "maker": "jaguar",
+  "codes": [
+   "r2"
+  ]
+ },
+ {
+  "title": "Jordan EJ11",
+  "name": "Jordan EJ11",
+  "constructor": "Jordan Grand Prix",
+  "year": 2001,
+  "maker": "jordan",
+  "codes": [
+   "ej11"
+  ]
+ },
+ {
+  "title": "McLaren MP4-16",
+  "name": "McLaren MP4-16",
+  "constructor": "McLaren",
+  "year": 2001,
+  "maker": "mclaren",
+  "codes": [
+   "mp416"
+  ]
+ },
+ {
+  "title": "Minardi PS01",
+  "name": "Minardi PS01",
+  "constructor": "Minardi",
+  "year": 2001,
+  "maker": "minardi",
+  "codes": [
+   "ps01"
+  ]
+ },
+ {
+  "title": "Prost AP04",
+  "name": "Prost AP04",
+  "constructor": "Prost",
+  "year": 2001,
+  "maker": "prost",
+  "codes": [
+   "ap04"
+  ]
+ },
+ {
+  "title": "Sauber C20",
+  "name": "Sauber C20",
+  "constructor": "Sauber",
+  "year": 2001,
+  "maker": "sauber",
+  "codes": [
+   "c20"
+  ]
+ },
+ {
+  "title": "Williams FW23",
+  "name": "Williams FW23",
+  "constructor": "Williams",
+  "year": 2001,
+  "maker": "williams",
+  "codes": [
+   "fw23"
+  ]
+ },
+ {
+  "title": "Arrows A23",
+  "name": "Arrows A23",
+  "constructor": "Arrows",
+  "year": 2002,
+  "maker": "arrows",
+  "codes": [
+   "a23"
+  ]
+ },
+ {
+  "title": "BAR 004",
+  "name": "BAR 004",
+  "constructor": "BAR",
+  "year": 2002,
+  "maker": "bar",
+  "codes": [
+   "004"
+  ]
+ },
+ {
+  "title": "Ferrari F2002",
+  "name": "Ferrari F2002",
+  "constructor": "Ferrari",
+  "year": 2002,
+  "maker": "ferrari",
+  "codes": [
+   "f2002"
+  ]
+ },
+ {
+  "title": "Jaguar R3",
+  "name": "Jaguar R3",
+  "constructor": "Jaguar",
+  "year": 2002,
+  "maker": "jaguar",
+  "codes": [
+   "r3"
+  ]
+ },
+ {
+  "title": "Jordan EJ12",
+  "name": "Jordan EJ12",
+  "constructor": "Jordan",
+  "year": 2002,
+  "maker": "jordan",
+  "codes": [
+   "ej12"
+  ]
+ },
+ {
+  "title": "McLaren MP4-17",
+  "name": "McLaren MP4-17",
+  "constructor": "McLaren",
+  "year": 2002,
+  "maker": "mclaren",
+  "codes": [
+   "mp417"
+  ]
+ },
+ {
+  "title": "Minardi PS02",
+  "name": "Minardi PS02",
+  "constructor": "Minardi",
+  "year": 2002,
+  "maker": "minardi",
+  "codes": [
+   "ps02"
+  ]
+ },
+ {
+  "title": "Renault R202",
+  "name": "Renault R202",
+  "constructor": "Renault",
+  "year": 2002,
+  "maker": "renault",
+  "codes": [
+   "r202"
+  ]
+ },
+ {
+  "title": "Sauber C21",
+  "name": "Sauber C21",
+  "constructor": "Sauber",
+  "year": 2002,
+  "maker": "sauber",
+  "codes": [
+   "c21"
+  ]
+ },
+ {
+  "title": "Toyota TF102",
+  "name": "Toyota TF102",
+  "constructor": "Toyota",
+  "year": 2002,
+  "maker": "toyota",
+  "codes": [
+   "tf102"
+  ]
+ },
+ {
+  "title": "Williams FW24",
+  "name": "Williams FW24",
+  "constructor": "Williams",
+  "year": 2002,
+  "maker": "williams",
+  "codes": [
+   "fw24"
+  ]
+ },
+ {
+  "title": "BAR 005",
+  "name": "BAR 005",
+  "constructor": "BAR-Honda",
+  "year": 2003,
+  "maker": "bar",
+  "codes": [
+   "005"
+  ]
+ },
+ {
+  "title": "Ferrari F2003-GA",
+  "name": "Ferrari F2003-GA",
+  "constructor": "Scuderia Ferrari",
+  "year": 2003,
+  "maker": "ferrari",
+  "codes": [
+   "f2003ga"
+  ]
+ },
+ {
+  "title": "Jaguar R4",
+  "name": "Jaguar R4",
+  "constructor": "Jaguar",
+  "year": 2003,
+  "maker": "jaguar",
+  "codes": [
+   "r4"
+  ]
+ },
+ {
+  "title": "Jordan EJ13",
+  "name": "Jordan EJ13",
+  "constructor": "Jordan",
+  "year": 2003,
+  "maker": "jordan",
+  "codes": [
+   "ej13"
+  ]
+ },
+ {
+  "title": "Minardi PS03",
+  "name": "Minardi PS03",
+  "constructor": "Minardi",
+  "year": 2003,
+  "maker": "minardi",
+  "codes": [
+   "ps03"
+  ]
+ },
+ {
+  "title": "Renault R23",
+  "name": "Renault R23",
+  "constructor": "Renault",
+  "year": 2003,
+  "maker": "renault",
+  "codes": [
+   "r23"
+  ]
+ },
+ {
+  "title": "Sauber C22",
+  "name": "Sauber C22",
+  "constructor": "Sauber",
+  "year": 2003,
+  "maker": "sauber",
+  "codes": [
+   "c22"
+  ]
+ },
+ {
+  "title": "Toyota TF103",
+  "name": "Toyota TF103",
+  "constructor": "Toyota",
+  "year": 2003,
+  "maker": "toyota",
+  "codes": [
+   "tf103"
+  ]
+ },
+ {
+  "title": "Williams FW25",
+  "name": "Williams FW25",
+  "constructor": "Williams",
+  "year": 2003,
+  "maker": "williams",
+  "codes": [
+   "fw25"
+  ]
+ },
+ {
+  "title": "BAR 006",
+  "name": "BAR 006",
+  "constructor": "BAR-Honda",
+  "year": 2004,
+  "maker": "bar",
+  "codes": [
+   "006"
+  ]
+ },
+ {
+  "title": "Ferrari F2004",
+  "name": "Ferrari F2004",
+  "constructor": "Scuderia Ferrari",
+  "year": 2004,
+  "maker": "ferrari",
+  "codes": [
+   "f2004"
+  ]
+ },
+ {
+  "title": "Jaguar R5",
+  "name": "Jaguar R5",
+  "constructor": "Jaguar",
+  "year": 2004,
+  "maker": "jaguar",
+  "codes": [
+   "r5"
+  ]
+ },
+ {
+  "title": "Jordan EJ14",
+  "name": "Jordan EJ14",
+  "constructor": "Jordan",
+  "year": 2004,
+  "maker": "jordan",
+  "codes": [
+   "ej14"
+  ]
+ },
+ {
+  "title": "McLaren MP4-19",
+  "name": "McLaren MP4-19",
+  "constructor": "McLaren",
+  "year": 2004,
+  "maker": "mclaren",
+  "codes": [
+   "mp419"
+  ]
+ },
+ {
+  "title": "Minardi PS04B",
+  "name": "Minardi PS04B",
+  "constructor": "Minardi",
+  "year": 2004,
+  "maker": "minardi",
+  "codes": [
+   "ps04b"
+  ]
+ },
+ {
+  "title": "Renault R24",
+  "name": "Renault R24",
+  "constructor": "Renault",
+  "year": 2004,
+  "maker": "renault",
+  "codes": [
+   "r24"
+  ]
+ },
+ {
+  "title": "Sauber C23",
+  "name": "Sauber C23",
+  "constructor": "Sauber",
+  "year": 2004,
+  "maker": "sauber",
+  "codes": [
+   "c23"
+  ]
+ },
+ {
+  "title": "Toyota TF104",
+  "name": "Toyota TF104",
+  "constructor": "Toyota",
+  "year": 2004,
+  "maker": "toyota",
+  "codes": [
+   "tf104"
+  ]
+ },
+ {
+  "title": "Williams FW26",
+  "name": "Williams FW26",
+  "constructor": "Williams",
+  "year": 2004,
+  "maker": "williams",
+  "codes": [
+   "fw26"
+  ]
+ },
+ {
+  "title": "BAR 007",
+  "name": "BAR 007",
+  "constructor": "BAR-Honda",
+  "year": 2005,
+  "maker": "bar",
+  "codes": [
+   "007"
+  ]
+ },
+ {
+  "title": "Ferrari F2005",
+  "name": "Ferrari F2005",
+  "constructor": "Scuderia Ferrari",
+  "year": 2005,
+  "maker": "ferrari",
+  "codes": [
+   "f2005"
+  ]
+ },
+ {
+  "title": "Jordan EJ15",
+  "name": "Jordan EJ15",
+  "constructor": "Jordan",
+  "year": 2005,
+  "maker": "jordan",
+  "codes": [
+   "ej15"
+  ]
+ },
+ {
+  "title": "McLaren MP4-20",
+  "name": "McLaren MP4-20",
+  "constructor": "McLaren",
+  "year": 2005,
+  "maker": "mclaren",
+  "codes": [
+   "mp420"
+  ]
+ },
+ {
+  "title": "Minardi PS05",
+  "name": "Minardi PS05",
+  "constructor": "Minardi",
+  "year": 2005,
+  "maker": "minardi",
+  "codes": [
+   "ps05"
+  ]
+ },
+ {
+  "title": "Red Bull RB1",
+  "name": "Red Bull RB1",
+  "constructor": "Jaguar/Red Bull",
+  "year": 2005,
+  "maker": "red",
+  "codes": [
+   "rb1"
+  ]
+ },
+ {
+  "title": "Renault R25",
+  "name": "Renault R25",
+  "constructor": "Renault",
+  "year": 2005,
+  "maker": "renault",
+  "codes": [
+   "r25"
+  ]
+ },
+ {
+  "title": "Sauber C24",
+  "name": "Sauber C24",
+  "constructor": "Sauber",
+  "year": 2005,
+  "maker": "sauber",
+  "codes": [
+   "c24"
+  ]
+ },
+ {
+  "title": "Toyota TF105",
+  "name": "Toyota TF105",
+  "constructor": "Toyota",
+  "year": 2005,
+  "maker": "toyota",
+  "codes": [
+   "tf105"
+  ]
+ },
+ {
+  "title": "Williams FW27",
+  "name": "Williams FW27",
+  "constructor": "Williams",
+  "year": 2005,
+  "maker": "williams",
+  "codes": [
+   "fw27"
+  ]
+ },
+ {
+  "title": "BMW Sauber F1.06",
+  "name": "BMW Sauber F1.06",
+  "constructor": "BMW Sauber",
+  "year": 2006,
+  "maker": "bmw",
+  "codes": [
+   "f106"
+  ]
+ },
+ {
+  "title": "Ferrari 248 F1",
+  "name": "Ferrari 248 F1",
+  "constructor": "Ferrari",
+  "year": 2006,
+  "maker": "ferrari",
+  "codes": [
+   "248"
+  ]
+ },
+ {
+  "title": "Honda RA106",
+  "name": "Honda RA106",
+  "constructor": "Honda",
+  "year": 2006,
+  "maker": "honda",
+  "codes": [
+   "ra106"
+  ]
+ },
+ {
+  "title": "McLaren MP4-21",
+  "name": "McLaren MP4-21",
+  "constructor": "McLaren",
+  "year": 2006,
+  "maker": "mclaren",
+  "codes": [
+   "mp421"
+  ]
+ },
+ {
+  "title": "Midland M16",
+  "name": "Midland M16",
+  "constructor": "Midland F1 Racing",
+  "year": 2006,
+  "maker": "midland",
+  "codes": [
+   "m16"
+  ]
+ },
+ {
+  "title": "Red Bull RB2",
+  "name": "Red Bull RB2",
+  "constructor": "Red Bull",
+  "year": 2006,
+  "maker": "red",
+  "codes": [
+   "rb2"
+  ]
+ },
+ {
+  "title": "Renault R26",
+  "name": "Renault R26",
+  "constructor": "Renault",
+  "year": 2006,
+  "maker": "renault",
+  "codes": [
+   "r26"
+  ]
+ },
+ {
+  "title": "Super Aguri SA05",
+  "name": "Super Aguri SA05",
+  "constructor": "Super Aguri",
+  "year": 2006,
+  "maker": "super",
+  "codes": [
+   "sa05"
+  ]
+ },
+ {
+  "title": "Super Aguri SA06",
+  "name": "Super Aguri SA06",
+  "constructor": "Super Aguri",
+  "year": 2006,
+  "maker": "super",
+  "codes": [
+   "sa06"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR1",
+  "name": "Toro Rosso STR1",
+  "constructor": "Toro Rosso",
+  "year": 2006,
+  "maker": "toro",
+  "codes": [
+   "str1"
+  ]
+ },
+ {
+  "title": "Toyota TF106",
+  "name": "Toyota TF106",
+  "constructor": "Toyota",
+  "year": 2006,
+  "maker": "toyota",
+  "codes": [
+   "tf106"
+  ]
+ },
+ {
+  "title": "Williams FW28",
+  "name": "Williams FW28",
+  "constructor": "Williams",
+  "year": 2006,
+  "maker": "williams",
+  "codes": [
+   "fw28"
+  ]
+ },
+ {
+  "title": "BMW Sauber F1.07",
+  "name": "BMW Sauber F1.07",
+  "constructor": "BMW Sauber",
+  "year": 2007,
+  "maker": "bmw",
+  "codes": [
+   "f107"
+  ]
+ },
+ {
+  "title": "Ferrari F2007",
+  "name": "Ferrari F2007",
+  "constructor": "Scuderia Ferrari",
+  "year": 2007,
+  "maker": "ferrari",
+  "codes": [
+   "f2007"
+  ]
+ },
+ {
+  "title": "Honda RA107",
+  "name": "Honda RA107",
+  "constructor": "Honda",
+  "year": 2007,
+  "maker": "honda",
+  "codes": [
+   "ra107"
+  ]
+ },
+ {
+  "title": "McLaren MP4-22",
+  "name": "McLaren MP4-22",
+  "constructor": "McLaren",
+  "year": 2007,
+  "maker": "mclaren",
+  "codes": [
+   "mp422"
+  ]
+ },
+ {
+  "title": "Red Bull RB3",
+  "name": "Red Bull RB3",
+  "constructor": "Red Bull",
+  "year": 2007,
+  "maker": "red",
+  "codes": [
+   "rb3"
+  ]
+ },
+ {
+  "title": "Renault R27",
+  "name": "Renault R27",
+  "constructor": "Renault",
+  "year": 2007,
+  "maker": "renault",
+  "codes": [
+   "r27"
+  ]
+ },
+ {
+  "title": "Spyker F8-VII",
+  "name": "Spyker F8-VII",
+  "constructor": "Spyker/Force India",
+  "year": 2007,
+  "maker": "spyker",
+  "codes": [
+   "f8vii"
+  ]
+ },
+ {
+  "title": "Super Aguri SA07",
+  "name": "Super Aguri SA07",
+  "constructor": "Super Aguri",
+  "year": 2007,
+  "maker": "super",
+  "codes": [
+   "sa07"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR2",
+  "name": "Toro Rosso STR2",
+  "constructor": "Toro Rosso",
+  "year": 2007,
+  "maker": "toro",
+  "codes": [
+   "str2"
+  ]
+ },
+ {
+  "title": "Toyota TF107",
+  "name": "Toyota TF107",
+  "constructor": "Toyota",
+  "year": 2007,
+  "maker": "toyota",
+  "codes": [
+   "tf107"
+  ]
+ },
+ {
+  "title": "Williams FW29",
+  "name": "Williams-Toyota FW29",
+  "constructor": "Williams",
+  "year": 2007,
+  "maker": "williams",
+  "codes": [
+   "fw29"
+  ]
+ },
+ {
+  "title": "BMW Sauber F1.08",
+  "name": "BMW Sauber F1.08",
+  "constructor": "BMW Sauber",
+  "year": 2008,
+  "maker": "bmw",
+  "codes": [
+   "f108"
+  ]
+ },
+ {
+  "title": "Ferrari F2008",
+  "name": "Ferrari F2008",
+  "constructor": "Scuderia Ferrari",
+  "year": 2008,
+  "maker": "ferrari",
+  "codes": [
+   "f2008"
+  ]
+ },
+ {
+  "title": "Honda RA108",
+  "name": "Honda RA108",
+  "constructor": "Honda",
+  "year": 2008,
+  "maker": "honda",
+  "codes": [
+   "ra108"
+  ]
+ },
+ {
+  "title": "McLaren MP4-23",
+  "name": "McLaren MP4-23",
+  "constructor": "McLaren",
+  "year": 2008,
+  "maker": "mclaren",
+  "codes": [
+   "mp423"
+  ]
+ },
+ {
+  "title": "Red Bull RB4",
+  "name": "Red Bull RB4",
+  "constructor": "Red Bull",
+  "year": 2008,
+  "maker": "red",
+  "codes": [
+   "rb4"
+  ]
+ },
+ {
+  "title": "Renault R28",
+  "name": "Renault R28",
+  "constructor": "Renault",
+  "year": 2008,
+  "maker": "renault",
+  "codes": [
+   "r28"
+  ]
+ },
+ {
+  "title": "Super Aguri SA08",
+  "name": "Super Aguri SA08",
+  "constructor": "Super Aguri F1",
+  "year": 2008,
+  "maker": "super",
+  "codes": [
+   "sa08"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR3",
+  "name": "Toro Rosso STR3",
+  "constructor": "Toro Rosso",
+  "year": 2008,
+  "maker": "toro",
+  "codes": [
+   "str3"
+  ]
+ },
+ {
+  "title": "Toyota TF108",
+  "name": "Toyota TF108",
+  "constructor": "Toyota",
+  "year": 2008,
+  "maker": "toyota",
+  "codes": [
+   "tf108"
+  ]
+ },
+ {
+  "title": "Williams FW30",
+  "name": "Williams FW30",
+  "constructor": "Williams",
+  "year": 2008,
+  "maker": "williams",
+  "codes": [
+   "fw30"
+  ]
+ },
+ {
+  "title": "BMW Sauber F1.09",
+  "name": "BMW Sauber F1.09",
+  "constructor": "BMW Sauber",
+  "year": 2009,
+  "maker": "bmw",
+  "codes": [
+   "f109"
+  ]
+ },
+ {
+  "title": "Brawn BGP 001",
+  "name": "Brawn BGP 001",
+  "constructor": "Honda/Brawn GP",
+  "year": 2009,
+  "maker": "brawn",
+  "codes": [
+   "001",
+   "bgp001"
+  ]
+ },
+ {
+  "title": "Ferrari F60",
+  "name": "Ferrari F60",
+  "constructor": "Scuderia Ferrari",
+  "year": 2009,
+  "maker": "ferrari",
+  "codes": [
+   "f60"
+  ]
+ },
+ {
+  "title": "Force India VJM02",
+  "name": "Force India VJM02",
+  "constructor": "Force India",
+  "year": 2009,
+  "maker": "force",
+  "codes": [
+   "vjm02"
+  ]
+ },
+ {
+  "title": "McLaren MP4-24",
+  "name": "McLaren MP4-24",
+  "constructor": "McLaren Racing",
+  "year": 2009,
+  "maker": "mclaren",
+  "codes": [
+   "mp424"
+  ]
+ },
+ {
+  "title": "Red Bull RB5",
+  "name": "Red Bull RB5",
+  "constructor": "Red Bull",
+  "year": 2009,
+  "maker": "red",
+  "codes": [
+   "rb5"
+  ]
+ },
+ {
+  "title": "Renault R29",
+  "name": "Renault R29",
+  "constructor": "Renault",
+  "year": 2009,
+  "maker": "renault",
+  "codes": [
+   "r29"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR4",
+  "name": "Toro Rosso STR4",
+  "constructor": "Toro Rosso",
+  "year": 2009,
+  "maker": "toro",
+  "codes": [
+   "str4"
+  ]
+ },
+ {
+  "title": "Toyota TF109",
+  "name": "Toyota TF109",
+  "constructor": "Toyota",
+  "year": 2009,
+  "maker": "toyota",
+  "codes": [
+   "tf109"
+  ]
+ },
+ {
+  "title": "Williams FW31",
+  "name": "Williams FW31",
+  "constructor": "Williams",
+  "year": 2009,
+  "maker": "williams",
+  "codes": [
+   "fw31"
+  ]
+ },
+ {
+  "title": "Ferrari F10",
+  "name": "Ferrari F10",
+  "constructor": "Scuderia Ferrari",
+  "year": 2010,
+  "maker": "ferrari",
+  "codes": [
+   "f10"
+  ]
+ },
+ {
+  "title": "Force India VJM03",
+  "name": "Force India VJM03",
+  "constructor": "Force India",
+  "year": 2010,
+  "maker": "force",
+  "codes": [
+   "vjm03"
+  ]
+ },
+ {
+  "title": "Hispania F110",
+  "name": "Hispania F110",
+  "constructor": "Dallara",
+  "year": 2010,
+  "maker": "hispania",
+  "codes": [
+   "f110"
+  ]
+ },
+ {
+  "title": "Lotus T127",
+  "name": "Lotus T127",
+  "constructor": "Lotus",
+  "year": 2010,
+  "maker": "lotus",
+  "codes": [
+   "t127"
+  ]
+ },
+ {
+  "title": "McLaren MP4-25",
+  "name": "McLaren MP4-25",
+  "constructor": "McLaren Racing",
+  "year": 2010,
+  "maker": "mclaren",
+  "codes": [
+   "mp425"
+  ]
+ },
+ {
+  "title": "Mercedes MGP W01",
+  "name": "Mercedes MGP W01",
+  "constructor": "Brawn GP/Mercedes",
+  "year": 2010,
+  "maker": "mercedes",
+  "codes": [
+   "w01"
+  ]
+ },
+ {
+  "title": "Red Bull RB6",
+  "name": "Red Bull RB6",
+  "constructor": "Red Bull",
+  "year": 2010,
+  "maker": "red",
+  "codes": [
+   "rb6"
+  ]
+ },
+ {
+  "title": "Renault R30",
+  "name": "Renault R30",
+  "constructor": "Renault",
+  "year": 2010,
+  "maker": "renault",
+  "codes": [
+   "r30"
+  ]
+ },
+ {
+  "title": "Sauber C29",
+  "name": "Sauber C29",
+  "constructor": "BMW Sauber",
+  "year": 2010,
+  "maker": "sauber",
+  "codes": [
+   "c29"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR5",
+  "name": "Toro Rosso STR5",
+  "constructor": "Toro Rosso",
+  "year": 2010,
+  "maker": "toro",
+  "codes": [
+   "str5"
+  ]
+ },
+ {
+  "title": "Virgin VR-01",
+  "name": "Virgin VR-01",
+  "constructor": "Virgin Racing",
+  "year": 2010,
+  "maker": "virgin",
+  "codes": [
+   "vr01"
+  ]
+ },
+ {
+  "title": "Williams FW32",
+  "name": "Williams FW32",
+  "constructor": "Williams",
+  "year": 2010,
+  "maker": "williams",
+  "codes": [
+   "fw32"
+  ]
+ },
+ {
+  "title": "Ferrari 150º Italia",
+  "name": "Ferrari 150º Italia",
+  "constructor": "Scuderia Ferrari",
+  "year": 2011,
+  "maker": "ferrari",
+  "codes": [
+   "150"
+  ]
+ },
+ {
+  "title": "Force India VJM04",
+  "name": "Force India VJM04",
+  "constructor": "Force India",
+  "year": 2011,
+  "maker": "force",
+  "codes": [
+   "vjm04"
+  ]
+ },
+ {
+  "title": "Hispania F111",
+  "name": "Hispania F111",
+  "constructor": "HRT",
+  "year": 2011,
+  "maker": "hispania",
+  "codes": [
+   "f111"
+  ]
+ },
+ {
+  "title": "Lotus T128 (Formula One car)",
+  "name": "Lotus T128",
+  "constructor": "Lotus",
+  "year": 2011,
+  "maker": "lotus",
+  "codes": [
+   "t128"
+  ]
+ },
+ {
+  "title": "McLaren MP4-26",
+  "name": "McLaren MP4-26",
+  "constructor": "McLaren",
+  "year": 2011,
+  "maker": "mclaren",
+  "codes": [
+   "mp426"
+  ]
+ },
+ {
+  "title": "Mercedes MGP W02",
+  "name": "Mercedes MGP W02",
+  "constructor": "Mercedes",
+  "year": 2011,
+  "maker": "mercedes",
+  "codes": [
+   "w02"
+  ]
+ },
+ {
+  "title": "Red Bull RB7",
+  "name": "Red Bull RB7",
+  "constructor": "Red Bull",
+  "year": 2011,
+  "maker": "red",
+  "codes": [
+   "rb7"
+  ]
+ },
+ {
+  "title": "Renault R31",
+  "name": "Renault R31",
+  "constructor": "Renault",
+  "year": 2011,
+  "maker": "renault",
+  "codes": [
+   "r31"
+  ]
+ },
+ {
+  "title": "Sauber C30",
+  "name": "Sauber C30",
+  "constructor": "Sauber",
+  "year": 2011,
+  "maker": "sauber",
+  "codes": [
+   "c30"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR6",
+  "name": "Toro Rosso STR6",
+  "constructor": "Toro Rosso",
+  "year": 2011,
+  "maker": "toro",
+  "codes": [
+   "str6"
+  ]
+ },
+ {
+  "title": "Virgin MVR-02",
+  "name": "Virgin MVR-02",
+  "constructor": "Virgin Racing",
+  "year": 2011,
+  "maker": "virgin",
+  "codes": [
+   "mvr02"
+  ]
+ },
+ {
+  "title": "Williams FW33",
+  "name": "Williams FW33",
+  "constructor": "Williams",
+  "year": 2011,
+  "maker": "williams",
+  "codes": [
+   "fw33"
+  ]
+ },
+ {
+  "title": "Caterham CT01",
+  "name": "Caterham CT01",
+  "constructor": "Caterham",
+  "year": 2012,
+  "maker": "caterham",
+  "codes": [
+   "ct01"
+  ]
+ },
+ {
+  "title": "Ferrari F2012",
+  "name": "Ferrari F2012",
+  "constructor": "Scuderia Ferrari",
+  "year": 2012,
+  "maker": "ferrari",
+  "codes": [
+   "f2012"
+  ]
+ },
+ {
+  "title": "Force India VJM05",
+  "name": "Force India VJM05",
+  "constructor": "Force India",
+  "year": 2012,
+  "maker": "force",
+  "codes": [
+   "vjm05"
+  ]
+ },
+ {
+  "title": "HRT F112",
+  "name": "HRT F112",
+  "constructor": "HRT",
+  "year": 2012,
+  "maker": "hrt",
+  "codes": [
+   "f112"
+  ]
+ },
+ {
+  "title": "Lotus E20",
+  "name": "Lotus E20",
+  "constructor": "Lotus",
+  "year": 2012,
+  "maker": "lotus",
+  "codes": [
+   "e20"
+  ]
+ },
+ {
+  "title": "Marussia MR01",
+  "name": "Marussia MR01",
+  "constructor": "Marussia",
+  "year": 2012,
+  "maker": "marussia",
+  "codes": [
+   "mr01"
+  ]
+ },
+ {
+  "title": "McLaren MP4-27",
+  "name": "McLaren MP4-27",
+  "constructor": "",
+  "year": 2012,
+  "maker": "mclaren",
+  "codes": [
+   "mp427"
+  ]
+ },
+ {
+  "title": "Mercedes F1 W03",
+  "name": "Mercedes F1 W03",
+  "constructor": "Mercedes",
+  "year": 2012,
+  "maker": "mercedes",
+  "codes": [
+   "w03"
+  ]
+ },
+ {
+  "title": "Red Bull RB8",
+  "name": "Red Bull RB8",
+  "constructor": "Red Bull",
+  "year": 2012,
+  "maker": "red",
+  "codes": [
+   "rb8"
+  ]
+ },
+ {
+  "title": "Sauber C31",
+  "name": "Sauber C31",
+  "constructor": "Sauber",
+  "year": 2012,
+  "maker": "sauber",
+  "codes": [
+   "c31"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR7",
+  "name": "Toro Rosso STR7",
+  "constructor": "Toro Rosso",
+  "year": 2012,
+  "maker": "toro",
+  "codes": [
+   "str7"
+  ]
+ },
+ {
+  "title": "Williams FW34",
+  "name": "Williams FW34",
+  "constructor": "Williams",
+  "year": 2012,
+  "maker": "williams",
+  "codes": [
+   "fw34"
+  ]
+ },
+ {
+  "title": "Caterham CT03",
+  "name": "Caterham CT03",
+  "constructor": "Caterham",
+  "year": 2013,
+  "maker": "caterham",
+  "codes": [
+   "ct03"
+  ]
+ },
+ {
+  "title": "Ferrari F138",
+  "name": "Ferrari F138",
+  "constructor": "Ferrari",
+  "year": 2013,
+  "maker": "ferrari",
+  "codes": [
+   "f138"
+  ]
+ },
+ {
+  "title": "Force India VJM06",
+  "name": "Force India VJM06",
+  "constructor": "Force India",
+  "year": 2013,
+  "maker": "force",
+  "codes": [
+   "vjm06"
+  ]
+ },
+ {
+  "title": "Lotus E21",
+  "name": "Lotus E21",
+  "constructor": "Lotus",
+  "year": 2013,
+  "maker": "lotus",
+  "codes": [
+   "e21"
+  ]
+ },
+ {
+  "title": "Marussia MR02",
+  "name": "Marussia MR02",
+  "constructor": "Marussia",
+  "year": 2013,
+  "maker": "marussia",
+  "codes": [
+   "mr02"
+  ]
+ },
+ {
+  "title": "McLaren MP4-28",
+  "name": "McLaren MP4-28",
+  "constructor": "McLaren",
+  "year": 2013,
+  "maker": "mclaren",
+  "codes": [
+   "mp428"
+  ]
+ },
+ {
+  "title": "Mercedes F1 W04",
+  "name": "Mercedes F1 W04",
+  "constructor": "Mercedes",
+  "year": 2013,
+  "maker": "mercedes",
+  "codes": [
+   "w04"
+  ]
+ },
+ {
+  "title": "Red Bull RB9",
+  "name": "Red Bull RB9",
+  "constructor": "Red Bull",
+  "year": 2013,
+  "maker": "red",
+  "codes": [
+   "rb9"
+  ]
+ },
+ {
+  "title": "Sauber C32",
+  "name": "Sauber C32",
+  "constructor": "Sauber",
+  "year": 2013,
+  "maker": "sauber",
+  "codes": [
+   "c32"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR8",
+  "name": "Toro Rosso STR8",
+  "constructor": "Toro Rosso",
+  "year": 2013,
+  "maker": "toro",
+  "codes": [
+   "str8"
+  ]
+ },
+ {
+  "title": "Williams FW35",
+  "name": "Williams FW35",
+  "constructor": "Williams",
+  "year": 2013,
+  "maker": "williams",
+  "codes": [
+   "fw35"
+  ]
+ },
+ {
+  "title": "Caterham CT05",
+  "name": "Caterham CT05",
+  "constructor": "Caterham",
+  "year": 2014,
+  "maker": "caterham",
+  "codes": [
+   "ct05"
+  ]
+ },
+ {
+  "title": "Ferrari F14 T",
+  "name": "Ferrari F14 T",
+  "constructor": "Scuderia Ferrari",
+  "year": 2014,
+  "maker": "ferrari",
+  "codes": [
+   "f14"
+  ]
+ },
+ {
+  "title": "Force India VJM07",
+  "name": "Force India VJM07",
+  "constructor": "Force India",
+  "year": 2014,
+  "maker": "force",
+  "codes": [
+   "vjm07"
+  ]
+ },
+ {
+  "title": "Lotus E22",
+  "name": "Lotus E22",
+  "constructor": "Lotus",
+  "year": 2014,
+  "maker": "lotus",
+  "codes": [
+   "e22"
+  ]
+ },
+ {
+  "title": "Marussia MR03",
+  "name": "Marussia MR03",
+  "constructor": "Marussia",
+  "year": 2014,
+  "maker": "marussia",
+  "codes": [
+   "mr03"
+  ]
+ },
+ {
+  "title": "McLaren MP4-29",
+  "name": "McLaren MP4-29",
+  "constructor": "McLaren",
+  "year": 2014,
+  "maker": "mclaren",
+  "codes": [
+   "mp429"
+  ]
+ },
+ {
+  "title": "Mercedes F1 W05 Hybrid",
+  "name": "Mercedes F1 W05 Hybrid",
+  "constructor": "Mercedes",
+  "year": 2014,
+  "maker": "mercedes",
+  "codes": [
+   "w05"
+  ]
+ },
+ {
+  "title": "Red Bull RB10",
+  "name": "Red Bull RB10",
+  "constructor": "Red Bull",
+  "year": 2014,
+  "maker": "red",
+  "codes": [
+   "rb10"
+  ]
+ },
+ {
+  "title": "Sauber C33",
+  "name": "Sauber C33",
+  "constructor": "Sauber",
+  "year": 2014,
+  "maker": "sauber",
+  "codes": [
+   "c33"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR9",
+  "name": "Toro Rosso STR9",
+  "constructor": "Toro Rosso",
+  "year": 2014,
+  "maker": "toro",
+  "codes": [
+   "str9"
+  ]
+ },
+ {
+  "title": "Williams FW36",
+  "name": "Williams FW36",
+  "constructor": "Williams",
+  "year": 2014,
+  "maker": "williams",
+  "codes": [
+   "fw36"
+  ]
+ },
+ {
+  "title": "Ferrari SF15-T",
+  "name": "Ferrari SF15-T",
+  "constructor": "Ferrari",
+  "year": 2015,
+  "maker": "ferrari",
+  "codes": [
+   "sf15t"
+  ]
+ },
+ {
+  "title": "Force India VJM08",
+  "name": "Force India VJM08",
+  "constructor": "Force India",
+  "year": 2015,
+  "maker": "force",
+  "codes": [
+   "vjm08"
+  ]
+ },
+ {
+  "title": "Lotus E23 Hybrid",
+  "name": "Lotus E23 Hybrid",
+  "constructor": "Lotus",
+  "year": 2015,
+  "maker": "lotus",
+  "codes": [
+   "e23"
+  ]
+ },
+ {
+  "title": "McLaren MP4-30",
+  "name": "McLaren MP4-30",
+  "constructor": "McLaren",
+  "year": 2015,
+  "maker": "mclaren",
+  "codes": [
+   "mp430"
+  ]
+ },
+ {
+  "title": "Mercedes F1 W06 Hybrid",
+  "name": "Mercedes F1 W06 Hybrid",
+  "constructor": "Mercedes",
+  "year": 2015,
+  "maker": "mercedes",
+  "codes": [
+   "w06"
+  ]
+ },
+ {
+  "title": "Red Bull RB11",
+  "name": "Red Bull RB11",
+  "constructor": "Red Bull",
+  "year": 2015,
+  "maker": "red",
+  "codes": [
+   "rb11"
+  ]
+ },
+ {
+  "title": "Sauber C34",
+  "name": "Sauber C34",
+  "constructor": "Sauber",
+  "year": 2015,
+  "maker": "sauber",
+  "codes": [
+   "c34"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR10",
+  "name": "Toro Rosso STR10",
+  "constructor": "Toro Rosso",
+  "year": 2015,
+  "maker": "toro",
+  "codes": [
+   "str10"
+  ]
+ },
+ {
+  "title": "Williams FW37",
+  "name": "Williams FW37",
+  "constructor": "Williams",
+  "year": 2015,
+  "maker": "williams",
+  "codes": [
+   "fw37"
+  ]
+ },
+ {
+  "title": "Ferrari SF16-H",
+  "name": "Ferrari SF16-H",
+  "constructor": "Ferrari",
+  "year": 2016,
+  "maker": "ferrari",
+  "codes": [
+   "sf16h"
+  ]
+ },
+ {
+  "title": "Force India VJM09",
+  "name": "Force India VJM09",
+  "constructor": "Force India",
+  "year": 2016,
+  "maker": "force",
+  "codes": [
+   "vjm09"
+  ]
+ },
+ {
+  "title": "Haas VF-16",
+  "name": "Haas VF-16",
+  "constructor": "Haas",
+  "year": 2016,
+  "maker": "haas",
+  "codes": [
+   "vf16"
+  ]
+ },
+ {
+  "title": "Manor MRT05",
+  "name": "Manor MRT05",
+  "constructor": "Manor",
+  "year": 2016,
+  "maker": "manor",
+  "codes": [
+   "mrt05"
+  ]
+ },
+ {
+  "title": "McLaren MP4-31",
+  "name": "McLaren MP4-31",
+  "constructor": "McLaren",
+  "year": 2016,
+  "maker": "mclaren",
+  "codes": [
+   "mp431"
+  ]
+ },
+ {
+  "title": "Mercedes F1 W07 Hybrid",
+  "name": "Mercedes F1 W07 Hybrid",
+  "constructor": "Mercedes",
+  "year": 2016,
+  "maker": "mercedes",
+  "codes": [
+   "w07"
+  ]
+ },
+ {
+  "title": "Red Bull RB12",
+  "name": "Red Bull RB12",
+  "constructor": "Red Bull",
+  "year": 2016,
+  "maker": "red",
+  "codes": [
+   "rb12"
+  ]
+ },
+ {
+  "title": "Renault R.S.16",
+  "name": "Renault R.S.16",
+  "constructor": "Renault",
+  "year": 2016,
+  "maker": "renault",
+  "codes": [
+   "rs16"
+  ]
+ },
+ {
+  "title": "Sauber C35",
+  "name": "Sauber C35",
+  "constructor": "Sauber",
+  "year": 2016,
+  "maker": "sauber",
+  "codes": [
+   "c35"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR11",
+  "name": "Toro Rosso STR11",
+  "constructor": "Toro Rosso",
+  "year": 2016,
+  "maker": "toro",
+  "codes": [
+   "str11"
+  ]
+ },
+ {
+  "title": "Williams FW38",
+  "name": "Williams FW38",
+  "constructor": "Williams",
+  "year": 2016,
+  "maker": "williams",
+  "codes": [
+   "fw38"
+  ]
+ },
+ {
+  "title": "Ferrari SF70H",
+  "name": "Ferrari SF70H",
+  "constructor": "Ferrari",
+  "year": 2017,
+  "maker": "ferrari",
+  "codes": [
+   "sf70h"
+  ]
+ },
+ {
+  "title": "Force India VJM10",
+  "name": "Force India VJM10",
+  "constructor": "Force India",
+  "year": 2017,
+  "maker": "force",
+  "codes": [
+   "vjm10"
+  ]
+ },
+ {
+  "title": "Haas VF-17",
+  "name": "Haas VF-17",
+  "constructor": "Haas",
+  "year": 2017,
+  "maker": "haas",
+  "codes": [
+   "vf17"
+  ]
+ },
+ {
+  "title": "McLaren MCL32",
+  "name": "McLaren MCL32",
+  "constructor": "McLaren",
+  "year": 2017,
+  "maker": "mclaren",
+  "codes": [
+   "mcl32"
+  ]
+ },
+ {
+  "title": "Mercedes AMG F1 W08 EQ Power+",
+  "name": "Mercedes AMG F1 W08 EQ Power+",
+  "constructor": "Mercedes",
+  "year": 2017,
+  "maker": "mercedes",
+  "codes": [
+   "w08"
+  ]
+ },
+ {
+  "title": "Red Bull RB13",
+  "name": "Red Bull RB13",
+  "constructor": "Red Bull Racing",
+  "year": 2017,
+  "maker": "red",
+  "codes": [
+   "rb13"
+  ]
+ },
+ {
+  "title": "Renault R.S.17",
+  "name": "Renault R.S.17",
+  "constructor": "Renault",
+  "year": 2017,
+  "maker": "renault",
+  "codes": [
+   "rs17"
+  ]
+ },
+ {
+  "title": "Sauber C36",
+  "name": "Sauber C36",
+  "constructor": "Sauber",
+  "year": 2017,
+  "maker": "sauber",
+  "codes": [
+   "c36"
+  ]
+ },
+ {
+  "title": "Toro Rosso STR12",
+  "name": "Toro Rosso STR12",
+  "constructor": "Toro Rosso",
+  "year": 2017,
+  "maker": "toro",
+  "codes": [
+   "str12"
+  ]
+ },
+ {
+  "title": "Williams FW40",
+  "name": "Williams FW40",
+  "constructor": "Williams",
+  "year": 2017,
+  "maker": "williams",
+  "codes": [
+   "fw40"
+  ]
+ },
+ {
+  "title": "Ferrari SF71H",
+  "name": "Ferrari SF71H",
+  "constructor": "Ferrari",
+  "year": 2018,
+  "maker": "ferrari",
+  "codes": [
+   "sf71h"
+  ]
+ },
+ {
+  "title": "Force India VJM11",
+  "name": "Force India VJM11",
+  "constructor": "Force India",
+  "year": 2018,
+  "maker": "force",
+  "codes": [
+   "vjm11"
+  ]
+ },
+ {
+  "title": "Haas VF-18",
+  "name": "Haas VF-18",
+  "constructor": "Haas",
+  "year": 2018,
+  "maker": "haas",
+  "codes": [
+   "vf18"
+  ]
+ },
+ {
+  "title": "McLaren MCL33",
+  "name": "McLaren MCL33",
+  "constructor": "McLaren",
+  "year": 2018,
+  "maker": "mclaren",
+  "codes": [
+   "mcl33"
+  ]
+ },
+ {
+  "title": "Mercedes AMG F1 W09 EQ Power+",
+  "name": "Mercedes AMG F1 W09 EQ Power+",
+  "constructor": "Mercedes",
+  "year": 2018,
+  "maker": "mercedes",
+  "codes": [
+   "w09"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB14",
+  "name": "Red Bull RB14",
+  "constructor": "Red Bull Racing",
+  "year": 2018,
+  "maker": "red",
+  "codes": [
+   "rb14"
+  ]
+ },
+ {
+  "title": "Renault R.S.18",
+  "name": "Renault R.S.18",
+  "constructor": "Renault",
+  "year": 2018,
+  "maker": "renault",
+  "codes": [
+   "rs18"
+  ]
+ },
+ {
+  "title": "Sauber C37",
+  "name": "Sauber C37",
+  "constructor": "Sauber",
+  "year": 2018,
+  "maker": "sauber",
+  "codes": [
+   "c37"
+  ]
+ },
+ {
+  "title": "Scuderia Toro Rosso STR13",
+  "name": "Scuderia Toro Rosso STR13",
+  "constructor": "Scuderia Toro Rosso",
+  "year": 2018,
+  "maker": "scuderia",
+  "codes": [
+   "str13"
+  ]
+ },
+ {
+  "title": "Williams FW41",
+  "name": "Williams FW41",
+  "constructor": "Williams–Mercedes",
+  "year": 2018,
+  "maker": "williams",
+  "codes": [
+   "fw41"
+  ]
+ },
+ {
+  "title": "Alfa Romeo Racing C38",
+  "name": "Alfa Romeo Racing C38",
+  "constructor": "Alfa Romeo",
+  "year": 2019,
+  "maker": "alfa",
+  "codes": [
+   "c38"
+  ]
+ },
+ {
+  "title": "Ferrari SF90",
+  "name": "Ferrari SF90",
+  "constructor": "Ferrari",
+  "year": 2019,
+  "maker": "ferrari",
+  "codes": [
+   "sf90"
+  ]
+ },
+ {
+  "title": "Haas VF-19",
+  "name": "Haas VF-19",
+  "constructor": "Haas",
+  "year": 2019,
+  "maker": "haas",
+  "codes": [
+   "vf19"
+  ]
+ },
+ {
+  "title": "McLaren MCL34",
+  "name": "McLaren MCL34",
+  "constructor": "McLaren",
+  "year": 2019,
+  "maker": "mclaren",
+  "codes": [
+   "mcl34"
+  ]
+ },
+ {
+  "title": "Mercedes AMG F1 W10 EQ Power+",
+  "name": "Mercedes AMG F1 W10 EQ Power+",
+  "constructor": "Mercedes",
+  "year": 2019,
+  "maker": "mercedes",
+  "codes": [
+   "w10"
+  ]
+ },
+ {
+  "title": "Racing Point RP19",
+  "name": "Racing Point RP19",
+  "constructor": "Racing Point",
+  "year": 2019,
+  "maker": "racing",
+  "codes": [
+   "rp19"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB15",
+  "name": "Red Bull RB15",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2019,
+  "maker": "red",
+  "codes": [
+   "rb15"
+  ]
+ },
+ {
+  "title": "Renault R.S.19",
+  "name": "Renault R.S.19",
+  "constructor": "Renault",
+  "year": 2019,
+  "maker": "renault",
+  "codes": [
+   "rs19"
+  ]
+ },
+ {
+  "title": "Scuderia Toro Rosso STR14",
+  "name": "Scuderia Toro Rosso STR14",
+  "constructor": "Scuderia Toro Rosso",
+  "year": 2019,
+  "maker": "scuderia",
+  "codes": [
+   "str14"
+  ]
+ },
+ {
+  "title": "Williams FW42",
+  "name": "Williams FW42",
+  "constructor": "Williams",
+  "year": 2019,
+  "maker": "williams",
+  "codes": [
+   "fw42"
+  ]
+ },
+ {
+  "title": "Alfa Romeo Racing C39",
+  "name": "Alfa Romeo Racing C39",
+  "constructor": "Alfa Romeo Racing",
+  "year": 2020,
+  "maker": "alfa",
+  "codes": [
+   "c39"
+  ]
+ },
+ {
+  "title": "AlphaTauri AT01",
+  "name": "AlphaTauri AT01",
+  "constructor": "AlphaTauri",
+  "year": 2020,
+  "maker": "alphatauri",
+  "codes": [
+   "at01"
+  ]
+ },
+ {
+  "title": "Ferrari SF1000",
+  "name": "Ferrari SF1000",
+  "constructor": "Ferrari",
+  "year": 2020,
+  "maker": "ferrari",
+  "codes": [
+   "sf1000"
+  ]
+ },
+ {
+  "title": "Haas VF-20",
+  "name": "Haas VF-20",
+  "constructor": "Haas F1 Team",
+  "year": 2020,
+  "maker": "haas",
+  "codes": [
+   "vf20"
+  ]
+ },
+ {
+  "title": "McLaren MCL35",
+  "name": "McLaren MCL35",
+  "constructor": "McLaren",
+  "year": 2020,
+  "maker": "mclaren",
+  "codes": [
+   "mcl35"
+  ]
+ },
+ {
+  "title": "Mercedes-AMG F1 W11 EQ Performance",
+  "name": "Mercedes-AMG F1 W11 EQ Performance",
+  "constructor": "Mercedes",
+  "year": 2020,
+  "maker": "mercedes",
+  "codes": [
+   "w11"
+  ]
+ },
+ {
+  "title": "Racing Point RP20",
+  "name": "Racing Point RP20",
+  "constructor": "Racing Point",
+  "year": 2020,
+  "maker": "racing",
+  "codes": [
+   "rp20"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB16",
+  "name": "Red Bull Racing RB16",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2020,
+  "maker": "red",
+  "codes": [
+   "rb16"
+  ]
+ },
+ {
+  "title": "Renault R.S.20",
+  "name": "Renault R.S.20",
+  "constructor": "Renault",
+  "year": 2020,
+  "maker": "renault",
+  "codes": [
+   "rs20"
+  ]
+ },
+ {
+  "title": "Williams FW43",
+  "name": "Williams FW43",
+  "constructor": "Williams",
+  "year": 2020,
+  "maker": "williams",
+  "codes": [
+   "fw43"
+  ]
+ },
+ {
+  "title": "Alfa Romeo Racing C41",
+  "name": "Alfa Romeo Racing C41",
+  "constructor": "Alfa Romeo Racing",
+  "year": 2021,
+  "maker": "alfa",
+  "codes": [
+   "c41"
+  ]
+ },
+ {
+  "title": "AlphaTauri AT02",
+  "name": "AlphaTauri AT02",
+  "constructor": "AlphaTauri",
+  "year": 2021,
+  "maker": "alphatauri",
+  "codes": [
+   "at02"
+  ]
+ },
+ {
+  "title": "Alpine A521",
+  "name": "Alpine A521",
+  "constructor": "Alpine",
+  "year": 2021,
+  "maker": "alpine",
+  "codes": [
+   "a521"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR21",
+  "name": "Aston Martin AMR21",
+  "constructor": "Aston Martin",
+  "year": 2021,
+  "maker": "aston",
+  "codes": [
+   "amr21"
+  ]
+ },
+ {
+  "title": "Ferrari SF21",
+  "name": "Ferrari SF21",
+  "constructor": "Ferrari",
+  "year": 2021,
+  "maker": "ferrari",
+  "codes": [
+   "sf21"
+  ]
+ },
+ {
+  "title": "Haas VF-21",
+  "name": "Haas VF-21",
+  "constructor": "Haas F1 Team",
+  "year": 2021,
+  "maker": "haas",
+  "codes": [
+   "vf21"
+  ]
+ },
+ {
+  "title": "Mercedes W12",
+  "name": "Mercedes-AMG F1 W12 E Performance",
+  "constructor": "Mercedes AMG Petronas F1 Team",
+  "year": 2021,
+  "maker": "mercedes",
+  "codes": [
+   "w12"
+  ]
+ },
+ {
+  "title": "Alfa Romeo C42",
+  "name": "Alfa Romeo C42",
+  "constructor": "Alfa Romeo",
+  "year": 2022,
+  "maker": "alfa",
+  "codes": [
+   "c42"
+  ]
+ },
+ {
+  "title": "AlphaTauri AT03",
+  "name": "AlphaTauri AT03",
+  "constructor": "AlphaTauri",
+  "year": 2022,
+  "maker": "alphatauri",
+  "codes": [
+   "at03"
+  ]
+ },
+ {
+  "title": "Alpine A522",
+  "name": "Alpine A522",
+  "constructor": "Alpine",
+  "year": 2022,
+  "maker": "alpine",
+  "codes": [
+   "a522"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR22",
+  "name": "Aston Martin AMR22",
+  "constructor": "Aston Martin",
+  "year": 2022,
+  "maker": "aston",
+  "codes": [
+   "amr22"
+  ]
+ },
+ {
+  "title": "Ferrari F1-75",
+  "name": "Ferrari F1-75",
+  "constructor": "Scuderia Ferrari",
+  "year": 2022,
+  "maker": "ferrari",
+  "codes": [
+   "f175"
+  ]
+ },
+ {
+  "title": "Haas VF-22",
+  "name": "Haas VF-22",
+  "constructor": "Haas F1 Team",
+  "year": 2022,
+  "maker": "haas",
+  "codes": [
+   "vf22"
+  ]
+ },
+ {
+  "title": "McLaren MCL36",
+  "name": "McLaren MCL36",
+  "constructor": "McLaren",
+  "year": 2022,
+  "maker": "mclaren",
+  "codes": [
+   "mcl36"
+  ]
+ },
+ {
+  "title": "Mercedes W13",
+  "name": "Mercedes-AMG W13 E Performance",
+  "constructor": "Mercedes-AMG Petronas Formula One Team",
+  "year": 2022,
+  "maker": "mercedes",
+  "codes": [
+   "w13"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB18",
+  "name": "Red Bull Racing RB18",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2022,
+  "maker": "red",
+  "codes": [
+   "rb18"
+  ]
+ },
+ {
+  "title": "Williams FW44",
+  "name": "Williams FW44",
+  "constructor": "Williams",
+  "year": 2022,
+  "maker": "williams",
+  "codes": [
+   "fw44"
+  ]
+ },
+ {
+  "title": "Alfa Romeo C43",
+  "name": "Alfa Romeo C43",
+  "constructor": "Alfa Romeo",
+  "year": 2023,
+  "maker": "alfa",
+  "codes": [
+   "c43"
+  ]
+ },
+ {
+  "title": "AlphaTauri AT04",
+  "name": "AlphaTauri AT04",
+  "constructor": "AlphaTauri",
+  "year": 2023,
+  "maker": "alphatauri",
+  "codes": [
+   "at04"
+  ]
+ },
+ {
+  "title": "Alpine A523",
+  "name": "Alpine A523",
+  "constructor": "Alpine (chassis)",
+  "year": 2023,
+  "maker": "alpine",
+  "codes": [
+   "a523"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR23",
+  "name": "Aston Martin AMR23",
+  "constructor": "",
+  "year": 2023,
+  "maker": "aston",
+  "codes": [
+   "amr23"
+  ]
+ },
+ {
+  "title": "Ferrari SF-23",
+  "name": "Ferrari SF-23",
+  "constructor": "Scuderia Ferrari",
+  "year": 2023,
+  "maker": "ferrari",
+  "codes": [
+   "sf23"
+  ]
+ },
+ {
+  "title": "Haas VF-23",
+  "name": "Haas VF-23",
+  "constructor": "",
+  "year": 2023,
+  "maker": "haas",
+  "codes": [
+   "vf23"
+  ]
+ },
+ {
+  "title": "McLaren MCL60",
+  "name": "McLaren MCL60",
+  "constructor": "McLaren",
+  "year": 2023,
+  "maker": "mclaren",
+  "codes": [
+   "mcl60"
+  ]
+ },
+ {
+  "title": "Mercedes W14",
+  "name": "Mercedes-AMG F1 W14 E Performance",
+  "constructor": "Mercedes-AMG Petronas Formula One Team",
+  "year": 2023,
+  "maker": "mercedes",
+  "codes": [
+   "w14"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB19",
+  "name": "Red Bull Racing RB19",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2023,
+  "maker": "red",
+  "codes": [
+   "rb19"
+  ]
+ },
+ {
+  "title": "Williams FW45",
+  "name": "Williams FW45",
+  "constructor": "Williams",
+  "year": 2023,
+  "maker": "williams",
+  "codes": [
+   "fw45"
+  ]
+ },
+ {
+  "title": "Alpine A524",
+  "name": "Alpine A524",
+  "constructor": "",
+  "year": 2024,
+  "maker": "alpine",
+  "codes": [
+   "a524"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR24",
+  "name": "Aston Martin AMR24",
+  "constructor": "",
+  "year": 2024,
+  "maker": "aston",
+  "codes": [
+   "amr24"
+  ]
+ },
+ {
+  "title": "Ferrari SF-24",
+  "name": "Ferrari SF-24",
+  "constructor": "Scuderia Ferrari",
+  "year": 2024,
+  "maker": "ferrari",
+  "codes": [
+   "sf24"
+  ]
+ },
+ {
+  "title": "Haas VF-24",
+  "name": "Haas VF-24",
+  "constructor": "Haas F1 Team",
+  "year": 2024,
+  "maker": "haas",
+  "codes": [
+   "vf24"
+  ]
+ },
+ {
+  "title": "Kick Sauber C44",
+  "name": "Kick Sauber C44",
+  "constructor": "Kick Sauber",
+  "year": 2024,
+  "maker": "kick",
+  "codes": [
+   "c44"
+  ]
+ },
+ {
+  "title": "McLaren MCL38",
+  "name": "McLaren MCL38",
+  "constructor": "McLaren",
+  "year": 2024,
+  "maker": "mclaren",
+  "codes": [
+   "mcl38"
+  ]
+ },
+ {
+  "title": "Mercedes W15",
+  "name": "Mercedes-AMG F1 W15 E Performance",
+  "constructor": "",
+  "year": 2024,
+  "maker": "mercedes",
+  "codes": [
+   "w15"
+  ]
+ },
+ {
+  "title": "RB VCARB 01",
+  "name": "RB VCARB 01",
+  "constructor": "RB",
+  "year": 2024,
+  "maker": "rb",
+  "codes": [
+   "01"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB20",
+  "name": "Red Bull Racing RB20",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2024,
+  "maker": "red",
+  "codes": [
+   "rb20"
+  ]
+ },
+ {
+  "title": "Williams FW46",
+  "name": "Williams FW46",
+  "constructor": "Williams",
+  "year": 2024,
+  "maker": "williams",
+  "codes": [
+   "fw46"
+  ]
+ },
+ {
+  "title": "Alpine A525",
+  "name": "Alpine A525",
+  "constructor": "",
+  "year": 2025,
+  "maker": "alpine",
+  "codes": [
+   "a525"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR25",
+  "name": "Aston Martin AMR25",
+  "constructor": "",
+  "year": 2025,
+  "maker": "aston",
+  "codes": [
+   "amr25"
+  ]
+ },
+ {
+  "title": "Ferrari SF-25",
+  "name": "Ferrari SF-25",
+  "constructor": "Scuderia Ferrari",
+  "year": 2025,
+  "maker": "ferrari",
+  "codes": [
+   "sf25"
+  ]
+ },
+ {
+  "title": "Haas VF-25",
+  "name": "Haas VF-25",
+  "constructor": "Haas F1 Team",
+  "year": 2025,
+  "maker": "haas",
+  "codes": [
+   "vf25"
+  ]
+ },
+ {
+  "title": "Kick Sauber C45",
+  "name": "Kick Sauber C45",
+  "constructor": "Kick Sauber",
+  "year": 2025,
+  "maker": "kick",
+  "codes": [
+   "c45"
+  ]
+ },
+ {
+  "title": "McLaren MCL39",
+  "name": "McLaren MCL39",
+  "constructor": "McLaren",
+  "year": 2025,
+  "maker": "mclaren",
+  "codes": [
+   "mcl39"
+  ]
+ },
+ {
+  "title": "Mercedes W16",
+  "name": "Mercedes-AMG F1 W16 E Performance",
+  "constructor": "",
+  "year": 2025,
+  "maker": "mercedes",
+  "codes": [
+   "w16"
+  ]
+ },
+ {
+  "title": "Racing Bulls VCARB 02",
+  "name": "Racing Bulls VCARB 02",
+  "constructor": "Racing Bulls",
+  "year": 2025,
+  "maker": "racing",
+  "codes": [
+   "02"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB21",
+  "name": "Red Bull Racing RB21",
+  "constructor": "Red Bull Racing (chassis)",
+  "year": 2025,
+  "maker": "red",
+  "codes": [
+   "rb21"
+  ]
+ },
+ {
+  "title": "Williams FW47",
+  "name": "Williams FW47",
+  "constructor": "Williams",
+  "year": 2025,
+  "maker": "williams",
+  "codes": [
+   "fw47"
+  ]
+ },
+ {
+  "title": "Alpine A526",
+  "name": "Alpine A526",
+  "constructor": "Alpine",
+  "year": 2026,
+  "maker": "alpine",
+  "codes": [
+   "a526"
+  ]
+ },
+ {
+  "title": "Aston Martin AMR26",
+  "name": "Aston Martin AMR26",
+  "constructor": "",
+  "year": 2026,
+  "maker": "aston",
+  "codes": [
+   "amr26"
+  ]
+ },
+ {
+  "title": "Audi R26",
+  "name": "Audi R26",
+  "constructor": "",
+  "year": 2026,
+  "maker": "audi",
+  "codes": [
+   "r26"
+  ]
+ },
+ {
+  "title": "Cadillac MAC-26",
+  "name": "Cadillac MAC-26",
+  "constructor": "Cadillac",
+  "year": 2026,
+  "maker": "cadillac",
+  "codes": [
+   "mac26"
+  ]
+ },
+ {
+  "title": "Ferrari SF-26",
+  "name": "Ferrari SF-26",
+  "constructor": "Scuderia Ferrari",
+  "year": 2026,
+  "maker": "ferrari",
+  "codes": [
+   "sf26"
+  ]
+ },
+ {
+  "title": "Haas VF-26",
+  "name": "Haas VF-26",
+  "constructor": "Haas F1 Team",
+  "year": 2026,
+  "maker": "haas",
+  "codes": [
+   "vf26"
+  ]
+ },
+ {
+  "title": "McLaren MCL40",
+  "name": "McLaren MCL40",
+  "constructor": "",
+  "year": 2026,
+  "maker": "mclaren",
+  "codes": [
+   "mcl40"
+  ]
+ },
+ {
+  "title": "Mercedes W17",
+  "name": "Mercedes-AMG F1 W17 E Performance",
+  "constructor": "",
+  "year": 2026,
+  "maker": "mercedes",
+  "codes": [
+   "w17"
+  ]
+ },
+ {
+  "title": "Racing Bulls VCARB 03",
+  "name": "Racing Bulls VCARB 03",
+  "constructor": "Racing Bulls",
+  "year": 2026,
+  "maker": "racing",
+  "codes": [
+   "03"
+  ]
+ },
+ {
+  "title": "Red Bull Racing RB22",
+  "name": "Red Bull Racing RB22",
+  "constructor": "Red Bull Racing",
+  "year": 2026,
+  "maker": "red",
+  "codes": [
+   "rb22"
+  ]
+ },
+ {
+  "title": "Williams FW48",
+  "name": "Williams FW48",
+  "constructor": "Williams F1 Team",
+  "year": 2026,
+  "maker": "williams",
+  "codes": [
+   "fw48"
+  ]
+ }
+]

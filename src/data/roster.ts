@@ -6,12 +6,17 @@ export interface RosterEntry {
   year: number;
   constructor: string;
   wiki: string;
-  queries: string[];
-  match: RegExp;
-  blurb: string;
+  /** Search terms and name pattern used by the catalogue sweep (curated entries only). */
+  queries?: string[];
+  match?: RegExp;
+  /** Hand-written; generated entries get an automatic summary from the infobox instead. */
+  blurb?: string;
 }
 
-export const ROSTER: RosterEntry[] = [
+import extraJson from './roster-extra.json' with { type: 'json' };
+
+/** Curated, hand-written entries; generated ones (tools/extend-roster.ts) are appended below. */
+const CURATED: RosterEntry[] = [
   {
     id: 'alfa-romeo-158', name: 'Alfa Romeo 158 "Alfetta"', year: 1950, constructor: 'Alfa Romeo',
     wiki: 'Alfa Romeo 158/159 Alfetta', queries: ['Alfa Romeo 158', 'Alfetta 159', 'Alfa Romeo 159 Alfetta'],
@@ -158,3 +163,5 @@ export const ROSTER: RosterEntry[] = [
     blurb: 'Built to the 2026 rules: active aero, a near 50/50 electric power split, and smaller, lighter cars.',
   },
 ];
+
+export const ROSTER: RosterEntry[] = [...CURATED, ...(extraJson as RosterEntry[])];

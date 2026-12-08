@@ -4,6 +4,7 @@ import { h, clear } from './dom.ts';
 
 export class Timeline {
   private readonly cards = new Map<string, HTMLAnchorElement>();
+  private readonly haystack = new Map<string, string>();
 
   private readonly root: HTMLElement;
 
@@ -25,9 +26,30 @@ export class Timeline {
         h('span.car-card-model', { 'data-kind': car.model?.kind ?? 'none' }),
       );
       this.cards.set(car.id, card);
+      this.haystack.set(car.id, `${car.name} ${car.constructor} ${car.year} ${car.decade}s`.toLowerCase());
       group!.querySelector('.decade-cars')!.append(card);
     }
+    for (const g of track.querySelectorAll('.decade')) {
+      const n = g.querySelectorAll('.car-card').length;
+      const label = g.querySelector('.decade-label')!;
+      label.textContent = `${label.textContent} · ${n}`;
+    }
     root.append(track);
+  }
+
+  /** Show only cars whose name, team or year contains every word of the query. Returns the matches. */
+  filter(query: string): string[] {
+    const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+    const shown: string[] = [];
+    for (const [id, card] of this.cards) {
+      const ok = words.every((w) => this.haystack.get(id)!.includes(w));
+      card.hidden = !ok;
+      if (ok) shown.push(id);
+    }
+    for (const group of this.root.querySelectorAll<HTMLElement>('.decade')) {
+      group.hidden = !group.querySelector('.car-card:not([hidden])');
+    }
+    return shown;
   }
 
   /** Mark which model a card will actually show ('glb' only when the file is built). */

@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { NodeIO, type Document, type Node, type Transform, type vec3 } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
-import { dedup, flatten, getBounds, join as joinMeshes, meshopt, prune, simplify, textureCompress, weld } from '@gltf-transform/functions';
+import { dedup, flatten, getBounds, join as joinMeshes, meshopt, metalRough, prune, simplify, textureCompress, weld } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 import sharp from 'sharp';
 import { writeManifest } from './manifest.ts';
@@ -126,7 +126,13 @@ for (const car of cars) {
     const suspicious = gameNames(doc);
     const strays: string[] = [];
     const ground: string[] = [];
-    await doc.transform(dropGround(ground), dropStrays(strays), prune());
+    // three.js dropped KHR_materials_pbrSpecularGlossiness: convert, or those cars render white.
+    await doc.transform(metalRough(), dropGround(ground), dropStrays(strays), prune());
+    // Proportions check: sorted extents L >= W >= H. Real F1 cars sit around L/W 2.2-2.9 and
+    // H/L 0.17-0.3; anything far outside is usually a scene, a plinth or a broken export.
+    const { min, max } = getBounds(doc.getRoot().listScenes()[0]);
+    const [L, Wd, Ht] = [0, 1, 2].map((i) => max[i] - min[i]).sort((a, b) => b - a);
+    const odd = L / Wd < 1.6 || L / Wd > 3.8 || Ht / L > 0.42;
     const before = triangles(doc);
     const ratio = Math.min(1, TRIANGLE_BUDGET / Math.max(1, before));
     await doc.transform(
@@ -146,6 +152,7 @@ for (const car of cars) {
       (strays.length ? `; dropped ${strays.length} stray mesh(es)` : '') +
       (ground.length ? `; dropped plinth/ground: ${ground.join(', ')}` : ''));
     if (suspicious.length) console.error(`  PROVENANCE: game-like names: ${suspicious.slice(0, 5).join(', ')}`);
+    if (odd) console.error(`  CHECK: odd proportions L/W=${(L / Wd).toFixed(2)} H/L=${(Ht / L).toFixed(2)}`);
   }
 }
 

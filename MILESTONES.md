@@ -141,8 +141,11 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 - [ ] Turntable thumbnails and OG images rendered headlessly (Playwright)
 - [ ] Accessibility: keyboard selector, `prefers-reduced-motion` stops the auto-rotate
 
-## M9: Roster expansion (toward ~20 cars)
-- [ ] For each car: source → pipeline → data → hotspots → credits
+## M9: Roster expansion
+- [x] 2026-12-09: **244 cars** (24 curated + 220 generated). Pipeline: `wiki-cars.ts` (732 F1 car articles with an infobox) → `sketchfab-catalog.ts --extra` (targeted search per car, two passes) → `match-cars.ts` (maker + chassis code + year) → thumbnail review (`review-sheets.ts`, decisions pinned by uid in `research/review.json`) → `extend-roster.ts` → infobox, picks, download, build.
+- [ ] Retry the 51 second-pass queries that Sketchfab rate-limited, and re-run the first targeted pass: about 190 non-pick candidates were lost to a resume bug (fixed) before matching.
+- [ ] Hand-written blurbs for generated cars (they currently get an infobox summary).
+- [ ] Hotspots per car
 
 ---
 
@@ -166,3 +169,4 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 - 2026-12-08: Downloaded and built the 15 `glb` cars (≈390 MB raw → ≈43 MB; MP4/4 3.5M tris/106 MB → 400k/2.4 MB). All checked in the viewer: orientation and scale OK after two pipeline fixes, a turntable disc under the MP4/4 and four stray meshes in the P34. **The P34 file contains a material named `2021_Lamborghini_Essenza_SCV12_CSR2_Coloured`** (CSR Racing 2, a mobile game): flagged `game-asset-names`. Mobile layout fixed (timeline no longer scrolls the page; sticky on narrow screens). Project moved to `D:\f13d`; private repo github.com/borosbence2/open-wheel-archive created and pushed (user authorised commits and pushes for this project).
 - 2026-12-08: Deployed to GitHub Pages (repo made public by the user's choice; Pages on a private repo needs a paid plan). The public site shows Sketchfab embeds for every car; `tools/manifest.ts` runs in every build so CI only lists committed models.
 - 2026-12-08: Decision: tobacco liveries are fine to present as raced. Dropped the `tobacco-livery` flag and the blanking plan (D5, M6, R6).
+- 2026-12-09: Roster expanded to 244 cars from the whole catalogue (user: "use whatever we can"). Review rejected 23 false or junk matches (anime figures for "RAM 02", a champagne bucket for "BAR 005", road cars for MP4/12 and SF90, untextured meshes, a Minecraft/LEGO/diecast-box set) and swapped 11 to better runner-ups. Search box and per-decade counts added for the long timeline.

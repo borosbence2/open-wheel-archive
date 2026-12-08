@@ -18,15 +18,39 @@ export interface Car {
 const infobox = infoboxJson as unknown as { [id: string]: InfoboxEntry };
 const models = modelsJson as unknown as { [id: string]: ModelSource };
 
-export const CARS: Car[] = ROSTER.map((r) => ({
-  id: r.id,
-  name: r.name,
-  year: r.year,
-  decade: Math.floor(r.year / 10) * 10,
-  constructor: r.constructor,
-  blurb: r.blurb,
-  info: infobox[r.id] ?? null,
-  model: models[r.id] ?? null,
-})).sort((a, b) => a.year - b.year);
+const own = (o: { [k: string]: string }, k: string): string | undefined => (Object.hasOwn(o, k) ? o[k] : undefined);
+const firstLine = (s: string | undefined) => s?.split('\n')[0].replace(/\s+,/g, ',').replace(/[,;]\s*$/, '').trim();
+
+/** One factual sentence or two from the infobox, for cars without a hand-written blurb. */
+function summary(info: InfoboxEntry | null): string {
+  if (!info) return '';
+  const f = info.fields;
+  const p = info.parsed;
+  const out: string[] = [];
+  const designers = (own(f, 'designer') ?? '').split('\n').filter((l) => l && !l.startsWith('(')).slice(0, 2)
+    .map((l) => l.replace(/\s*\(.*\)\s*$/, '').replace(/,\s*$/, ''));
+  if (designers.length) out.push(`Designed by ${designers.join(' and ')}.`);
+  const engine = firstLine(own(f, 'engine_name'));
+  const config = firstLine(own(f, 'configuration'));
+  if (engine) out.push(`${engine}${config && !engine.includes(config) ? ` ${config}` : ''} power.`);
+  if (p.races) {
+    out.push(`${p.wins ?? 0} ${p.wins === 1 ? 'win' : 'wins'} and ${p.poles ?? 0} ${p.poles === 1 ? 'pole' : 'poles'} from ${p.races} ${p.races === 1 ? 'race' : 'races'}.`);
+  }
+  return out.join(' ');
+}
+
+export const CARS: Car[] = ROSTER.map((r) => {
+  const info = infobox[r.id] ?? null;
+  return {
+    id: r.id,
+    name: r.name,
+    year: r.year,
+    decade: Math.floor(r.year / 10) * 10,
+    constructor: r.constructor,
+    blurb: r.blurb ?? summary(info),
+    info,
+    model: models[r.id] ?? null,
+  };
+}).sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 
 export const carById = (id: string): Car | undefined => CARS.find((c) => c.id === id);

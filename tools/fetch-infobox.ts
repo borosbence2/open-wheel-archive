@@ -2,6 +2,7 @@
 // src/data/infobox.json. Facts only; no article prose is copied (Wikipedia text is CC BY-SA).
 // Usage: node tools/fetch-infobox.ts
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import { ROSTER } from '../src/data/roster.ts';
 import type { InfoboxEntry, ParsedSpecs } from '../src/data/types.ts';
 
@@ -63,7 +64,7 @@ function renderTemplate(inner: string): string {
     case 'ubl': case 'unbulleted list': case 'plainlist': case 'flatlist': case 'hlist': case 'plain list':
       return args.map(renderText).join('<br>');
     case 'f1': return 'Formula One';
-    case 'gp': case 'f1 gp': return args.join(' ');
+    case 'gp': case 'f1 gp': case 'f1gp': return args.filter(Boolean).join(' ');
     default:
       return '';
   }
@@ -133,53 +134,88 @@ function parse(f: { [k: string]: string }): ParsedSpecs {
   };
 }
 
+// --- fetching -------------------------------------------------------------------------------
+
+/** GET a MediaWiki API URL as JSON, backing off when Wikipedia rate-limits us. */
+export async function wikiGet(url: string): Promise<any> {
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    const text = await res.text();
+    if (res.ok && text.startsWith('{')) return JSON.parse(text);
+    await new Promise((r) => setTimeout(r, 5000 * attempt)); // 429 or "too many requests" page
+  }
+  throw new Error(`gave up after retries: ${url.slice(0, 120)}`);
+}
+
+/** Parse one page's wikitext into an InfoboxEntry, or null when it has no racing-car infobox. */
+function toEntry(page: any): InfoboxEntry | null {
+  const text: string | undefined = page?.revisions?.[0]?.slots?.main?.content;
+  if (!text) return null;
+  const box = findInfobox(text);
+  if (!box) return null;
+  const fields: { [k: string]: string } = {};
+  for (const part of splitTop(box).slice(1)) {
+    const eq = part.indexOf('=');
+    if (eq < 0) continue;
+    const key = part.slice(0, eq).trim().toLowerCase();
+    const val = renderText(part.slice(eq + 1));
+    // Editors leave "NNNN mm" placeholders for values not yet published.
+    if (val && !/\bN{2,}\b/.test(val)) fields[key] = val;
+  }
+  delete fields.image; delete fields.caption;
+  return {
+    title: page.title,
+    url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, '_'))}`,
+    revid: page.revisions[0].revid,
+    fields,
+    parsed: parse(fields),
+  };
+}
+
+/**
+ * Fetch infoboxes for many article titles (redirects followed), 20 per request.
+ * Returns a map keyed by the requested title; null = missing page or no infobox.
+ */
+export async function fetchInfoboxes(titles: string[]): Promise<Map<string, InfoboxEntry | null>> {
+  const out = new Map<string, InfoboxEntry | null>();
+  const queue = [...new Set(titles)];
+  while (queue.length) {
+    const batch = queue.splice(0, 20);
+    const url = `${API}?${new URLSearchParams({
+      action: 'query', prop: 'revisions', rvprop: 'content|ids', rvslots: 'main', format: 'json',
+      formatversion: '2', redirects: '1', titles: batch.join('|'),
+    })}`;
+    const d: any = await wikiGet(url);
+    // Map requested title -> final page title through normalisations and redirects.
+    const alias = new Map<string, string>();
+    for (const n of d.query?.normalized ?? []) alias.set(n.from, n.to);
+    for (const r of d.query?.redirects ?? []) alias.set(r.from, r.to);
+    const resolve = (t: string) => { let x = t; for (let i = 0; i < 4 && alias.has(x); i++) x = alias.get(x)!; return x; };
+    const pages = new Map<string, any>(((d.query?.pages ?? []) as any[]).map((p) => [p.title, p]));
+    for (const t of batch) {
+      const page = pages.get(resolve(t));
+      // A page without revisions here was cut by the response size limit: ask again on its own.
+      if (page && !page.missing && !page.revisions && batch.length > 1) { queue.push(t); continue; }
+      out.set(t, page && !page.missing ? toEntry(page) : null);
+    }
+    await new Promise((r) => setTimeout(r, 1000));
+  }
+  return out;
+}
+
 // --- main -------------------------------------------------------------------------------------
 
 async function main(): Promise<void> {
-  const titles = ROSTER.map((r) => r.wiki);
-  const url = `${API}?${new URLSearchParams({
-    action: 'query', prop: 'revisions', rvprop: 'content|ids', rvslots: 'main', format: 'json',
-    formatversion: '2', redirects: '1', titles: titles.join('|'),
-  })}`;
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`${res.status}`);
-  const d: any = await res.json();
-  // Map requested title -> final page title through normalisations and redirects.
-  const alias = new Map<string, string>();
-  for (const n of d.query.normalized ?? []) alias.set(n.from, n.to);
-  for (const r of d.query.redirects ?? []) alias.set(r.from, r.to);
-  const resolve = (t: string) => { let x = t; for (let i = 0; i < 4 && alias.has(x); i++) x = alias.get(x)!; return x; };
-  const pages = new Map<string, any>((d.query.pages as any[]).map((p) => [p.title, p]));
-
+  const boxes = await fetchInfoboxes(ROSTER.map((r) => r.wiki));
   const out: { [id: string]: InfoboxEntry } = {};
   for (const r of ROSTER) {
-    const page = pages.get(resolve(r.wiki));
-    if (!page || page.missing) { console.error(`MISSING page: ${r.wiki}`); continue; }
-    const text: string = page.revisions[0].slots.main.content;
-    const box = findInfobox(text);
-    if (!box) { console.error(`NO INFOBOX: ${page.title}`); continue; }
-    const fields: { [k: string]: string } = {};
-    for (const part of splitTop(box).slice(1)) {
-      const eq = part.indexOf('=');
-      if (eq < 0) continue;
-      const key = part.slice(0, eq).trim().toLowerCase();
-      const val = renderText(part.slice(eq + 1));
-      // Editors leave "NNNN mm" placeholders for values not yet published.
-      if (val && !/\bN{2,}\b/.test(val)) fields[key] = val;
-    }
-    delete fields.image; delete fields.caption;
-    out[r.id] = {
-      title: page.title,
-      url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, '_'))}`,
-      revid: page.revisions[0].revid,
-      fields,
-      parsed: parse(fields),
-    };
-    const p = out[r.id].parsed;
-    console.error(`${r.id.padEnd(16)} wb=${p.wheelbaseMm} len=${p.lengthMm} kg=${p.weightKg} cc=${p.capacityCc} hp=${p.powerHp} races=${p.races} wins=${p.wins} poles=${p.poles}`);
+    const entry = boxes.get(r.wiki);
+    if (!entry) { console.error(`NO INFOBOX: ${r.wiki}`); continue; }
+    out[r.id] = entry;
   }
   mkdirSync('src/data', { recursive: true });
   writeFileSync('src/data/infobox.json', JSON.stringify(out, null, 1));
+  console.error(`infobox: ${Object.keys(out).length}/${ROSTER.length} cars`);
 }
 
-await main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

@@ -1,7 +1,7 @@
 // Scrapes Sketchfab's public search API (no auth) for F1 car models and writes a catalogue with
 // provenance flags. Usage: node tools/sketchfab-catalog.ts
 // Output: research/catalog/sketchfab.json (every hit) and research/CATALOG.md (summary).
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ROSTER } from '../src/data/roster.ts';
 
 const API = 'https://api.sketchfab.com/v3/search';
@@ -123,7 +123,7 @@ function classify(h: Hit): CatalogRecord {
   if (F1_RE.test(h.name)) score += 3;
   if (h.tags.some((t) => /^(f1|formula-?1|formula-?one|formula1|formulaone|grand-?prix)$/.test(t))) score += 2;
   if (F1_RE.test(h.description)) score += 1;
-  const rosterHit = ROSTER.find((r) => r.match.test(text));
+  const rosterHit = ROSTER.find((r) => r.match?.test(text));
   if (rosterHit) score += 3;
   if (NOT_F1_RE.test(text)) score -= 4;
   if (h.categories.includes('cars-vehicles')) score += 1;
@@ -209,8 +209,8 @@ function report(recs: CatalogRecord[], volume: Map<string, number>): string {
   for (const [u, n] of [...volume].sort((a, b) => b[1] - a[1]).slice(0, 12)) lines.push(`| ${u} | ${n} |`);
   lines.push('');
 
-  lines.push('## Roster coverage', '');
-  for (const r of ROSTER) {
+  lines.push('## Roster coverage (curated cars)', '', 'Generated roster entries are matched by tools/match-cars.ts instead; see research/car-matches.json.', '');
+  for (const r of ROSTER.filter((x) => x.match)) {
     const c = cars.filter((m) => m.rosterId === r.id).sort((a, b) => b.likes - a.likes);
     lines.push(`### ${r.name} (${r.year}): ${c.length} models, ${c.filter((m) => m.downloadable).length} downloadable`, '');
     if (!c.length) { lines.push('_none found_', ''); continue; }
@@ -231,8 +231,25 @@ async function main(): Promise<void> {
     ...DECADES.map((q): [string, number] => [q, 4]),
     ...TEAMS.map((q): [string, number] => [q, 3]),
     ...SEASONS.map((q): [string, number] => [q, 2]),
-    ...ROSTER.flatMap((r) => r.queries.map((q): [string, number] => [q, 2])),
+    ...ROSTER.flatMap((r) => (r.queries ?? []).map((q): [string, number] => [q, 2])),
   ];
+  // --extra <wiki-f1-cars.json>: resume from the existing catalogue and search every car title.
+  const extraAt = process.argv.indexOf('--extra');
+  const reportOnly = process.argv.includes('--report-only'); // re-classify and re-write, no network
+  const keepCodes = new Map<string, string[]>(); // query -> chassis codes that make a hit worth keeping
+  const resumed = new Set<string>(); // records from earlier runs already passed a filter: keep them
+  if (extraAt > 0 || reportOnly) {
+    if (existsSync('research/catalog/sketchfab.json')) {
+      for (const r of JSON.parse(readFileSync('research/catalog/sketchfab.json', 'utf8'))) { hits.set(r.uid, r); resumed.add(r.uid); }
+    }
+    plan.length = 0;
+    const cars: Array<{ title: string; codes: string[] }> = extraAt > 0 ? JSON.parse(readFileSync(process.argv[extraAt + 1], 'utf8')) : [];
+    for (const c of cars) {
+      const q = c.title.replace(/\s*\(.*\)\s*$/, '');
+      keepCodes.set(q, c.codes);
+      plan.push([q, 1]);
+    }
+  }
   let i = 0;
   for (const [q, pages] of plan) {
     i++;
@@ -243,7 +260,9 @@ async function main(): Promise<void> {
       process.stderr.write(`[${i}/${plan.length}] ${q}: FAILED ${(e as Error).message}\n`);
     }
   }
-  const recs = [...hits.values()].map(classify).filter((r) => r.f1Score >= 1 || r.rosterId);
+  const squashed = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const viaCarQuery = (h: Hit) => h.queries.some((q) => (keepCodes.get(q) ?? []).some((c) => c.length >= 2 && squashed(h.name).includes(c)));
+  const recs = [...hits.values()].map(classify).filter((r) => r.f1Score >= 1 || r.rosterId || viaCarQuery(r) || resumed.has(r.uid));
   flagDuplicates(recs);
   const volume = flagVolume(recs);
   recs.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || b.likes - a.likes);

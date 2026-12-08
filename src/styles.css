@@ -42,6 +42,13 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 }
 .brand-name { font-weight: 700; letter-spacing: 0.02em; }
 .brand-sub { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar-right { display: flex; gap: 10px; align-items: center; }
+#search {
+  font: inherit; font-size: 13.5px; color: var(--text); background: var(--bg-2);
+  border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; width: 260px;
+}
+#search:focus { outline: none; border-color: var(--accent); }
+.car-card[hidden], .decade[hidden] { display: none; }
 
 /* --- main layout --------------------------------------------------------------------------- */
 .layout { display: grid; grid-template-columns: 1fr var(--panel-w); min-height: 0; }
@@ -154,6 +161,7 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
   .stage { height: 62vh; }
   .panel { border-left: 0; border-top: 1px solid var(--line); }
   .brand-sub { display: none; }
+  #search { width: 150px; }
   /* Keep the car picker reachable while reading the panel. */
   .timeline { position: sticky; bottom: 0; z-index: 5; height: var(--timeline-h); }
   .stage-title { font-size: 22px; }

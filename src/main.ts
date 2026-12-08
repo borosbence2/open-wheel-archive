@@ -112,6 +112,7 @@ function openCredits(): void {
 window.addEventListener('hashchange', () => select(location.hash.replace(/^#\/?/, '')));
 window.addEventListener('keydown', (e) => {
   if ((e.target as HTMLElement).closest('input, textarea, dialog[open]')) return;
+  if (e.key === '/') { e.preventDefault(); search.focus(); return; }
   if (e.key === 'ArrowRight') step(1);
   if (e.key === 'ArrowLeft') step(-1);
 });
@@ -123,6 +124,20 @@ $('#spin').addEventListener('click', (e) => {
   (e.currentTarget as HTMLElement).setAttribute('aria-pressed', String(viewer.autoRotate));
 });
 $('#credits-btn').addEventListener('click', openCredits);
+
+const search = $('#search') as HTMLInputElement;
+search.placeholder = `Search ${CARS.length} cars: name, team or year`;
+search.addEventListener('input', () => timeline.filter(search.value));
+search.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    const first = timeline.filter(search.value)[0];
+    if (first) location.hash = `#/${first}`;
+  } else if (e.key === 'Escape') {
+    search.value = '';
+    timeline.filter('');
+    search.blur();
+  }
+});
 $('#credits-close').addEventListener('click', () => ($('#credits') as unknown as HTMLDialogElement).close());
 
 select(location.hash.replace(/^#\/?/, '') || 'lotus-49');

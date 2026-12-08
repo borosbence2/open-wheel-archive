@@ -82,7 +82,7 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3b1fafbc153746aebad4a245f4acdd52",
   "flags": [
-   "volume-uploader:157"
+   "volume-uploader:163"
   ]
  },
  "mclaren-m23": {
@@ -104,9 +104,9 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/b82c13cee0d24966ae66d0324ac12054",
   "flags": [
-   "dup-mesh:heynic|escuderiatelmex|F5Fury",
+   "dup-mesh:F5Fury|heynic|escuderiatelmex",
    "dup-mesh-licence-mismatch",
-   "volume-uploader:157"
+   "volume-uploader:163"
   ]
  },
  "tyrrell-p34": {
@@ -145,7 +145,7 @@
   "url": "https://sketchfab.com/3d-models/18e99a321aca4670a56659b498a2236d",
   "flags": [
    "dup-mesh:Qwertyazzertyx|Qwertyazzertyx",
-   "volume-uploader:157"
+   "volume-uploader:163"
   ]
  },
  "mclaren-mp4-4": {
@@ -168,7 +168,7 @@
   "url": "https://sketchfab.com/3d-models/3f5bce9286154ac38f2010ea931a9fb2",
   "flags": [
    "dup-mesh:jordansingh2008",
-   "volume-uploader:157"
+   "volume-uploader:163"
   ]
  },
  "ferrari-f2004": {
@@ -180,7 +180,7 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/827e64acecba4f008759ae30a5bfeecc",
   "flags": [
-   "volume-uploader:157"
+   "volume-uploader:163"
   ]
  },
  "brawn-bgp-001": {
@@ -236,7 +236,2649 @@
   "url": "https://sketchfab.com/3d-models/b806f1e70aa343219e7158169549b97b",
   "flags": [
    "dup-mesh:abuhossain844",
-   "volume-uploader:157"
+   "volume-uploader:163"
+  ]
+ },
+ "lancia-d50": {
+  "kind": "glb",
+  "uid": "454ed3d581ac4f929ff34022afa4c662",
+  "name": "Lancia D50",
+  "author": "Tetiana_Andronova",
+  "authorUrl": "https://sketchfab.com/prudence",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/454ed3d581ac4f929ff34022afa4c662",
+  "flags": []
+ },
+ "lotus-16": {
+  "kind": "glb",
+  "uid": "d468d0cabfbb48438d3d345839ccdf2c",
+  "name": "Lotus 16 F1 Assetto Corsa 1959 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d468d0cabfbb48438d3d345839ccdf2c",
+  "flags": [
+   "rip-keyword",
+   "watermark-site",
+   "volume-uploader:29"
+  ]
+ },
+ "ferrari-158": {
+  "kind": "sketchfab",
+  "uid": "e74946714ef3463dafa2358914a38b08",
+  "name": "Formula 1 - Ferrari 158",
+  "author": "Guilherme Lima",
+  "authorUrl": "https://sketchfab.com/guit0",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/e74946714ef3463dafa2358914a38b08",
+  "flags": []
+ },
+ "mclaren-m2b": {
+  "kind": "glb",
+  "uid": "50782e6acefd46c7880c218f5059ac36",
+  "name": "Mclaren M2b 1964 F1 car",
+  "author": "Proj_Big _Brain",
+  "authorUrl": "https://sketchfab.com/547330",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/50782e6acefd46c7880c218f5059ac36",
+  "flags": []
+ },
+ "ferrari-312": {
+  "kind": "glb",
+  "uid": "105683345dbb441a8b28b71b713f2110",
+  "name": "1967 Ferrari 312",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/105683345dbb441a8b28b71b713f2110",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "honda-ra301": {
+  "kind": "sketchfab",
+  "uid": "3ac4605d74ba4f798d9b346a8db338af",
+  "name": "Honda RA301",
+  "author": "billydanuarta4",
+  "authorUrl": "https://sketchfab.com/billydanuarta4",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/3ac4605d74ba4f798d9b346a8db338af",
+  "flags": []
+ },
+ "mclaren-m14a": {
+  "kind": "glb",
+  "uid": "a5f1233b6bfe44c98838373224d6b980",
+  "name": "mclaren m14a",
+  "author": "amogusstrikesback2",
+  "authorUrl": "https://sketchfab.com/amogusstrikesback2",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a5f1233b6bfe44c98838373224d6b980",
+  "flags": []
+ },
+ "tyrrell-007": {
+  "kind": "sketchfab",
+  "uid": "dbc3136510d04d2ba6cdf95dfce78783",
+  "name": "Tyrrell 007 1974 Jody Scheckter",
+  "author": "JavierVRT",
+  "authorUrl": "https://sketchfab.com/JavierVRT",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/dbc3136510d04d2ba6cdf95dfce78783",
+  "flags": []
+ },
+ "brabham-bt44": {
+  "kind": "sketchfab",
+  "uid": "1f39393270274ad5bb1b5a8af52e0cf6",
+  "name": "brabham bt44",
+  "author": "jdaniel_92",
+  "authorUrl": "https://sketchfab.com/jdaniel_gz",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/1f39393270274ad5bb1b5a8af52e0cf6",
+  "flags": []
+ },
+ "williams-fw07": {
+  "kind": "glb",
+  "uid": "db7dece06d8b410d8ac923cff93eca28",
+  "name": "1979 Williams FW07",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/db7dece06d8b410d8ac923cff93eca28",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lotus-88": {
+  "kind": "glb",
+  "uid": "ba25a83f5f6c4380bb382f5e0fe6cf5f",
+  "name": "Lotus Type 88 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/ba25a83f5f6c4380bb382f5e0fe6cf5f",
+  "flags": [
+   "watermark-site",
+   "non-commercial",
+   "volume-uploader:29"
+  ]
+ },
+ "mclaren-mp4-1": {
+  "kind": "glb",
+  "uid": "f277a80464364931be6ae4ac0b52c311",
+  "name": "1983 Mclaren MP4/1",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/f277a80464364931be6ae4ac0b52c311",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw08": {
+  "kind": "glb",
+  "uid": "85f35e105d8341b5a04d92e6fe29f030",
+  "name": "1983 Williams FW08C",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/85f35e105d8341b5a04d92e6fe29f030",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toleman-tg183": {
+  "kind": "glb",
+  "uid": "87836e8c9be54299b44f73c0e5546606",
+  "name": "1982 Toleman TG183",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/87836e8c9be54299b44f73c0e5546606",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "brabham-bt52": {
+  "kind": "glb",
+  "uid": "fb5eb650f4584192bf7d6b25d39d3688",
+  "name": "1983 Brabham BT52",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/fb5eb650f4584192bf7d6b25d39d3688",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-re40": {
+  "kind": "glb",
+  "uid": "714feca6bee448ee8aae33b8a25495c5",
+  "name": "Renault RE40 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/714feca6bee448ee8aae33b8a25495c5",
+  "flags": [
+   "watermark-site",
+   "volume-uploader:29"
+  ]
+ },
+ "lotus-97t": {
+  "kind": "glb",
+  "uid": "a7abd20ad2704fdc8149b265fdca9e57",
+  "name": "1985 Lotus 97T Formula 1 Car - Ayrton Senna",
+  "author": "BG Builds",
+  "authorUrl": "https://sketchfab.com/polygora",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a7abd20ad2704fdc8149b265fdca9e57",
+  "flags": []
+ },
+ "lotus-98t": {
+  "kind": "sketchfab",
+  "uid": "f46eed62ec6f4027b358330ed8edb798",
+  "name": "Lotus 98T",
+  "author": "Tiaan.Pretorius",
+  "authorUrl": "https://sketchfab.com/Tiaan.Pretorius",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/f46eed62ec6f4027b358330ed8edb798",
+  "flags": []
+ },
+ "tyrrell-015": {
+  "kind": "glb",
+  "uid": "17fa9b71321647bf99545328bd1e0ddd",
+  "name": "1986 Tyrrell 015",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/17fa9b71321647bf99545328bd1e0ddd",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw11": {
+  "kind": "sketchfab",
+  "uid": "e6559ecd24ac474787092bf3a5a67012",
+  "name": "[LOW POLY] Williams FW11B 1987",
+  "author": "Cam De Bastiani",
+  "authorUrl": "https://sketchfab.com/debastiani89",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/e6559ecd24ac474787092bf3a5a67012",
+  "flags": []
+ },
+ "benetton-b188": {
+  "kind": "sketchfab",
+  "uid": "11c25ee49b204ed7b6459a89274a3c08",
+  "name": "Benetton B188 for TPF2",
+  "author": "maikchaos",
+  "authorUrl": "https://sketchfab.com/maikchaos",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/11c25ee49b204ed7b6459a89274a3c08",
+  "flags": [
+   "rip-keyword"
+  ]
+ },
+ "mclaren-mp4-5": {
+  "kind": "glb",
+  "uid": "3059d4532ecd48ca8da41e1cac971f22",
+  "name": "McLaren MP4/5 || Formula 1",
+  "author": "dark_igorek",
+  "authorUrl": "https://sketchfab.com/dark_igorek",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3059d4532ecd48ca8da41e1cac971f22",
+  "flags": [
+   "dup-mesh:heynic"
+  ]
+ },
+ "benetton-b190": {
+  "kind": "glb",
+  "uid": "058b376937df4eb88193f3024bf6455d",
+  "name": "1990 Benetton B190",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/058b376937df4eb88193f3024bf6455d",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "life-f190": {
+  "kind": "glb",
+  "uid": "60f11f4cfb25422b9bb6c8a7b72c4444",
+  "name": "1990 Life F190",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/60f11f4cfb25422b9bb6c8a7b72c4444",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-6": {
+  "kind": "glb",
+  "uid": "47ead8639cc84630bd2f98b34c646c25",
+  "name": "Mclaren MP4/6",
+  "author": "hwong9000",
+  "authorUrl": "https://sketchfab.com/hwong9000",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/47ead8639cc84630bd2f98b34c646c25",
+  "flags": []
+ },
+ "jordan-191": {
+  "kind": "glb",
+  "uid": "5202bca7872d403888c595a84dc0776f",
+  "name": "1991 Jordan 191",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/5202bca7872d403888c595a84dc0776f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-8": {
+  "kind": "glb",
+  "uid": "bff5ac39599f4927b55d7a4b54b56938",
+  "name": "1993 Mclaren MP4/8",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bff5ac39599f4927b55d7a4b54b56938",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ligier-js39": {
+  "kind": "sketchfab",
+  "uid": "0522b7ead6d148cab7c9970c48e1c198",
+  "name": "Ligier JS39B (Great Britain 1994)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/0522b7ead6d148cab7c9970c48e1c198",
+  "flags": [
+   "rip-keyword",
+   "volume-uploader:21"
+  ]
+ },
+ "ferrari-412-t1": {
+  "kind": "glb",
+  "uid": "9f0e3609278143dd908e52305cca475f",
+  "name": "1994 Ferrari 412 T1",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9f0e3609278143dd908e52305cca475f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "benetton-b194": {
+  "kind": "glb",
+  "uid": "55056ddc80ff4da7be35ff0c79953c34",
+  "name": "1994 Benetton B194",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/55056ddc80ff4da7be35ff0c79953c34",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw16": {
+  "kind": "glb",
+  "uid": "ba86f97de7184b6b836458815897156f",
+  "name": "Williams FW16 + Ayrton Senna",
+  "author": "GRIP420",
+  "authorUrl": "https://sketchfab.com/GRIP420",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ba86f97de7184b6b836458815897156f",
+  "flags": [
+   "rip-keyword"
+  ]
+ },
+ "pacific-pr01": {
+  "kind": "sketchfab",
+  "uid": "05d456e841884e9c87326b68844a483d",
+  "name": "Pacific-Ilmor PR01 (Brazil 1994)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/05d456e841884e9c87326b68844a483d",
+  "flags": [
+   "volume-uploader:21"
+  ]
+ },
+ "ferrari-f310": {
+  "kind": "glb",
+  "uid": "b484d18bf1de40f5b664e30ac5e55efa",
+  "name": "1997 Ferrari F310",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/b484d18bf1de40f5b664e30ac5e55efa",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "arrows-a18": {
+  "kind": "sketchfab",
+  "uid": "837cde571cdb472e8ad172ce16e8dbd0",
+  "name": "Arrows A18 Yamaha",
+  "author": "Kefla",
+  "authorUrl": "https://sketchfab.com/Kefla",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/837cde571cdb472e8ad172ce16e8dbd0",
+  "flags": [
+   "rip-keyword"
+  ]
+ },
+ "williams-fw19": {
+  "kind": "glb",
+  "uid": "19831266941a4a7697fe29a3f9154e47",
+  "name": "1997 Williams FW19",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/19831266941a4a7697fe29a3f9154e47",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "benetton-b197": {
+  "kind": "glb",
+  "uid": "d4747f8373a6405aa8d5d187a05fee76",
+  "name": "1997 Benetton B197",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d4747f8373a6405aa8d5d187a05fee76",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lola-t97-30": {
+  "kind": "sketchfab",
+  "uid": "784e13838ce749f799fd1216fd11f67c",
+  "name": "F1 Lola Mastercard T97/30",
+  "author": "GuillaumeDGNS",
+  "authorUrl": "https://sketchfab.com/GuillaumeDGNS",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/784e13838ce749f799fd1216fd11f67c",
+  "flags": []
+ },
+ "mclaren-mp4-12": {
+  "kind": "glb",
+  "uid": "08f50f9c28624a63b772a7a1d1f49b60",
+  "name": "1997 Mclaren MP4/12",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/08f50f9c28624a63b772a7a1d1f49b60",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-13": {
+  "kind": "glb",
+  "uid": "9d5de03c27ee42f498245e810f87af9c",
+  "name": "1998 Mclaren MP4/13",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9d5de03c27ee42f498245e810f87af9c",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "arrows-a20": {
+  "kind": "glb",
+  "uid": "47fdc5f77e7b4f2591d4156f5181b08a",
+  "name": "1999 Arrows A20",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/47fdc5f77e7b4f2591d4156f5181b08a",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bar-01": {
+  "kind": "glb",
+  "uid": "cd7fd55dc6794479b25c155760d44068",
+  "name": "gp_1999_bar_01",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/cd7fd55dc6794479b25c155760d44068",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "ferrari-f399": {
+  "kind": "sketchfab",
+  "uid": "eb47fd8f39954d619b935746445a83e2",
+  "name": "Ferrari F399 F1",
+  "author": "ricardokakazu",
+  "authorUrl": "https://sketchfab.com/ricardokakazu",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/eb47fd8f39954d619b935746445a83e2",
+  "flags": []
+ },
+ "ferrari-f1-2000": {
+  "kind": "sketchfab",
+  "uid": "e0487ddba7af48d29f4fac63cba3a838",
+  "name": "Ferrari F1-2000 + Texture",
+  "author": "Aeroux",
+  "authorUrl": "https://sketchfab.com/aeroux",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e0487ddba7af48d29f4fac63cba3a838",
+  "flags": []
+ },
+ "jordan-ej11": {
+  "kind": "glb",
+  "uid": "c0c761df6f2244aa9f5936cfef02163f",
+  "name": "2001 Jordan EJ11",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/c0c761df6f2244aa9f5936cfef02163f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "minardi-ps01": {
+  "kind": "glb",
+  "uid": "185cc98fe27049d7bc73a395582f1ba7",
+  "name": "2001 Minardi PS01",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/185cc98fe27049d7bc73a395582f1ba7",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f2001": {
+  "kind": "glb",
+  "uid": "dafd84748fa44e49bc2bbe9411b52ac6",
+  "name": "ferrari_f2001",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ferrari-f2001-dafd84748fa44e49bc2bbe9411b52ac6",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-17": {
+  "kind": "glb",
+  "uid": "fa0e3c2d037e4256811b03595333083f",
+  "name": "McLaren MP4-17D Kimi Räikkönen",
+  "author": "Metazeon",
+  "authorUrl": "https://sketchfab.com/Metazeon",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/fa0e3c2d037e4256811b03595333083f",
+  "flags": []
+ },
+ "ferrari-f2002": {
+  "kind": "glb",
+  "uid": "cf638e7ccd4d42a4bcfdbd4de7eaeddf",
+  "name": "2002 Ferrari F2002",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/cf638e7ccd4d42a4bcfdbd4de7eaeddf",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw24": {
+  "kind": "glb",
+  "uid": "126f423e5bda4361b274bc9e974e5770",
+  "name": "2002 Williams FW24",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/126f423e5bda4361b274bc9e974e5770",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toyota-tf102": {
+  "kind": "glb",
+  "uid": "bc7a8682038c46c8adc975f38d3da0d2",
+  "name": "2002 Toyota TF102",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bc7a8682038c46c8adc975f38d3da0d2",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r202": {
+  "kind": "glb",
+  "uid": "cbe7eb771ead4589adc2ff3264275a00",
+  "name": "2002 Renault R202",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/cbe7eb771ead4589adc2ff3264275a00",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "jordan-ej12": {
+  "kind": "glb",
+  "uid": "bce93554b3dd46ed9e80b79d299d10b6",
+  "name": "2002 Jordan EJ12",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bce93554b3dd46ed9e80b79d299d10b6",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bar-004": {
+  "kind": "glb",
+  "uid": "dc15caec6e864c189749376186a3740f",
+  "name": "2002 BAR 004",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/dc15caec6e864c189749376186a3740f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "jaguar-r3": {
+  "kind": "glb",
+  "uid": "c092255c5031416e82b6f6c3ef79c2b1",
+  "name": "2002 Jaguar R3",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/c092255c5031416e82b6f6c3ef79c2b1",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c21": {
+  "kind": "glb",
+  "uid": "1c441316437d43e3b9a4f1b65c0e1547",
+  "name": "2002 Sauber C21",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/1c441316437d43e3b9a4f1b65c0e1547",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "minardi-ps02": {
+  "kind": "glb",
+  "uid": "05caa6f052f3475793c704ee12b924c8",
+  "name": "2002 Minardi PS02",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/05caa6f052f3475793c704ee12b924c8",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r23": {
+  "kind": "glb",
+  "uid": "bfc4b8cb1422443b8ea76a9fb172bd49",
+  "name": "2003 Renault R23",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bfc4b8cb1422443b8ea76a9fb172bd49",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw26": {
+  "kind": "sketchfab",
+  "uid": "5f136b1bcb514169ba327cc0fd00a826",
+  "name": "Formula 1 Williams FW26",
+  "author": "Mike85",
+  "authorUrl": "https://sketchfab.com/428147128417",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/5f136b1bcb514169ba327cc0fd00a826",
+  "flags": []
+ },
+ "renault-r24": {
+  "kind": "glb",
+  "uid": "e2e0866d169f4a19bc0feea7d963f301",
+  "name": "2004 Renault R24",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e2e0866d169f4a19bc0feea7d963f301",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-19": {
+  "kind": "glb",
+  "uid": "0bd6ab9a9e284de5b103a34be3fff371",
+  "name": "2004 Mclaren MP4/19",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0bd6ab9a9e284de5b103a34be3fff371",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bar-006": {
+  "kind": "sketchfab",
+  "uid": "2eb7135620654047b07818769b11f311",
+  "name": "BAR Honda 006 (2004)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/2eb7135620654047b07818769b11f311",
+  "flags": [
+   "rip-keyword",
+   "volume-uploader:21"
+  ]
+ },
+ "renault-r25": {
+  "kind": "glb",
+  "uid": "0d58fe125f5b41a2b8482576723120c4",
+  "name": "2005 Renault R25",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0d58fe125f5b41a2b8482576723120c4",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c24": {
+  "kind": "glb",
+  "uid": "2422962ebf87496b8497ab19789a88e0",
+  "name": "2005 Sauber C24",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/2422962ebf87496b8497ab19789a88e0",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-20": {
+  "kind": "glb",
+  "uid": "95e5c4c4fc8542bcb98e6b33ecf6c2f2",
+  "name": "2005 McLaren MP4-20",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/95e5c4c4fc8542bcb98e6b33ecf6c2f2",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bar-007": {
+  "kind": "glb",
+  "uid": "271096708f244c5eba56f7a3c53fe375",
+  "name": "2005 BAR 007",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/271096708f244c5eba56f7a3c53fe375",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f2005": {
+  "kind": "glb",
+  "uid": "630908b3713e4dde818d5af3e43ebda4",
+  "name": "2005 Ferrari F2005",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/630908b3713e4dde818d5af3e43ebda4",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "jordan-ej15": {
+  "kind": "glb",
+  "uid": "42587147465547eeba3a80d0fd21d459",
+  "name": "2005 Jordan EJ15",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/42587147465547eeba3a80d0fd21d459",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-rb1": {
+  "kind": "glb",
+  "uid": "894994be744a4621b2d997a690ddc57d",
+  "name": "2005 Red Bull RB1",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/894994be744a4621b2d997a690ddc57d",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw27": {
+  "kind": "glb",
+  "uid": "4dae6d39b2854884b14b1cfcb2708fbf",
+  "name": "2005 Williams FW27",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4dae6d39b2854884b14b1cfcb2708fbf",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toyota-tf105": {
+  "kind": "glb",
+  "uid": "ec338073ad854a639636f2e6b8b75698",
+  "name": "2005  Toyota TF105",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ec338073ad854a639636f2e6b8b75698",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "minardi-ps05": {
+  "kind": "glb",
+  "uid": "d3ff4f90affc49eb92ab0b456bf62c77",
+  "name": "2005 Minardi PS05",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d3ff4f90affc49eb92ab0b456bf62c77",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-21": {
+  "kind": "glb",
+  "uid": "131a0c6ec09743aba9e5b2abf80c83ba",
+  "name": "2006 Mclaren MP4/21",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/131a0c6ec09743aba9e5b2abf80c83ba",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw28": {
+  "kind": "glb",
+  "uid": "9a92ae63616b41019b0059a428d8f6f5",
+  "name": "2006 Williams FW28",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9a92ae63616b41019b0059a428d8f6f5",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bmw-sauber-f1-06": {
+  "kind": "glb",
+  "uid": "27be0ec0b332444e9221f0746ac79471",
+  "name": "2006 BMW Sauber F1.06",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/27be0ec0b332444e9221f0746ac79471",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r26": {
+  "kind": "glb",
+  "uid": "23a73ec3a9234017b393362fc58b6c10",
+  "name": "2006 Renault R26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/23a73ec3a9234017b393362fc58b6c10",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toyota-tf106": {
+  "kind": "glb",
+  "uid": "f7364bc4c6a848ba8b3c56a8b1a0e30d",
+  "name": "2006 Toyota TF106",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/f7364bc4c6a848ba8b3c56a8b1a0e30d",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "midland-m16": {
+  "kind": "glb",
+  "uid": "ce46bed4535149febd5d7ebb042a4681",
+  "name": "2006 Midland M16",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ce46bed4535149febd5d7ebb042a4681",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str1": {
+  "kind": "glb",
+  "uid": "4b244d24f9b447598917597a6178eb34",
+  "name": "2006 Scuderia Toro Rosso STR1",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4b244d24f9b447598917597a6178eb34",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-rb2": {
+  "kind": "glb",
+  "uid": "7832bf9ea39d44c296d5c14bbf85759c",
+  "name": "2006 Redbull RB2",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/7832bf9ea39d44c296d5c14bbf85759c",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-248-f1": {
+  "kind": "sketchfab",
+  "uid": "d3162726a0c94d78b5f8ad99dc79a12d",
+  "name": "Ferrari 248 (2006)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/d3162726a0c94d78b5f8ad99dc79a12d",
+  "flags": [
+   "rip-keyword",
+   "volume-uploader:21"
+  ]
+ },
+ "super-aguri-sa06": {
+  "kind": "glb",
+  "uid": "c1de968c94ce4a8296c77874c6625725",
+  "name": "2006 Super Aguri SA06",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/c1de968c94ce4a8296c77874c6625725",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "super-aguri-sa05": {
+  "kind": "sketchfab",
+  "uid": "34b3cbeee987493587872fd6b40aa2d2",
+  "name": "Super Aguri SA05 (Melbourne 2006)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/34b3cbeee987493587872fd6b40aa2d2",
+  "flags": [
+   "rip-keyword",
+   "volume-uploader:21"
+  ]
+ },
+ "honda-ra106": {
+  "kind": "glb",
+  "uid": "f6b9ce724c054b93af6e8acaede6aadf",
+  "name": "2008 Honda RA106",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/f6b9ce724c054b93af6e8acaede6aadf",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bmw-sauber-f1-07": {
+  "kind": "sketchfab",
+  "uid": "49b35c0478bc4174a16e622bf3f7586b",
+  "name": "BMW-Sauber F1.07 (2007)",
+  "author": "Cars & Tracks Development Project",
+  "authorUrl": "https://sketchfab.com/ctdp",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/49b35c0478bc4174a16e622bf3f7586b",
+  "flags": [
+   "rip-keyword",
+   "dup-mesh:dahie",
+   "volume-uploader:21"
+  ]
+ },
+ "red-bull-rb3": {
+  "kind": "glb",
+  "uid": "29d106867882476da70c3d9164f1bdb3",
+  "name": "2008 Redbull RB3",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/29d106867882476da70c3d9164f1bdb3",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f2008": {
+  "kind": "glb",
+  "uid": "0476bd73b8d84e0e99d5197140bc22d6",
+  "name": "2008 Ferrari F2008",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0476bd73b8d84e0e99d5197140bc22d6",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-23": {
+  "kind": "glb",
+  "uid": "bf1096b47dab4cefaedb46006125670e",
+  "name": "2008 Mclaren MP4/23",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bf1096b47dab4cefaedb46006125670e",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bmw-sauber-f1-08": {
+  "kind": "glb",
+  "uid": "5bf3feb19ea24856af8deae8789c088e",
+  "name": "2008 BMW Sauber F1.08",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/5bf3feb19ea24856af8deae8789c088e",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r28": {
+  "kind": "glb",
+  "uid": "ce19a4094d7c4003ba7adeee79ea0900",
+  "name": "2008 Renault R28",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ce19a4094d7c4003ba7adeee79ea0900",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw30": {
+  "kind": "glb",
+  "uid": "cc94e533747e4edbb4a5b698a9fc25e2",
+  "name": "2008 Williams FW30",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/cc94e533747e4edbb4a5b698a9fc25e2",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str3": {
+  "kind": "glb",
+  "uid": "35f64cdaf8cd48b78ae7e0beb41814af",
+  "name": "2008 Toro Rosso STR3",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/35f64cdaf8cd48b78ae7e0beb41814af",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "super-aguri-sa08": {
+  "kind": "glb",
+  "uid": "6a2c798d6fc44b57893c04dc74922111",
+  "name": "2008 Super Aguri SA08",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/6a2c798d6fc44b57893c04dc74922111",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "honda-ra108": {
+  "kind": "glb",
+  "uid": "4c33e6f7501041cc99f19c2447732403",
+  "name": "2008 Honda RA108",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4c33e6f7501041cc99f19c2447732403",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f60": {
+  "kind": "glb",
+  "uid": "d16c0497b3f548cd89d1d5d8eb544c60",
+  "name": "2009 Ferrari F60",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d16c0497b3f548cd89d1d5d8eb544c60",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str4": {
+  "kind": "glb",
+  "uid": "4f26608bbee54724ac05bd917c7a400f",
+  "name": "2009 Toro Rosso STR4",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4f26608bbee54724ac05bd917c7a400f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r29": {
+  "kind": "glb",
+  "uid": "0986bda764f04e3b8c8597186b07cda9",
+  "name": "2009 Renault R29",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0986bda764f04e3b8c8597186b07cda9",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "bmw-sauber-f1-09": {
+  "kind": "glb",
+  "uid": "8a9b80a1a2544537b8917049dc1aa7f5",
+  "name": "2009 BMW Sauber F1.09",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/8a9b80a1a2544537b8917049dc1aa7f5",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "virgin-vr-01": {
+  "kind": "glb",
+  "uid": "5992f695d42e4620a65d7a8dfed4377f",
+  "name": "2010 Virgin VR01",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/5992f695d42e4620a65d7a8dfed4377f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r30": {
+  "kind": "glb",
+  "uid": "6f47b7df946d4b4fa564bba361e1b520",
+  "name": "2010 Renault R30",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/6f47b7df946d4b4fa564bba361e1b520",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw32": {
+  "kind": "glb",
+  "uid": "be9765b6d321483a872ef1c69c2af34f",
+  "name": "2010 Williams FW32",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/be9765b6d321483a872ef1c69c2af34f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f10": {
+  "kind": "glb",
+  "uid": "7ae43257b15c4c8fb59b49f8fc6eb5b4",
+  "name": "2010 Ferrari F10",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/7ae43257b15c4c8fb59b49f8fc6eb5b4",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-rb6": {
+  "kind": "glb",
+  "uid": "7ba1ee5ca7544e46b6a652b4186f11b6",
+  "name": "Red Bull Racing RB6",
+  "author": "Casacade Models",
+  "authorUrl": "https://sketchfab.com/CasacadeOperations",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/7ba1ee5ca7544e46b6a652b4186f11b6",
+  "flags": [
+   "dup-mesh:luis.adrian.designs3D",
+   "dup-mesh-licence-mismatch"
+  ]
+ },
+ "mclaren-mp4-25": {
+  "kind": "glb",
+  "uid": "e0db4319b39b4928a6335b12c7e222a6",
+  "name": "2010 Mclaren MP4/25",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e0db4319b39b4928a6335b12c7e222a6",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lotus-t127": {
+  "kind": "glb",
+  "uid": "2eccbabbadf34f0db567c19d687a0d5e",
+  "name": "2010 Lotus T127",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/2eccbabbadf34f0db567c19d687a0d5e",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mercedes-mgp-w01": {
+  "kind": "glb",
+  "uid": "4e8e73c1bb1e46cea9b556437f50b592",
+  "name": "2010 Mercedes W01",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4e8e73c1bb1e46cea9b556437f50b592",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str5": {
+  "kind": "glb",
+  "uid": "fc589ec41ed14ad0819e78d8bb8a8cbd",
+  "name": "2010 Toro Rosso STR5",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/fc589ec41ed14ad0819e78d8bb8a8cbd",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "force-india-vjm03": {
+  "kind": "glb",
+  "uid": "d8fe5b09f87b499b9da0eb0182111666",
+  "name": "2010 Force India VJM03",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d8fe5b09f87b499b9da0eb0182111666",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c29": {
+  "kind": "glb",
+  "uid": "6af8d4f589284c319d91259da7ab80ef",
+  "name": "2010 Sauber C29",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/6af8d4f589284c319d91259da7ab80ef",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "hispania-f110": {
+  "kind": "glb",
+  "uid": "e50a58e71c364f3e817803fed9d1deee",
+  "name": "2010 Hispania F110",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e50a58e71c364f3e817803fed9d1deee",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-rb7": {
+  "kind": "glb",
+  "uid": "8fea3279f3134f64904c1187ebb9dcf8",
+  "name": "2011 Redbull RB7",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/8fea3279f3134f64904c1187ebb9dcf8",
+  "flags": [
+   "dup-mesh:Tyler_Dave|its_sahil_0010",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-150-italia": {
+  "kind": "glb",
+  "uid": "9c39c3309a18400392529f53ece89cf2",
+  "name": "2011 Ferrari 150º Italia",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9c39c3309a18400392529f53ece89cf2",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-26": {
+  "kind": "glb",
+  "uid": "90c7cc319392442c97beb5b968657476",
+  "name": "2011 McLaren MP4-26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/90c7cc319392442c97beb5b968657476",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lotus-t128": {
+  "kind": "glb",
+  "uid": "3d158f34ec824115b353824b8500bda1",
+  "name": "2011 Lotus T128",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3d158f34ec824115b353824b8500bda1",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "renault-r31": {
+  "kind": "glb",
+  "uid": "5016dd981afa484493aad6d291051e01",
+  "name": "2011 Renault R31",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/5016dd981afa484493aad6d291051e01",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str6": {
+  "kind": "glb",
+  "uid": "18c734c84cc1433d8edb68fb41da37dc",
+  "name": "2011 Toro Rosso STR6",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/18c734c84cc1433d8edb68fb41da37dc",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mercedes-mgp-w02": {
+  "kind": "glb",
+  "uid": "4dea11419d754486bed43e9190fcf957",
+  "name": "2011 Mercedes MGP W02",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4dea11419d754486bed43e9190fcf957",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "hispania-f111": {
+  "kind": "glb",
+  "uid": "3bb0f476ca5e409e928864e856097ab8",
+  "name": "2011 HRT F111",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3bb0f476ca5e409e928864e856097ab8",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c30": {
+  "kind": "glb",
+  "uid": "77c2c734249e4bbfadba189c98881356",
+  "name": "2011 Sauber C30",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/77c2c734249e4bbfadba189c98881356",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "force-india-vjm04": {
+  "kind": "glb",
+  "uid": "3a2b5b58f67e46aa8fc7aa216b253328",
+  "name": "2011 Force India VJM04",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3a2b5b58f67e46aa8fc7aa216b253328",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-rb8": {
+  "kind": "glb",
+  "uid": "b74446dcd93a49879546d756e3093b3f",
+  "name": "2012 Red Bull RB8",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/b74446dcd93a49879546d756e3093b3f",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lotus-e20": {
+  "kind": "glb",
+  "uid": "4f63c579368349628e0b6d2fd5b59422",
+  "name": "2012 Lotus E20",
+  "author": "VTX",
+  "authorUrl": "https://sketchfab.com/VTX_car",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/4f63c579368349628e0b6d2fd5b59422",
+  "flags": [
+   "non-commercial"
+  ]
+ },
+ "caterham-ct01": {
+  "kind": "glb",
+  "uid": "4eebc03336bf4316809216b1cb20a1f0",
+  "name": "2012 Caterham CT01",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4eebc03336bf4316809216b1cb20a1f0",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-f2012": {
+  "kind": "glb",
+  "uid": "03e75edc6fa748cca5b35b0c427fdba6",
+  "name": "Ferrari F2012 AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/03e75edc6fa748cca5b35b0c427fdba6",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mercedes-f1-w03": {
+  "kind": "glb",
+  "uid": "3c34928c4a364ccfa8d810fe067426c8",
+  "name": "Mercedes W03 AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3c34928c4a364ccfa8d810fe067426c8",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-27": {
+  "kind": "glb",
+  "uid": "2ae85115ccb5404eaa5fce6fe5e5744b",
+  "name": "Mclaren MP4 27 - PBR",
+  "author": "Maxence Leret d'Aubigny",
+  "authorUrl": "https://sketchfab.com/ahurig",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/2ae85115ccb5404eaa5fce6fe5e5744b",
+  "flags": []
+ },
+ "marussia-mr01": {
+  "kind": "glb",
+  "uid": "a0222429b1ff4f0086a078ca00bf85ba",
+  "name": "2012 Marussia MR01",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a0222429b1ff4f0086a078ca00bf85ba",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "toro-rosso-str7": {
+  "kind": "glb",
+  "uid": "0af98ca7ffa041b6aff780e3d74d2af0",
+  "name": "Toro Rosso STR7 AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0af98ca7ffa041b6aff780e3d74d2af0",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw34": {
+  "kind": "glb",
+  "uid": "a5dac040680540438a53995805f08b04",
+  "name": "Williams FW34 AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a5dac040680540438a53995805f08b04",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "hrt-f112": {
+  "kind": "glb",
+  "uid": "a293e5aeb8c04a1e9f38eacc5edb1d38",
+  "name": "HRT F112 XCS AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a293e5aeb8c04a1e9f38eacc5edb1d38",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c31": {
+  "kind": "glb",
+  "uid": "7df0190e75f2430298cb816001a67779",
+  "name": "2012 Sauber C31",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/7df0190e75f2430298cb816001a67779",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "force-india-vjm05": {
+  "kind": "glb",
+  "uid": "9ee6f44f9a56438886c1f86634513927",
+  "name": "Force India VJM05 AEROMAXXED",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9ee6f44f9a56438886c1f86634513927",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "lotus-e21": {
+  "kind": "glb",
+  "uid": "3b7c78c908264ccfa5153e9d6e1b77b9",
+  "name": "2013 Lotus E21",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3b7c78c908264ccfa5153e9d6e1b77b9",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "marussia-mr02": {
+  "kind": "sketchfab",
+  "uid": "54b7f34434884c7595bb0c8eadc0dfb1",
+  "name": "Marussia MR02 F1",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/54b7f34434884c7595bb0c8eadc0dfb1",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "ferrari-f138": {
+  "kind": "sketchfab",
+  "uid": "fe8bc2f6965c4c9f8ad88b074f9ddb63",
+  "name": "Ferrari F138",
+  "author": "Samuel_M.V",
+  "authorUrl": "https://sketchfab.com/Samuel_M.V",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/fe8bc2f6965c4c9f8ad88b074f9ddb63",
+  "flags": [
+   "ai-generated"
+  ]
+ },
+ "ferrari-f14-t": {
+  "kind": "glb",
+  "uid": "5b3578d021034eb689137c68fae929bd",
+  "name": "2014 Ferrari F14 T",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/5b3578d021034eb689137c68fae929bd",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "mclaren-mp4-29": {
+  "kind": "sketchfab",
+  "uid": "cac2f1e0250e4a10bbda5859e5d72fb1",
+  "name": "McLaren Mercedes MP4-29",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/cac2f1e0250e4a10bbda5859e5d72fb1",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "red-bull-rb10": {
+  "kind": "glb",
+  "uid": "dc2372e6510340c7a58efe91b8afcbfd",
+  "name": "2014 Redbull RB10",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/dc2372e6510340c7a58efe91b8afcbfd",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mercedes-f1-w05-hybrid": {
+  "kind": "glb",
+  "uid": "4a6e8e56d3554a339ea2ce0860bf08e9",
+  "name": "2014 Mercedes W05 Hybrid",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4a6e8e56d3554a339ea2ce0860bf08e9",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "caterham-ct05": {
+  "kind": "glb",
+  "uid": "33c77afbb49149108e8be86f67f7db76",
+  "name": "2014 Caterham CT05",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/33c77afbb49149108e8be86f67f7db76",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "marussia-mr03": {
+  "kind": "glb",
+  "uid": "2788072272584291b506febba5cf01ad",
+  "name": "marussia_mr03",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/2788072272584291b506febba5cf01ad",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "sauber-c33": {
+  "kind": "glb",
+  "uid": "a810add1e5b547a5b9a7df6f01333a61",
+  "name": "sauber_c33",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/a810add1e5b547a5b9a7df6f01333a61",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "williams-fw36": {
+  "kind": "glb",
+  "uid": "9497ce748fee4c929f0f7b33a64efcea",
+  "name": "williams_fw36",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/9497ce748fee4c929f0f7b33a64efcea",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "lotus-e22": {
+  "kind": "glb",
+  "uid": "93ca3430888849ac939e3351d5f0b3de",
+  "name": "lotus_e22",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/93ca3430888849ac939e3351d5f0b3de",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "lotus-e23-hybrid": {
+  "kind": "glb",
+  "uid": "c0b6a41cf50c4743978df5f58834be2c",
+  "name": "2015 Lotus E23 Hybrid",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/c0b6a41cf50c4743978df5f58834be2c",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-30": {
+  "kind": "sketchfab",
+  "uid": "83a2d3ab4e0e48a383661b99c46103f1",
+  "name": "MP4 30",
+  "author": "mikebibby",
+  "authorUrl": "https://sketchfab.com/mikebibby",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/83a2d3ab4e0e48a383661b99c46103f1",
+  "flags": []
+ },
+ "sauber-c34": {
+  "kind": "glb",
+  "uid": "62bc73e015824154b310769e72d70004",
+  "name": "Sauber C34 F1",
+  "author": "LuizZed36",
+  "authorUrl": "https://sketchfab.com/LuizZed36",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/62bc73e015824154b310769e72d70004",
+  "flags": []
+ },
+ "williams-fw38": {
+  "kind": "sketchfab",
+  "uid": "7ebb6f04d5a2448987cea0c5dc567bd6",
+  "name": "F1 Williams FW38-B 2016",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/7ebb6f04d5a2448987cea0c5dc567bd6",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "red-bull-rb12": {
+  "kind": "glb",
+  "uid": "d9b5ce8c5d234deeb9cb57f5029dad57",
+  "name": "2016 Redbull RB12",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d9b5ce8c5d234deeb9cb57f5029dad57",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mp4-31": {
+  "kind": "glb",
+  "uid": "816fc708d5d7469091f25673122cc9c3",
+  "name": "mclaren mp4-31",
+  "author": "amogusstrikesback2",
+  "authorUrl": "https://sketchfab.com/amogusstrikesback2",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/816fc708d5d7469091f25673122cc9c3",
+  "flags": []
+ },
+ "mclaren-mcl32": {
+  "kind": "sketchfab",
+  "uid": "070ab510511c4916ade23c477a766204",
+  "name": "McLaren Honda MCL32 F1 2017",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/070ab510511c4916ade23c477a766204",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "force-india-vjm10": {
+  "kind": "sketchfab",
+  "uid": "0234c056234048f4aae524b8839ebb94",
+  "name": "Force India VJM10",
+  "author": "Raiden",
+  "authorUrl": "https://sketchfab.com/dragonevercry",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/force-india-vjm10-0234c056234048f4aae524b8839ebb94",
+  "flags": []
+ },
+ "williams-fw41": {
+  "kind": "sketchfab",
+  "uid": "757a04587c6b4fed849b32075e5b3c61",
+  "name": "Williams Martini Racing FW41",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/757a04587c6b4fed849b32075e5b3c61",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "mclaren-mcl33": {
+  "kind": "sketchfab",
+  "uid": "6eb097a885504c5bb666bc13951c9dbf",
+  "name": "F1 2018 Mclaren Renault MCL33",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/6eb097a885504c5bb666bc13951c9dbf",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "renault-r-s-18": {
+  "kind": "glb",
+  "uid": "36ff37c900c8472c98da40a7f7256fc7",
+  "name": "2018 Renault R.S.18",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/36ff37c900c8472c98da40a7f7256fc7",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "red-bull-racing-rb14": {
+  "kind": "glb",
+  "uid": "65e1f548c47247cd932d2c751c413601",
+  "name": "2018 Redbull RB14",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/65e1f548c47247cd932d2c751c413601",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-sf71h": {
+  "kind": "glb",
+  "uid": "e54b896bd21f478f8309eecf3726700e",
+  "name": "2018 Ferrari SF71H",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e54b896bd21f478f8309eecf3726700e",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "sauber-c37": {
+  "kind": "sketchfab",
+  "uid": "8bfd95d0d0164041b42ebaac0fcb65c1",
+  "name": "Alfa Romeo Sauber C37",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/8bfd95d0d0164041b42ebaac0fcb65c1",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "force-india-vjm11": {
+  "kind": "sketchfab",
+  "uid": "f2b43ed3f77a4fb2899d1b5ba9bd8c78",
+  "name": "VJM11 Force India 2018",
+  "author": "Raiden",
+  "authorUrl": "https://sketchfab.com/dragonevercry",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/vjm11-force-india-2018-f2b43ed3f77a4fb2899d1b5ba9bd8c78",
+  "flags": []
+ },
+ "mclaren-mcl34": {
+  "kind": "glb",
+  "uid": "73c3c2b88ef24fbca4d4e908c188ad36",
+  "name": "2019 McLaren MCL34",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/73c3c2b88ef24fbca4d4e908c188ad36",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "red-bull-racing-rb15": {
+  "kind": "glb",
+  "uid": "1e0c67cbb9f24990990186c0c671845c",
+  "name": "2019 F1 Red Bull RB15",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/1e0c67cbb9f24990990186c0c671845c",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "alfa-romeo-racing-c38": {
+  "kind": "glb",
+  "uid": "01cc0020440e4b2c9323ee46627a7849",
+  "name": "2019 F1 Alfa Romeo C38",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/01cc0020440e4b2c9323ee46627a7849",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "mercedes-amg-f1-w10-eq-power": {
+  "kind": "glb",
+  "uid": "495c06d7afd34d848d1e8a36f77705ff",
+  "name": "2019 F1 Mercedes-Benz W10",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/495c06d7afd34d848d1e8a36f77705ff",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "williams-fw42": {
+  "kind": "glb",
+  "uid": "7e91db14c20e410caae45cf943f2e41b",
+  "name": "2019 F1 Williams FW42",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/7e91db14c20e410caae45cf943f2e41b",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "haas-vf-19": {
+  "kind": "glb",
+  "uid": "0e0e7672d9d94d959ea9dd00787c72c6",
+  "name": "2019 Haas VF-19",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/0e0e7672d9d94d959ea9dd00787c72c6",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "renault-r-s-19": {
+  "kind": "glb",
+  "uid": "d79805ed134d48908333fbf90bfb909d",
+  "name": "Renault RS19 2019 27",
+  "author": "iictest07",
+  "authorUrl": "https://sketchfab.com/iictest07",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d79805ed134d48908333fbf90bfb909d",
+  "flags": []
+ },
+ "racing-point-rp19": {
+  "kind": "glb",
+  "uid": "092735e3e81e48ada698e9e69e96de52",
+  "name": "2019 F1 Racing Point RP19",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/092735e3e81e48ada698e9e69e96de52",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "red-bull-racing-rb16": {
+  "kind": "glb",
+  "uid": "9f6e6e5830df430d9d940dacc7e12d15",
+  "name": "2020 F1 Red Bull RB16",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/9f6e6e5830df430d9d940dacc7e12d15",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "ferrari-sf1000": {
+  "kind": "glb",
+  "uid": "b41d5f1096664601ad1f511ca4cd138f",
+  "name": "2020 F1 Ferrari SF1000",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/b41d5f1096664601ad1f511ca4cd138f",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "mclaren-mcl35": {
+  "kind": "glb",
+  "uid": "967ecec37468412083c40c62b3d7234d",
+  "name": "F1 2021 McLaren MCL35M",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/967ecec37468412083c40c62b3d7234d",
+  "flags": [
+   "dup-mesh:heynic|heynic|buckygaming2019|buckygaming2019|fibape.co",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:60"
+  ]
+ },
+ "renault-r-s-20": {
+  "kind": "glb",
+  "uid": "9a908497f1674f8797264edd3c10077c",
+  "name": "2020 F1 Renault RS20",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/9a908497f1674f8797264edd3c10077c",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "alphatauri-at01": {
+  "kind": "glb",
+  "uid": "17158b9541c94d73a9b7a9da1b278955",
+  "name": "2020 F1 Alpha Tauri AT01",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/17158b9541c94d73a9b7a9da1b278955",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "haas-vf-20": {
+  "kind": "glb",
+  "uid": "6d5a786a32414edd9a7753181684e78f",
+  "name": "2020 F1 HAAS VF20",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/6d5a786a32414edd9a7753181684e78f",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "racing-point-rp20": {
+  "kind": "glb",
+  "uid": "1e395a1dbeb645febeeffe5e14adf071",
+  "name": "2020 F1 Racing Point RP20",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/1e395a1dbeb645febeeffe5e14adf071",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "alfa-romeo-racing-c39": {
+  "kind": "glb",
+  "uid": "3854ade7db224b3ebfd1455f5c1abcab",
+  "name": "2020 F1 Alfa Romeo C39",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/3854ade7db224b3ebfd1455f5c1abcab",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "williams-fw43": {
+  "kind": "glb",
+  "uid": "7eee03130d58432f9495a4c4c9bc0e9b",
+  "name": "williams fw43",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/williams-fw43-7eee03130d58432f9495a4c4c9bc0e9b",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "mercedes-w12": {
+  "kind": "glb",
+  "uid": "b298d23cf8cf4546babcbc90754589fa",
+  "name": "2021 F1 Mercedes-Benz W12",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/b298d23cf8cf4546babcbc90754589fa",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "alphatauri-at02": {
+  "kind": "sketchfab",
+  "uid": "e15675a76ea9422b877ea4145313584b",
+  "name": "F1 2021 Alpha Tauri AT02",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/e15675a76ea9422b877ea4145313584b",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "alpine-a521": {
+  "kind": "glb",
+  "uid": "6f24d76750484fb794f82a99582dd864",
+  "name": "Alpine A521 Formula One car Alpine F1 Team",
+  "author": "Metazeon",
+  "authorUrl": "https://sketchfab.com/Metazeon",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/6f24d76750484fb794f82a99582dd864",
+  "flags": []
+ },
+ "alfa-romeo-racing-c41": {
+  "kind": "glb",
+  "uid": "2b848d08a30446b9af31da57d18ddb2c",
+  "name": "2021 F1 Alfa Romeo C41",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/2b848d08a30446b9af31da57d18ddb2c",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "ferrari-sf21": {
+  "kind": "glb",
+  "uid": "c16d7342ac2f4115903978539d71d046",
+  "name": "2021 F1 Ferrari SF21",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/c16d7342ac2f4115903978539d71d046",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "haas-vf-21": {
+  "kind": "glb",
+  "uid": "484393a6bb684101b0ec60baa0f3f46e",
+  "name": "2021 F1 HAAS VF21",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/484393a6bb684101b0ec60baa0f3f46e",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "aston-martin-amr21": {
+  "kind": "glb",
+  "uid": "d9bcb7c626f341bf9c3b9b74421ac028",
+  "name": "2021 F1 Aston Martin AMR21",
+  "author": "OUTPISTON",
+  "authorUrl": "https://sketchfab.com/outpiston",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/d9bcb7c626f341bf9c3b9b74421ac028",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:30"
+  ]
+ },
+ "alfa-romeo-c42": {
+  "kind": "glb",
+  "uid": "d2e1ab2dc2b047339878070578c4d69b",
+  "name": "alfa romeo c42",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/alfa-romeo-c42-d2e1ab2dc2b047339878070578c4d69b",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "ferrari-f1-75": {
+  "kind": "glb",
+  "uid": "cd2ace0f8a2c4229952e5453b38d7cfe",
+  "name": "Ferrari F175 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/cd2ace0f8a2c4229952e5453b38d7cfe",
+  "flags": [
+   "watermark-site",
+   "non-commercial",
+   "volume-uploader:29"
+  ]
+ },
+ "aston-martin-amr22": {
+  "kind": "sketchfab",
+  "uid": "dfb6b01864d14fadaefb274d999b5311",
+  "name": "F1 2022 Aston Martin AMR22 - Imola GP",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/dfb6b01864d14fadaefb274d999b5311",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "mercedes-w13": {
+  "kind": "glb",
+  "uid": "1a1f8d992a3f4e2185603c87a0087781",
+  "name": "Mercedes W13 Concept F1 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/1a1f8d992a3f4e2185603c87a0087781",
+  "flags": [
+   "watermark-site",
+   "dup-mesh:DRIVER-FIRE|nickbroad",
+   "volume-uploader:29"
+  ]
+ },
+ "mclaren-mcl36": {
+  "kind": "sketchfab",
+  "uid": "50ed23d77ad54cb2a07037868179e742",
+  "name": "F1 Mclaren MCL 36 2022 Textured",
+  "author": "Federico Oviedo",
+  "authorUrl": "https://sketchfab.com/Federico.Oviedo",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/50ed23d77ad54cb2a07037868179e742",
+  "flags": []
+ },
+ "alpine-a522": {
+  "kind": "glb",
+  "uid": "9f0aa5985eb34a81b00487208652210d",
+  "name": "A522 de alpine",
+  "author": "Dompatoni_art",
+  "authorUrl": "https://sketchfab.com/pablo.tain.santiag",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a522-de-alpine-9f0aa5985eb34a81b00487208652210d",
+  "flags": []
+ },
+ "red-bull-racing-rb18": {
+  "kind": "sketchfab",
+  "uid": "b9da436847cd482a89cf2a24d6b21c37",
+  "name": "Red Bull RB 18 Checo 11",
+  "author": "workrobertoreyes",
+  "authorUrl": "https://sketchfab.com/workrobertoreyes",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/b9da436847cd482a89cf2a24d6b21c37",
+  "flags": []
+ },
+ "aston-martin-amr23": {
+  "kind": "glb",
+  "uid": "f6ba825a43b146a9b669934a4e1fd529",
+  "name": "Aston Martin F1 AMR23 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/f6ba825a43b146a9b669934a4e1fd529",
+  "flags": [
+   "dup-mesh:m.akif.tns|heynic|stidldv182",
+   "dup-mesh-licence-mismatch"
+  ]
+ },
+ "ferrari-sf-23": {
+  "kind": "glb",
+  "uid": "ecb0f812bc454331bbe721655b0780ec",
+  "name": "Scuderia Ferrari F1 SF23 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/ecb0f812bc454331bbe721655b0780ec",
+  "flags": []
+ },
+ "mclaren-mcl60": {
+  "kind": "glb",
+  "uid": "8340e27c325345e4aa92a6a31cc34b1e",
+  "name": "McLaren MCL60 F1 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/8340e27c325345e4aa92a6a31cc34b1e",
+  "flags": []
+ },
+ "mercedes-w14": {
+  "kind": "glb",
+  "uid": "f210e49637fd49bfa52860d2e17dcf50",
+  "name": "Mercedes AMG Petronas  W14 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution-NonCommercial-NoDerivs",
+  "url": "https://sketchfab.com/3d-models/f210e49637fd49bfa52860d2e17dcf50",
+  "flags": [
+   "no-derivatives",
+   "non-commercial"
+  ]
+ },
+ "alfa-romeo-c43": {
+  "kind": "glb",
+  "uid": "0269947a7ba04168b388cfb2bb4d8c65",
+  "name": "f1 2023 alfa romeo c43",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/0269947a7ba04168b388cfb2bb4d8c65",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "alphatauri-at04": {
+  "kind": "glb",
+  "uid": "a8003f86f7a24dfbad6cbc1c90069eaf",
+  "name": "AlphaTauri AT04  2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a8003f86f7a24dfbad6cbc1c90069eaf",
+  "flags": []
+ },
+ "alpine-a523": {
+  "kind": "glb",
+  "uid": "e97c2bb620d8461c92a03d007d63188c",
+  "name": "Alpine A523 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e97c2bb620d8461c92a03d007d63188c",
+  "flags": []
+ },
+ "williams-fw45": {
+  "kind": "glb",
+  "uid": "f51320607f984603890ca1b8a838103c",
+  "name": "unpacked-williams_fw45_lod_a",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/f51320607f984603890ca1b8a838103c",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "ferrari-sf-24": {
+  "kind": "glb",
+  "uid": "30cd984358d346c2a44f0debceaccc43",
+  "name": "unpacked-ferrari_sf24_lod_a",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/30cd984358d346c2a44f0debceaccc43",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "red-bull-racing-rb20": {
+  "kind": "glb",
+  "uid": "4315ff70ec694ef0b7ebfb84145ef48c",
+  "name": "2024 Redbull RB20",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4315ff70ec694ef0b7ebfb84145ef48c",
+  "flags": [
+   "dup-mesh:Barbo_65",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:163"
+  ]
+ },
+ "haas-vf-24": {
+  "kind": "sketchfab",
+  "uid": "90fb9bf749804fbcaf240f6815758e67",
+  "name": "F1 HAAS VF-24 2024",
+  "author": "sarvesh777",
+  "authorUrl": "https://sketchfab.com/sarvesh903",
+  "license": "Standard",
+  "url": "https://sketchfab.com/3d-models/90fb9bf749804fbcaf240f6815758e67",
+  "flags": [
+   "volume-uploader:15"
+  ]
+ },
+ "mclaren-mcl38": {
+  "kind": "glb",
+  "uid": "a0609c7c692a47ac8df2fc5150a13df7",
+  "name": "unpacked-mclaren_mcl38_lod_a",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/a0609c7c692a47ac8df2fc5150a13df7",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "mercedes-w15": {
+  "kind": "glb",
+  "uid": "0c6b95f5329f4a4e8c3f039d890ee193",
+  "name": "Mercedes W15",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0c6b95f5329f4a4e8c3f039d890ee193",
+  "flags": [
+   "volume-uploader:52"
+  ]
+ },
+ "aston-martin-amr24": {
+  "kind": "sketchfab",
+  "uid": "1152c136adb84bf28e388dd9de1ef5bf",
+  "name": "F1 Aston Martin AMR-24 2024",
+  "author": "sarvesh777",
+  "authorUrl": "https://sketchfab.com/sarvesh903",
+  "license": "Standard",
+  "url": "https://sketchfab.com/3d-models/1152c136adb84bf28e388dd9de1ef5bf",
+  "flags": [
+   "volume-uploader:15"
+  ]
+ },
+ "williams-fw46": {
+  "kind": "sketchfab",
+  "uid": "1d57169333b34c92a39b2155327ddca7",
+  "name": "F1 WILLIAMS FW-46 2024",
+  "author": "sarvesh777",
+  "authorUrl": "https://sketchfab.com/sarvesh903",
+  "license": "Standard",
+  "url": "https://sketchfab.com/3d-models/1d57169333b34c92a39b2155327ddca7",
+  "flags": [
+   "volume-uploader:15"
+  ]
+ },
+ "rb-vcarb-01": {
+  "kind": "sketchfab",
+  "uid": "426c63bab14e47c19748c4158e5822a3",
+  "name": "F1 VCARB_01 2024",
+  "author": "sarvesh777",
+  "authorUrl": "https://sketchfab.com/sarvesh903",
+  "license": "Standard",
+  "url": "https://sketchfab.com/3d-models/426c63bab14e47c19748c4158e5822a3",
+  "flags": [
+   "volume-uploader:15"
+  ]
+ },
+ "ferrari-sf-25": {
+  "kind": "glb",
+  "uid": "11b53fd8dc324ab7b7fed6b43c62e398",
+  "name": "Ferrari SF-25",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/11b53fd8dc324ab7b7fed6b43c62e398",
+  "flags": [
+   "volume-uploader:52"
+  ]
+ },
+ "mclaren-mcl39": {
+  "kind": "glb",
+  "uid": "c6194270002b401bb25be7e35ab56e34",
+  "name": "F1 2025 McLaren MCL39",
+  "author": "shunqi",
+  "authorUrl": "https://sketchfab.com/shunqi",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/c6194270002b401bb25be7e35ab56e34",
+  "flags": []
+ },
+ "williams-fw47": {
+  "kind": "sketchfab",
+  "uid": "0bdb3e2a1c244e0bb4851abd3ff7e492",
+  "name": "F1 2025 Williams Racing FW47",
+  "author": "Excalibur",
+  "authorUrl": "https://sketchfab.com/excalibur",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/0bdb3e2a1c244e0bb4851abd3ff7e492",
+  "flags": [
+   "volume-uploader:60"
+  ]
+ },
+ "alpine-a525": {
+  "kind": "glb",
+  "uid": "5f029644bc2d4eaebbec88712ea46dfa",
+  "name": "2025 alpine A525",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/5f029644bc2d4eaebbec88712ea46dfa",
+  "flags": [
+   "volume-uploader:52"
+  ]
+ },
+ "red-bull-racing-rb21": {
+  "kind": "glb",
+  "uid": "418c3b3cdf9d41ea8beb15076d875a86",
+  "name": "F1-2025 Redbull RB21",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/418c3b3cdf9d41ea8beb15076d875a86",
+  "flags": [
+   "dup-mesh:MattDoesBlender",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:52"
+  ]
+ },
+ "aston-martin-amr25": {
+  "kind": "glb",
+  "uid": "e08bed7713a346f4a252c8bb67eba046",
+  "name": "Aston Martin Aramco AMR25",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e08bed7713a346f4a252c8bb67eba046",
+  "flags": [
+   "volume-uploader:52"
+  ]
+ },
+ "mercedes-w16": {
+  "kind": "glb",
+  "uid": "6378045a7dbe4a22b0ea3b0b72fc9524",
+  "name": "mercedes w16",
+  "author": "MattDoesBlender",
+  "authorUrl": "https://sketchfab.com/MattDoesBlender",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/mercedes-w16-6378045a7dbe4a22b0ea3b0b72fc9524",
+  "flags": [
+   "non-commercial",
+   "volume-uploader:20"
+  ]
+ },
+ "red-bull-racing-rb22": {
+  "kind": "glb",
+  "uid": "0a3d24a58e0549d591a5a48c22eec383",
+  "name": "2026 Redbull RB22",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/0a3d24a58e0549d591a5a48c22eec383",
+  "flags": [
+   "dup-mesh:abuhossain844",
+   "volume-uploader:163"
+  ]
+ },
+ "audi-r26": {
+  "kind": "glb",
+  "uid": "32bf228264b047669b100b0f1b8769ac",
+  "name": "2026 Audi R26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/32bf228264b047669b100b0f1b8769ac",
+  "flags": [
+   "dup-mesh:abuhossain844",
+   "volume-uploader:163"
+  ]
+ },
+ "ferrari-sf-26": {
+  "kind": "glb",
+  "uid": "e5ca6cecdc42449283f4bed27360f2a7",
+  "name": "2026 Ferrari SF-26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e5ca6cecdc42449283f4bed27360f2a7",
+  "flags": [
+   "dup-mesh:abuhossain844|heynic",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:163"
+  ]
+ },
+ "cadillac-mac-26": {
+  "kind": "glb",
+  "uid": "95bcd37aa7c649779efc33b90b6c023e",
+  "name": "2026 Cadillac MAC-26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/95bcd37aa7c649779efc33b90b6c023e",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "haas-vf-26": {
+  "kind": "glb",
+  "uid": "1f41e03886724bc6acd16c92402989bc",
+  "name": "2026 Haas VF-26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/1f41e03886724bc6acd16c92402989bc",
+  "flags": [
+   "dup-mesh:VTX_car|Tyler_Dave|MistyOctopus4643|GreenDude.",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:163"
+  ]
+ },
+ "mclaren-mcl40": {
+  "kind": "glb",
+  "uid": "96214ad5624f42a0861f77008f8d29e7",
+  "name": "2026 McLaren MCL40",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "aston-martin-amr26": {
+  "kind": "glb",
+  "uid": "a50d1c7bc086455c9412470d93fc3fc7",
+  "name": "2026 Aston Martin AMR26",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7",
+  "flags": [
+   "volume-uploader:163"
+  ]
+ },
+ "williams-fw48": {
+  "kind": "glb",
+  "uid": "4efa51e6d64a4192a83418f1b715c671",
+  "name": "2026 Williams FW48",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/4efa51e6d64a4192a83418f1b715c671",
+  "flags": [
+   "dup-mesh:Tyler_Dave|VTX_car|MistyOctopus4643|GreenDude.",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:163"
   ]
  }
 }

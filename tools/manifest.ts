@@ -21,6 +21,6 @@ export function writeManifest(carsDir = join('public', 'cars')): number {
   return Object.keys(manifest).length;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   console.error(`manifest: ${writeManifest()} car model(s)`);
 }
