@@ -62,5 +62,5 @@ web display):
 - Every model is credited in the app with its author and licence. The app also shows the
   catalogue's provenance flags, such as an identical mesh under another account or a game-rip
   keyword. **No model here has had its provenance verified** (see RESEARCH.md §1.1). Check each
-  one before any public deployment, and blank tobacco liveries (MILESTONES D5).
+  one before any public deployment. Liveries are shown as raced, tobacco sponsors included.
 - Specs and records are facts from Wikipedia infoboxes; descriptions are original.

@@ -99,7 +99,7 @@ What the survey shows:
 - No other upload has the same face or vertex count (search by name and compare `faceCount`).
 - Nothing in the title, tags, description or texture filenames refers to a game (AC, rFactor, F1 20xx, GT,
   `*_livery_dds`, game-style texture atlases).
-- The licence is CC0 or CC BY. CC BY-ND forbids editing the livery, which blocks blanking tobacco logos. CC BY-NC
+- The licence is CC0 or CC BY. CC BY-ND forbids editing the model, including its livery. CC BY-NC
   is acceptable only if the site stays non-commercial.
 - Record the author, URL, licence, download date and your changes on the credits page; CC BY requires attribution.
 
@@ -296,8 +296,8 @@ no access to the cars; see §1.8.)
 5. **Tobacco liveries** (Gold Leaf, JPS, Marlboro, Rothmans, West, Mild Seven). In 1990 Philip Morris made Namco
    remove Marlboro branding from arcade racers ([Time Extension](https://timeextension.com/features/flashback-super-monaco-gp-and-the-infamous-marlbobo-lawsuit)).
    Teams themselves ran altered liveries where bans applied ([tobaccotactics](https://tobaccotactics.org/article/motorsport-sponsorship/)).
-   I found no clear ruling on historical depictions under the EU Tobacco Advertising Directive. **Default: blank
-   the tobacco branding** or use a barcode-style livery, and say so in the credits.
+   I found no clear ruling on historical depictions under the EU Tobacco Advertising Directive. **Decision
+   (2026-12-08): liveries are shown as raced, tobacco branding included.**
 6. **Monetisation changes all of the above.** Ads or donations make the site commercial. Editorial-only models then
    become unusable, and F1's "fan" latitude no longer applies.
 

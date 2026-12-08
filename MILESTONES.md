@@ -16,7 +16,7 @@ Status: `[ ]` todo · `[~]` in progress · `[x]` done · `[-]` dropped
 | D2 | Vite + TypeScript + three r187, imperative viewer module; thin UI layer (Preact, or React if preferred) | **v1**: Vite 8, TS 7, three 0.187, no UI framework (a 30-line `h()` helper) |
 | D3 | Assets: GLB + `EXT_meshopt_compression` + `KHR_texture_basisu`; liveries as separate KTX2 sets, not `KHR_materials_variants` | **v1**: meshopt + WebP (≤2048 px); KTX2 waits for KTX-Software (not installed) |
 | D4 | Order of sourcing options per car: self-made/commissioned → paid model with the seller's written OK for web display → vetted CC0/CC BY → Sketchfab embed | proposed |
-| D5 | Non-commercial site; no F1 logos; no "F1" or "Grand Prix" in the site name; tobacco branding blanked; credits page | proposed, depends on Q1 |
+| D5 | Non-commercial site; no F1 logos; no "F1" or "Grand Prix" in the site name; credits page. **Tobacco liveries are shown as raced** (user decision 2026-12-08) | proposed, depends on Q1 |
 | D6 | One hand-curated JSON per car, seeded from the Wikipedia infobox and F1DB; every field records its source | proposed |
 | D7 | SI units internally (mm, kg, cc, kW); metric/imperial toggle in the UI | proposed |
 | D8 | GLB contract: metres; +Y up, +Z forward; origin on the ground midway between the axles; node names per RESEARCH §4 | proposed |
@@ -122,7 +122,7 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 
 ## M6: Showcase features
 - [ ] Hotspots from `hs_*` nodes, with text from the car JSON (innovations such as the DFV as a stressed member, ground-effect sidepods)
-- [ ] Livery switcher (KTX2 sets loaded on demand), including the 1967 green-and-yellow vs 1968 Gold Leaf Lotus 49 with tobacco branding blanked
+- [ ] Livery switcher (KTX2 sets loaded on demand), including the 1967 green-and-yellow vs 1968 Gold Leaf Lotus 49
 - [ ] Compare mode: ghost overlay aligned at the front axle, or side by side, with dimension lines (length, wheelbase, track)
 - [ ] Exploded view (offsets along vectors authored per part)
 - [ ] Wheel spin and steering; cockpit camera
@@ -155,7 +155,7 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 | R3 | Modern cars take 120–250 h each to model | buy with permission or commission; keep the modern count small |
 | R4 | Per-car stats are ambiguous (variants aggregated; F1DB has no chassis on results) | every field sourced; "variant" field; disagreements shown, not hidden |
 | R5 | Mobile memory with 2k–4k liveries | per-tier textures; KTX2; dispose on switch |
-| R6 | Trademark or tobacco complaint | blanked tobacco branding; credits page; each car can be disabled with one flag |
+| R6 | Trademark or tobacco complaint | credits page; each car can be disabled with one flag. Tobacco liveries stay as raced (user decision 2026-12-08) |
 | R7 | ~~Splat cars look inconsistent next to mesh cars~~ | n/a: splats dropped |
 
 ## Progress log
@@ -165,3 +165,4 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 - 2026-12-08: **v1 built.** Full Sketchfab sweep: 1,912 models, 1,324 whole F1 cars, 654 downloadable, 107 sharing an identical mesh with another account (66 under a different licence); see research/CATALOG.md. Viewer, timeline, stats panel, credits, infobox pipeline, download + asset tools. Downloads wait for a Sketchfab API token.
 - 2026-12-08: Downloaded and built the 15 `glb` cars (≈390 MB raw → ≈43 MB; MP4/4 3.5M tris/106 MB → 400k/2.4 MB). All checked in the viewer: orientation and scale OK after two pipeline fixes, a turntable disc under the MP4/4 and four stray meshes in the P34. **The P34 file contains a material named `2021_Lamborghini_Essenza_SCV12_CSR2_Coloured`** (CSR Racing 2, a mobile game): flagged `game-asset-names`. Mobile layout fixed (timeline no longer scrolls the page; sticky on narrow screens). Project moved to `D:\f13d`; private repo github.com/borosbence2/open-wheel-archive created and pushed (user authorised commits and pushes for this project).
 - 2026-12-08: Deployed to GitHub Pages (repo made public by the user's choice; Pages on a private repo needs a paid plan). The public site shows Sketchfab embeds for every car; `tools/manifest.ts` runs in every build so CI only lists committed models.
+- 2026-12-08: Decision: tobacco liveries are fine to present as raced. Dropped the `tobacco-livery` flag and the blanking plan (D5, M6, R6).

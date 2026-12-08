@@ -70,8 +70,7 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d08e707e8d4442469f3bfacd5d5d3441",
   "flags": [
-   "near-dup-mesh",
-   "tobacco-livery"
+   "near-dup-mesh"
   ]
  },
  "lotus-72": {
@@ -83,8 +82,7 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3b1fafbc153746aebad4a245f4acdd52",
   "flags": [
-   "volume-uploader:157",
-   "tobacco-livery"
+   "volume-uploader:157"
   ]
  },
  "mclaren-m23": {
@@ -95,9 +93,7 @@
   "authorUrl": "https://sketchfab.com/JavierVRT",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/84d1206ccc004631a6b20c018d9e3a45",
-  "flags": [
-   "tobacco-livery"
-  ]
+  "flags": []
  },
  "ferrari-312t": {
   "kind": "glb",
@@ -136,8 +132,7 @@
   "flags": [
    "watermark-site",
    "non-commercial",
-   "volume-uploader:29",
-   "tobacco-livery"
+   "volume-uploader:29"
   ]
  },
  "brabham-bt46b": {
@@ -161,9 +156,7 @@
   "authorUrl": "https://sketchfab.com/RickPG001",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bb4fe0e40ee740d38be4696c1a75a05d",
-  "flags": [
-   "tobacco-livery"
-  ]
+  "flags": []
  },
  "williams-fw14b": {
   "kind": "glb",
@@ -175,8 +168,7 @@
   "url": "https://sketchfab.com/3d-models/3f5bce9286154ac38f2010ea931a9fb2",
   "flags": [
    "dup-mesh:jordansingh2008",
-   "volume-uploader:157",
-   "tobacco-livery"
+   "volume-uploader:157"
   ]
  },
  "ferrari-f2004": {
@@ -188,8 +180,7 @@
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/827e64acecba4f008759ae30a5bfeecc",
   "flags": [
-   "volume-uploader:157",
-   "tobacco-livery"
+   "volume-uploader:157"
   ]
  },
  "brawn-bgp-001": {

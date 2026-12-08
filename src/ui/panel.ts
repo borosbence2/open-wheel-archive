@@ -8,7 +8,6 @@ const FLAG_TEXT: { [prefix: string]: string } = {
   'dup-mesh': 'Identical mesh uploaded by another account',
   'near-dup-mesh': 'Near-identical meshes uploaded by other accounts',
   'game-asset-names': 'File contains material names from a mobile racing game (CSR2)',
-  'tobacco-livery': 'Tobacco sponsor branding (to be blanked before any public release)',
   stylised: 'Stylised rather than scale-accurate',
   'rip-keyword': 'Mentions a game or sim (possible rip)',
   'watermark-site': 'Carries a third-party site watermark',
