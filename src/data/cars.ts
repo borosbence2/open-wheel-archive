@@ -19,7 +19,8 @@ const infobox = infoboxJson as unknown as { [id: string]: InfoboxEntry };
 const models = modelsJson as unknown as { [id: string]: ModelSource };
 
 const own = (o: { [k: string]: string }, k: string): string | undefined => (Object.hasOwn(o, k) ? o[k] : undefined);
-const firstLine = (s: string | undefined) => s?.split('\n')[0].replace(/\s+,/g, ',').replace(/[,;]\s*$/, '').trim();
+// Templates that render to nothing can leave stray separators: ", 90° V10" or "Tipo 051 ,".
+const firstLine = (s: string | undefined) => s?.split('\n')[0].replace(/\s+,/g, ',').replace(/^[,;\s]+|[,;\s]+$/g, '');
 
 /** One factual sentence or two from the infobox, for cars without a hand-written blurb. */
 function summary(info: InfoboxEntry | null): string {
