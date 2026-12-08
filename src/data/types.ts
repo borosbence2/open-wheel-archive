@@ -47,6 +47,9 @@ export interface ModelSource {
   /** Provenance flags carried over from the catalogue (RESEARCH.md §1.1). */
   flags: string[];
   fit?: ModelFit;
-  /** Embeddable alternative used when kind is 'glb' but the file is missing. */
-  fallbackEmbed?: boolean;
+  /**
+   * Set only when the licence clearly allows public web display (self-made, commissioned, or
+   * written permission): where that permission is recorded. Uncleared models stay local-only.
+   */
+  cleared?: string;
 }

@@ -137,7 +137,7 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 **Exit:** budgets in RESEARCH §4 are met on the target devices.
 
 ## M8: Deploy (if Q1 = public)
-- [ ] Static host plus object storage or CDN for assets; cache headers
+- [~] GitHub Pages via Actions (`.github/workflows/pages.yml`), repo made public 2026-12-08. Embeds only: third-party models are never deployed; a model ships only when it is cleared and committed on purpose (`cleared` in picks.json + a `.gitignore` negation). Asset CDN/cache headers later.
 - [ ] Turntable thumbnails and OG images rendered headlessly (Playwright)
 - [ ] Accessibility: keyboard selector, `prefers-reduced-motion` stops the auto-rotate
 
@@ -164,3 +164,4 @@ MVP, one car per era: **Alfa Romeo 158, Lotus 49, Lotus 79, McLaren MP4/4, Red B
 - 2026-12-08: No access to the real cars, so D9, the splat spike, `SplatCar` and R7 are dropped. The 1950s and 60s gap stays with self-modelling or paid models with the seller's permission. Added an optional scale-model reference item to M0.
 - 2026-12-08: **v1 built.** Full Sketchfab sweep: 1,912 models, 1,324 whole F1 cars, 654 downloadable, 107 sharing an identical mesh with another account (66 under a different licence); see research/CATALOG.md. Viewer, timeline, stats panel, credits, infobox pipeline, download + asset tools. Downloads wait for a Sketchfab API token.
 - 2026-12-08: Downloaded and built the 15 `glb` cars (≈390 MB raw → ≈43 MB; MP4/4 3.5M tris/106 MB → 400k/2.4 MB). All checked in the viewer: orientation and scale OK after two pipeline fixes, a turntable disc under the MP4/4 and four stray meshes in the P34. **The P34 file contains a material named `2021_Lamborghini_Essenza_SCV12_CSR2_Coloured`** (CSR Racing 2, a mobile game): flagged `game-asset-names`. Mobile layout fixed (timeline no longer scrolls the page; sticky on narrow screens). Project moved to `D:\f13d`; private repo github.com/borosbence2/open-wheel-archive created and pushed (user authorised commits and pushes for this project).
+- 2026-12-08: Deployed to GitHub Pages (repo made public by the user's choice; Pages on a private repo needs a paid plan). The public site shows Sketchfab embeds for every car; `tools/manifest.ts` runs in every build so CI only lists committed models.

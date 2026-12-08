@@ -30,6 +30,11 @@ export class Timeline {
     root.append(track);
   }
 
+  /** Mark which model a card will actually show ('glb' only when the file is built). */
+  setKind(id: string, kind: 'glb' | 'sketchfab' | 'none'): void {
+    this.cards.get(id)?.querySelector('.car-card-model')?.setAttribute('data-kind', kind);
+  }
+
   setActive(id: string): void {
     for (const [cid, el] of this.cards) el.classList.toggle('active', cid === id);
     // Scroll only the strip itself: scrollIntoView would also scroll the page on narrow layouts.

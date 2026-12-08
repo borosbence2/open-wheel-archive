@@ -4,14 +4,14 @@
 // v1 pipeline: dedup, prune, weld, flatten+join (fewer draw calls), simplify to the triangle
 // budget, WebP textures capped at 2048 px, meshopt geometry compression. KTX2 comes later
 // (needs KTX-Software, MILESTONES M2).
-import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { NodeIO, type Document, type Node, type Transform, type vec3 } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { dedup, flatten, getBounds, join as joinMeshes, meshopt, prune, simplify, textureCompress, weld } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 import sharp from 'sharp';
+import { writeManifest } from './manifest.ts';
 
 const TRIANGLE_BUDGET = 400_000;
 const TEXTURE_MAX = 2048;
@@ -149,13 +149,5 @@ for (const car of cars) {
   }
 }
 
-// Manifest of built cars. The app loads model.glb?v=<hash>, so a rebuild is never served stale.
-const manifest: { [car: string]: { hash: string; bytes: number } } = {};
-const carsDir = join('public', 'cars');
-for (const car of existsSync(carsDir) ? readdirSync(carsDir) : []) {
-  const file = join(carsDir, car, 'model.glb');
-  if (!existsSync(file)) continue;
-  const bytes = readFileSync(file);
-  manifest[car] = { hash: createHash('sha1').update(bytes).digest('hex').slice(0, 12), bytes: bytes.length };
-}
-if (existsSync(carsDir)) writeFileSync(join(carsDir, 'manifest.json'), JSON.stringify(manifest, null, 1));
+// The app loads model.glb?v=<hash>, so a rebuild is never served stale.
+console.error(`manifest: ${writeManifest()} car model(s)`);

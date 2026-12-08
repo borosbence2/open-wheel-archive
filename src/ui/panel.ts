@@ -105,8 +105,12 @@ export function modelCredit(m: ModelSource | null): HTMLElement {
     h('p', null, '3D model: ',
       h('a', { href: m.url, target: '_blank', rel: 'noopener' }, `"${m.name}"`), ' by ',
       h('a', { href: m.authorUrl, target: '_blank', rel: 'noopener' }, m.author),
-      `, ${m.license}`, m.kind === 'glb' ? ' (optimised for this viewer).' : ' (embedded from Sketchfab).'),
+      `, ${m.license}.`),
   );
+  if (m.cleared) {
+    p.append(h('p.muted', null, `Cleared for public display: ${m.cleared}`));
+    return p;
+  }
   const flags = m.flags.filter((f) => !f.startsWith('dup-mesh:') || !m.flags.includes('dup-mesh-licence-mismatch'));
   p.append(h('p.provenance', null, 'Provenance not verified', flags.length ? ':' : '.'));
   if (flags.length) p.append(h('ul.flags', null, ...flags.map((f) => h('li', null, flagLabel(f)))));

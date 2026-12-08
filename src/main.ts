@@ -34,7 +34,7 @@ function showEmbed(car: Car): void {
     allowfullscreen: true,
   }));
   setStatus(null);
-  stats.textContent = 'Sketchfab embed (stand-in until the model is downloaded and processed)';
+  stats.textContent = '3D view embedded from Sketchfab';
 }
 
 // Built models (tools/build-assets.ts) are local-only and gitignored, so a checkout may have none.
@@ -42,6 +42,10 @@ type Manifest = { [carId: string]: { hash: string; bytes: number } };
 const manifest: Promise<Manifest> = fetch(`${import.meta.env.BASE_URL}cars/manifest.json`, { cache: 'no-store' })
   .then((r) => (r.ok && (r.headers.get('content-type') ?? '').includes('json') ? r.json() : {}))
   .catch(() => ({}));
+
+void manifest.then((m) => {
+  for (const c of CARS) if (c.model?.kind === 'glb' && !m[c.id]) timeline.setKind(c.id, 'sketchfab');
+});
 
 async function showGlb(car: Car): Promise<void> {
   stage.dataset.mode = 'glb';

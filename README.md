@@ -42,6 +42,20 @@ either in the `SKETCHFAB_API_TOKEN` environment variable or in `~/.sketchfab-tok
 A `glb` car without a built file falls back to its Sketchfab embed, so the site works before any
 download.
 
+## Deploy
+
+Every push to `master` builds and deploys to GitHub Pages (`.github/workflows/pages.yml`):
+https://borosbence2.github.io/open-wheel-archive/
+
+Third-party models are not in the repo, so on the public site every car shows its Sketchfab embed.
+To publish a model of your own (self-made, commissioned, or bought with the seller's written OK for
+web display):
+
+1. Put its GLB at `raw/<car-id>/<any-name>/model.glb` and run `npm run assets -- <car-id>`.
+2. In `src/data/picks.json`, set the car's `kind` to `glb` and add `"cleared": "<where the permission is recorded>"`,
+   then run `node tools/apply-picks.ts`.
+3. Add `!public/cars/<car-id>/` to `.gitignore`, commit `public/cars/<car-id>/model.glb`, push.
+
 ## Licences and provenance
 
 - `raw/` and `public/cars/` are gitignored. Third-party models are never committed.

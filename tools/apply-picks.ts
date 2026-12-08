@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import type { ModelFit, ModelSource } from '../src/data/types.ts';
 
-interface Pick { uid: string; kind: 'glb' | 'sketchfab'; flags?: string[]; fit?: ModelFit }
+interface Pick { uid: string; kind: 'glb' | 'sketchfab'; flags?: string[]; fit?: ModelFit; cleared?: string }
 
 const picks: { [id: string]: Pick } = JSON.parse(readFileSync('src/data/picks.json', 'utf8'));
 const catalog: any[] = JSON.parse(readFileSync('research/catalog/sketchfab.json', 'utf8'));
@@ -24,6 +24,7 @@ for (const [id, p] of Object.entries(picks)) {
     url: m.viewerUrl.replace('/3d-models/none-', '/3d-models/'),
     flags: [...new Set([...(m.flags as string[]), ...(p.flags ?? [])])],
     ...(p.fit ? { fit: p.fit } : {}),
+    ...(p.cleared ? { cleared: p.cleared } : {}),
   };
 }
 writeFileSync('src/data/models.json', JSON.stringify(out, null, 1));

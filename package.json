@@ -5,13 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node tools/manifest.ts && tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "catalog": "node tools/sketchfab-catalog.ts",
     "cardata": "node tools/fetch-infobox.ts",
     "download": "node tools/sketchfab-download.ts",
-    "assets": "node tools/build-assets.ts"
+    "assets": "node tools/build-assets.ts",
+    "manifest": "node tools/manifest.ts"
   },
   "dependencies": {
     "three": "^0.187.0"
