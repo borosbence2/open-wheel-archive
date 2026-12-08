@@ -4,22 +4,22 @@ Generated 2026-12-08 by `npm run catalog`. Full data: [research/catalog/sketchfa
 A flag is a reason to look closer, not proof. A clean record is not proof of provenance either (RESEARCH.md §1.1).
 
 - Unique models seen: **2183**; classified as whole F1 cars: **1365**; downloadable: **673**.
-- Downloadable cars without any flag except NC: **298**.
+- Downloadable cars without any flag except NC: **289**.
 - Cars sharing an identical face count with another uploader's model: **107** (66 with a different licence).
 
 ## By decade (whole cars)
 
 | Decade | Cars | Downloadable | Downloadable, unflagged |
 |---|---|---|---|
-| 1950s | 20 | 6 | 5 |
+| 1950s | 20 | 6 | 4 |
 | 1960s | 27 | 17 | 10 |
 | 1970s | 48 | 24 | 9 |
 | 1980s | 62 | 25 | 10 |
-| 1990s | 57 | 36 | 13 |
+| 1990s | 57 | 36 | 12 |
 | 2000s | 104 | 69 | 14 |
-| 2010s | 173 | 87 | 12 |
-| 2020s | 287 | 151 | 42 |
-| unknown | 587 | 258 | 183 |
+| 2010s | 173 | 87 | 9 |
+| 2020s | 287 | 151 | 41 |
+| unknown | 587 | 258 | 180 |
 
 ## By licence (downloadable cars)
 
@@ -63,7 +63,7 @@ Generated roster entries are matched by tools/match-cars.ts instead; see researc
 
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
-| [1951 ferrari 375 f1](https://sketchfab.com/3d-models/none-9e1843d31ad54733af8e2e42bb8b7e9d) | amogusstrikesback2 | CC Attribution | ✓ | 35,245 | 2.4 | 22 |  |
+| [1951 ferrari 375 f1](https://sketchfab.com/3d-models/none-9e1843d31ad54733af8e2e42bb8b7e9d) | amogusstrikesback2 | CC Attribution | ✓ | 35,245 | 2.4 | 22 | rip-keyword |
 
 ### Mercedes-Benz W196 (1954): 9 models, 4 downloadable
 
@@ -250,7 +250,7 @@ Generated roster entries are matched by tools/match-cars.ts instead; see researc
 | Model | Account | Licence | DL | Faces | GLB MB | Likes | Flags |
 |---|---|---|---|---|---|---|---|
 | [F1 Mercedes W11 2020](https://sketchfab.com/3d-models/none-aeb8ed9bd3e24741a3b06029e8454d54) | attix84work | Editorial |  | 1,029,638 | 53.0 | 140 |  |
-| [2020 F1 Mercedes-Benz W11](https://sketchfab.com/3d-models/none-6c0e669402c34133b4b516f4ca2ba9e4) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 51,491 | 3.4 | 111 | non-commercial, dup-mesh:deepkoss11, dup-mesh-licence-mismatch, volume-uploader:30 |
+| [2020 F1 Mercedes-Benz W11](https://sketchfab.com/3d-models/none-6c0e669402c34133b4b516f4ca2ba9e4) | outpiston | CC Attribution-NonCommercial-ShareAlike | ✓ | 51,491 | 3.4 | 111 | rip-keyword, non-commercial, dup-mesh:deepkoss11, dup-mesh-licence-mismatch, volume-uploader:30 |
 | [f1 2020 W11](https://sketchfab.com/3d-models/none-26851e91dea742eb82feb00c74d8fd96) | MattDoesBlender | CC Attribution-NonCommercial-ShareAlike | ✓ | 169,508 | 16.1 | 11 | non-commercial, volume-uploader:20 |
 | [Front Wing Mercedes W11](https://sketchfab.com/3d-models/none-5ed52e81e3dc4b92b0dd3f9ba7dadf63) | fulviovigilante20 | view-only |  | 56,660 | — | 10 |  |
 | [Mercedes-AMG F1 W11 EQ Performance](https://sketchfab.com/3d-models/none-738b60da3ab54430a6d1527941e0c87b) | MattDoesBlender | CC Attribution-NonCommercial-ShareAlike | ✓ | 243,291 | 12.1 | 9 | non-commercial, volume-uploader:20 |

@@ -7,6 +7,7 @@ const FLAG_TEXT: { [prefix: string]: string } = {
   'dup-mesh-licence-mismatch': 'Same mesh uploaded elsewhere under a different licence',
   'dup-mesh': 'Identical mesh uploaded by another account',
   'near-dup-mesh': 'Near-identical meshes uploaded by other accounts',
+  reupload: 'Re-upload crediting another Sketchfab model',
   'game-asset-names': 'File contains material names from a mobile racing game (CSR2)',
   stylised: 'Stylised rather than scale-accurate',
   'rip-keyword': 'Mentions a game or sim (possible rip)',

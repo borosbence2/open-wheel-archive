@@ -17,7 +17,7 @@ const TRIANGLE_BUDGET = 400_000;
 const TEXTURE_MAX = 2048;
 
 // Names left behind by game rips (seen: a CSR2 Lamborghini material inside a Tyrrell P34).
-const GAME_NAME_RE = /csr2|assetto|forza|gran\s?turismo|\bgt7\b|rfactor|codemasters|iracing|need\s?for\s?speed|\bnfs\b|project\s?cars|automobilista/i;
+const GAME_NAME_RE = /csr2|assetto|forza|gran\s?turismo|\bgt7\b|rfactor|codemasters|iracing|need\s?for\s?speed|\bnfs\b|project\s?cars|automobilista|real\s?racing|asphalt\s?\d/i;
 
 /** Names of materials, meshes, nodes and textures that reference a game. */
 function gameNames(doc: Document): string[] {

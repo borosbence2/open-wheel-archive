@@ -17,7 +17,9 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9e1843d31ad54733af8e2e42bb8b7e9d",
-  "flags": []
+  "flags": [
+   "rip-keyword"
+  ]
  },
  "mercedes-w196": {
   "kind": "glb",
@@ -313,7 +315,9 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a5f1233b6bfe44c98838373224d6b980",
-  "flags": []
+  "flags": [
+   "rip-keyword"
+  ]
  },
  "tyrrell-007": {
   "kind": "sketchfab",
@@ -1671,6 +1675,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/4f63c579368349628e0b6d2fd5b59422",
   "flags": [
+   "reupload",
    "non-commercial"
   ]
  },
@@ -2005,7 +2010,9 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/816fc708d5d7469091f25673122cc9c3",
-  "flags": []
+  "flags": [
+   "rip-keyword"
+  ]
  },
  "mclaren-mcl32": {
   "kind": "sketchfab",
@@ -2120,6 +2127,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/73c3c2b88ef24fbca4d4e908c188ad36",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2133,6 +2141,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/1e0c67cbb9f24990990186c0c671845c",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2146,6 +2155,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/01cc0020440e4b2c9323ee46627a7849",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2159,6 +2169,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/495c06d7afd34d848d1e8a36f77705ff",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2172,6 +2183,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/7e91db14c20e410caae45cf943f2e41b",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2185,6 +2197,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/0e0e7672d9d94d959ea9dd00787c72c6",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2208,6 +2221,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/092735e3e81e48ada698e9e69e96de52",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2221,6 +2235,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/9f6e6e5830df430d9d940dacc7e12d15",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2234,6 +2249,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/b41d5f1096664601ad1f511ca4cd138f",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2261,6 +2277,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/9a908497f1674f8797264edd3c10077c",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2274,6 +2291,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/17158b9541c94d73a9b7a9da1b278955",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2287,6 +2305,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/6d5a786a32414edd9a7753181684e78f",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2300,6 +2319,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/1e395a1dbeb645febeeffe5e14adf071",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2313,6 +2333,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/3854ade7db224b3ebfd1455f5c1abcab",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2339,6 +2360,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/b298d23cf8cf4546babcbc90754589fa",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2374,6 +2396,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/2b848d08a30446b9af31da57d18ddb2c",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2387,6 +2410,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/c16d7342ac2f4115903978539d71d046",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2400,6 +2424,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/484393a6bb684101b0ec60baa0f3f46e",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]
@@ -2413,6 +2438,7 @@
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/d9bcb7c626f341bf9c3b9b74421ac028",
   "flags": [
+   "rip-keyword",
    "non-commercial",
    "volume-uploader:30"
   ]

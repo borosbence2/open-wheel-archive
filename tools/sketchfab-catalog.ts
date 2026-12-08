@@ -113,7 +113,9 @@ async function sweep(q: string, pages: number): Promise<number> {
 const F1_RE = /\b(f1|formula\s?(1|one|uno)|grand\s?prix|gp\s?car|monoposto|open[-\s]?wheel)\b/i;
 const NOT_F1_RE = /\b(mclaren f1 (gtr|lm|road)|f1 gtr|formula\s?(e|2|3|4|ford|vee|student|sae)|indy\s?car|indycar|nascar|karting?|kart|rally|lmp\d?|le mans|gt3|gte|hypercar|drone)\b/i;
 const PART_RE = /\b(steering\s?wheel|helmet|tyres?|tires?|rims?|wheel\s?(set|nut)|engine|gearbox|halo|seat|pit\s?(stop|lane|wall|crew)|garage|track|circuit|trophy|logo|cockpit only|suspension|brake|diffuser only|front wing$|rear wing$|nose\s?cone|mechanic|driver\s?(figure|model)|figurine|keychain|sign|poster|car\s?park|paddock|grandstand)\b/i;
-const RIP_RE = /\b(assetto|\bac\b|rfactor|rf2|ams2|automobilista|codemasters|ea\s?sports|f1\s?20\d\d\s?game|f1\s?2[0-5]|gran\s?turismo|gt\s?sport|gt7|forza|iracing|project\s?cars|ripped|rip|extracted|game\s?model|mod)\b/i;
+const RIP_RE = /\b(assetto|\bac\b|rfactor|rf2|ams2|automobilista|codemasters|ea\s?sports|f1\s?20\d\d\s?game|f1\s?2[0-5]|gran\s?turismo|gt\s?sport|gt7|forza|iracing|project\s?cars|ripped|rip|extracted|game\s?model|mod|real\s?racing\s?\d?|realracing\d?|asphalt[\s-]?\d+|csr\s?2|f1\s?mobile|gt\s?legends|need\s?for\s?speed)\b/i;
+// "Credits: https://sketchfab.com/3d-models/...": a re-upload of another account's model.
+const REUPLOAD_RE = /credits?\s*:?\s*https?:\/\/(www\.)?sketchfab\.com\/3d-models\//i;
 const WATERMARK_RE = /vecarz\.com/i;
 
 function classify(h: Hit): CatalogRecord {
@@ -135,6 +137,7 @@ function classify(h: Hit): CatalogRecord {
   const flags: string[] = [];
   if (RIP_RE.test(full)) flags.push('rip-keyword');
   if (WATERMARK_RE.test(full)) flags.push('watermark-site');
+  if (REUPLOAD_RE.test(h.description)) flags.push('reupload');
   if (/ai[-\s]?generated|meshy|tripo|hunyuan|trellis|rodin/i.test(full)) flags.push('ai-generated');
   if (h.license && /NoDerivs/i.test(h.license)) flags.push('no-derivatives');
   if (h.license && /NonCommercial/i.test(h.license)) flags.push('non-commercial');

@@ -1,0 +1,29 @@
+{
+ "_note": "Publishable tier, vetted 2026-12-09: open licence allowing modification, no provenance flags, not a bulk uploader, description read by hand. To publish: add a 'cleared' mechanism (MILESTONES M8/M9 next step).",
+ "publish": [
+  "mercedes-w196",
+  "mclaren-mp4-4",
+  "brawn-bgp-001",
+  "lancia-d50",
+  "mclaren-m2b",
+  "lotus-97t",
+  "mclaren-mp4-6",
+  "mclaren-mp4-17",
+  "alpine-a521",
+  "alpine-a522",
+  "sauber-c34"
+ ],
+ "excluded": {
+  "ferrari-375": "tagged realracing3: taken from Real Racing 3",
+  "mclaren-m14a": "tagged asphalt-8: taken from Asphalt 8",
+  "mclaren-mp4-31": "tagged asphalt-8: taken from Asphalt 8",
+  "lotus-e20": "re-upload crediting another Sketchfab model",
+  "red-bull-rb19": "same account uploaded 5 2023 cars in 2 months, uniform poly counts, 'mid-season livery' wording: likely F1 23 game rips",
+  "ferrari-sf-23": "same account as red-bull-rb19",
+  "alphatauri-at04": "same account as red-bull-rb19",
+  "alpine-a523": "same account as red-bull-rb19",
+  "mclaren-mcl60": "same account as red-bull-rb19",
+  "mclaren-mcl39": "wrong car: self-described original 2025 concept with MCL39-inspired livery (should be rejected from the roster)",
+  "renault-r-s-19": "'Testing Model' from a test account: no evidence of authorship"
+ }
+}
