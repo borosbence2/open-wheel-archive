@@ -1,0 +1,52 @@
+// Shared data types for the app and the tools.
+
+export interface ParsedSpecs {
+  wheelbaseMm: number | null;
+  lengthMm: number | null;
+  weightKg: number | null;
+  capacityCc: number | null;
+  powerHp: number | null;
+  races: number | null;
+  wins: number | null;
+  poles: number | null;
+  fastestLaps: number | null;
+  podiums: number | null;
+  constructorsTitles: number | null;
+  driversTitles: number | null;
+}
+
+/** One Wikipedia {{Racing car}} infobox, cleaned to plain text (src/data/infobox.json). */
+export interface InfoboxEntry {
+  title: string;
+  url: string;
+  revid: number;
+  fields: { [key: string]: string };
+  parsed: ParsedSpecs;
+}
+
+/** Orientation/scale fix-ups for a downloaded model, applied after auto-fit (see viewer/fit.ts). */
+export interface ModelFit {
+  /** Extra rotation in degrees, applied before auto-fit (XYZ order). */
+  rotateDeg?: [number, number, number];
+  /** Flip front/back if auto-fit points the nose the wrong way. */
+  flip?: boolean;
+  /** Target overall length in metres; defaults to the infobox length or an estimate from the wheelbase. */
+  lengthM?: number;
+}
+
+/** Where a car's 3D model comes from (src/data/models.json). */
+export interface ModelSource {
+  /** 'glb' = processed file in public/cars/<id>/model.glb; 'sketchfab' = Viewer API embed (stopgap). */
+  kind: 'glb' | 'sketchfab';
+  uid: string;
+  name: string;
+  author: string;
+  authorUrl: string;
+  license: string;
+  url: string;
+  /** Provenance flags carried over from the catalogue (RESEARCH.md §1.1). */
+  flags: string[];
+  fit?: ModelFit;
+  /** Embeddable alternative used when kind is 'glb' but the file is missing. */
+  fallbackEmbed?: boolean;
+}

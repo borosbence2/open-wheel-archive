@@ -1,0 +1,251 @@
+{
+ "alfa-romeo-158": {
+  "kind": "sketchfab",
+  "uid": "43c889490f4f445ea0ff58613b96e101",
+  "name": "Alfa Romeo GP Tipo 158 \"Alfetta\"",
+  "author": "Stefania.Mantovani",
+  "authorUrl": "https://sketchfab.com/Stefania.Mantovani",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/43c889490f4f445ea0ff58613b96e101",
+  "flags": []
+ },
+ "ferrari-375": {
+  "kind": "glb",
+  "uid": "9e1843d31ad54733af8e2e42bb8b7e9d",
+  "name": "1951 ferrari 375 f1",
+  "author": "amogusstrikesback2",
+  "authorUrl": "https://sketchfab.com/amogusstrikesback2",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/9e1843d31ad54733af8e2e42bb8b7e9d",
+  "flags": []
+ },
+ "mercedes-w196": {
+  "kind": "glb",
+  "uid": "bc9f149fce8d449a988e5039f4da97cd",
+  "name": "Mercedes-Benz W196",
+  "author": "The_Nuke_Remolacha",
+  "authorUrl": "https://sketchfab.com/The_Nuke_Remolacha",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bc9f149fce8d449a988e5039f4da97cd",
+  "flags": []
+ },
+ "cooper-t51": {
+  "kind": "sketchfab",
+  "uid": "5814e67541e44885be0c7b6916ed0154",
+  "name": "Cooper T51",
+  "author": "Wayne Pratt",
+  "authorUrl": "https://sketchfab.com/ebanimations",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/5814e67541e44885be0c7b6916ed0154",
+  "flags": [
+   "stylised"
+  ]
+ },
+ "brm-p261": {
+  "kind": "sketchfab",
+  "uid": "467feb32cebd4d139173cd595a0a6b31",
+  "name": "BRM P261 Racing Car Model",
+  "author": "GenusDigitise",
+  "authorUrl": "https://sketchfab.com/GenusDigitise",
+  "license": "view-only (embed)",
+  "url": "https://sketchfab.com/3d-models/467feb32cebd4d139173cd595a0a6b31",
+  "flags": []
+ },
+ "honda-ra272": {
+  "kind": "sketchfab",
+  "uid": "45aaa9774fd34af197b90c1f2c9ef577",
+  "name": "HONDA RA272 Formula 1 Car 1965",
+  "author": "Eccemania",
+  "authorUrl": "https://sketchfab.com/Eccemania",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/45aaa9774fd34af197b90c1f2c9ef577",
+  "flags": []
+ },
+ "lotus-49": {
+  "kind": "glb",
+  "uid": "d08e707e8d4442469f3bfacd5d5d3441",
+  "name": "Formula 1 || Lotus 49c",
+  "author": "dark_igorek",
+  "authorUrl": "https://sketchfab.com/dark_igorek",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/d08e707e8d4442469f3bfacd5d5d3441",
+  "flags": [
+   "near-dup-mesh",
+   "tobacco-livery"
+  ]
+ },
+ "lotus-72": {
+  "kind": "glb",
+  "uid": "3b1fafbc153746aebad4a245f4acdd52",
+  "name": "1972 Lotus 72D",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3b1fafbc153746aebad4a245f4acdd52",
+  "flags": [
+   "volume-uploader:157",
+   "tobacco-livery"
+  ]
+ },
+ "mclaren-m23": {
+  "kind": "sketchfab",
+  "uid": "84d1206ccc004631a6b20c018d9e3a45",
+  "name": "McLaren M23-4 Emerson Fittipaldi",
+  "author": "JavierVRT",
+  "authorUrl": "https://sketchfab.com/JavierVRT",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/84d1206ccc004631a6b20c018d9e3a45",
+  "flags": [
+   "tobacco-livery"
+  ]
+ },
+ "ferrari-312t": {
+  "kind": "glb",
+  "uid": "b82c13cee0d24966ae66d0324ac12054",
+  "name": "1976 Ferrari 312T",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/b82c13cee0d24966ae66d0324ac12054",
+  "flags": [
+   "dup-mesh:heynic|escuderiatelmex|F5Fury",
+   "dup-mesh-licence-mismatch",
+   "volume-uploader:157"
+  ]
+ },
+ "tyrrell-p34": {
+  "kind": "glb",
+  "uid": "3dd0b744d1c74f81b4e26d8d4bda1170",
+  "name": "Tyrrell P34 Type B - an iconic F1",
+  "author": "Mixmamo.studio:   An effortless 3D collections.",
+  "authorUrl": "https://sketchfab.com/mixmamo.studio",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3dd0b744d1c74f81b4e26d8d4bda1170",
+  "flags": [
+   "game-asset-names"
+  ]
+ },
+ "lotus-78": {
+  "kind": "glb",
+  "uid": "76965dcb6d464d188f80089f6bb7081d",
+  "name": "Lotus 78 Cosworth 1977 | www.vecarz.com",
+  "author": "vecarz",
+  "authorUrl": "https://sketchfab.com/heynic",
+  "license": "CC Attribution-NonCommercial-ShareAlike",
+  "url": "https://sketchfab.com/3d-models/76965dcb6d464d188f80089f6bb7081d",
+  "flags": [
+   "watermark-site",
+   "non-commercial",
+   "volume-uploader:29",
+   "tobacco-livery"
+  ]
+ },
+ "brabham-bt46b": {
+  "kind": "glb",
+  "uid": "18e99a321aca4670a56659b498a2236d",
+  "name": "1978 Brabham BT46B",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/18e99a321aca4670a56659b498a2236d",
+  "flags": [
+   "dup-mesh:Qwertyazzertyx|Qwertyazzertyx",
+   "volume-uploader:157"
+  ]
+ },
+ "mclaren-mp4-4": {
+  "kind": "glb",
+  "uid": "bb4fe0e40ee740d38be4696c1a75a05d",
+  "name": "McLaren MP4/4 1978",
+  "author": "Ricardo_PG",
+  "authorUrl": "https://sketchfab.com/RickPG001",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/bb4fe0e40ee740d38be4696c1a75a05d",
+  "flags": [
+   "tobacco-livery"
+  ]
+ },
+ "williams-fw14b": {
+  "kind": "glb",
+  "uid": "3f5bce9286154ac38f2010ea931a9fb2",
+  "name": "1992 Williams FW14",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3f5bce9286154ac38f2010ea931a9fb2",
+  "flags": [
+   "dup-mesh:jordansingh2008",
+   "volume-uploader:157",
+   "tobacco-livery"
+  ]
+ },
+ "ferrari-f2004": {
+  "kind": "glb",
+  "uid": "827e64acecba4f008759ae30a5bfeecc",
+  "name": "2004 Ferrari F2004",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/827e64acecba4f008759ae30a5bfeecc",
+  "flags": [
+   "volume-uploader:157",
+   "tobacco-livery"
+  ]
+ },
+ "brawn-bgp-001": {
+  "kind": "glb",
+  "uid": "fe961100dcd140fb8d8e7545cbb10bd4",
+  "name": "Brawn GP",
+  "author": "chwashere123",
+  "authorUrl": "https://sketchfab.com/chwashere123",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/fe961100dcd140fb8d8e7545cbb10bd4",
+  "flags": []
+ },
+ "red-bull-rb9": {
+  "kind": "glb",
+  "uid": "3c44792002c94d3887ebdce30cfec797",
+  "name": "Red Bull RB9",
+  "author": "JUSTGAME",
+  "authorUrl": "https://sketchfab.com/JUSTGAME",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/3c44792002c94d3887ebdce30cfec797",
+  "flags": [
+   "dup-mesh:heynic|rishuvan",
+   "dup-mesh-licence-mismatch"
+  ]
+ },
+ "mercedes-w11": {
+  "kind": "sketchfab",
+  "uid": "aeb8ed9bd3e24741a3b06029e8454d54",
+  "name": "F1 Mercedes W11 2020",
+  "author": "attix84work",
+  "authorUrl": "https://sketchfab.com/attix84work",
+  "license": "Editorial",
+  "url": "https://sketchfab.com/3d-models/aeb8ed9bd3e24741a3b06029e8454d54",
+  "flags": []
+ },
+ "red-bull-rb19": {
+  "kind": "glb",
+  "uid": "e4afe46f3aab4b23a418da06fc163821",
+  "name": "Oracle Red Bull F1 Car RB19 2023",
+  "author": "Redgrund",
+  "authorUrl": "https://sketchfab.com/redgrund",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/e4afe46f3aab4b23a418da06fc163821",
+  "flags": []
+ },
+ "mercedes-w17": {
+  "kind": "glb",
+  "uid": "b806f1e70aa343219e7158169549b97b",
+  "name": "2026 Mercedes W17",
+  "author": "Dave Love SketchFab",
+  "authorUrl": "https://sketchfab.com/Tyler_Dave",
+  "license": "CC Attribution",
+  "url": "https://sketchfab.com/3d-models/b806f1e70aa343219e7158169549b97b",
+  "flags": [
+   "dup-mesh:abuhossain844",
+   "volume-uploader:157"
+  ]
+ }
+}

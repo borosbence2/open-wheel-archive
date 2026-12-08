@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Raw downloads from third-party sites: untrusted, licence-encumbered, never deployed.
+raw/
+# Processed third-party models: local only until each one passes the provenance checklist (RESEARCH.md §1.1).
+public/cars/
+.env*
+# Run logs
+research/*.log

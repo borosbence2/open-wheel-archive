@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Open-Wheel Archive</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Open-Wheel Archive</span>
+        <span class="brand-sub">World Championship single-seaters, 1950 to today</span>
+      </div>
+      <button id="credits-btn" class="ghost">Credits</button>
+    </header>
+
+    <main class="layout">
+      <section id="stage" class="stage" data-mode="none">
+        <div id="viewport" class="viewport"></div>
+        <div id="embed" class="embed"></div>
+        <div class="stage-hud">
+          <div class="stage-heading">
+            <span id="stage-year" class="stage-year"></span>
+            <span id="stage-title" class="stage-title"></span>
+          </div>
+          <div class="stage-controls">
+            <button id="prev" class="icon" title="Previous car (←)" aria-label="Previous car">‹</button>
+            <button id="next" class="icon" title="Next car (→)" aria-label="Next car">›</button>
+            <button id="spin" class="ghost glb-only" aria-pressed="true" title="Toggle turntable">Turntable</button>
+            <button id="reset-view" class="ghost glb-only" title="Reset camera">Reset view</button>
+          </div>
+        </div>
+        <div id="stage-status" class="stage-status" hidden></div>
+        <div id="stage-progress" class="stage-progress"></div>
+        <div id="stage-stats" class="stage-stats"></div>
+      </section>
+      <aside id="panel" class="panel" aria-live="polite"></aside>
+    </main>
+
+    <nav id="timeline" class="timeline" aria-label="Cars by year"></nav>
+
+    <dialog id="credits" class="credits">
+      <div class="credits-head">
+        <h2>Credits and licences</h2>
+        <button id="credits-close" class="icon" aria-label="Close">×</button>
+      </div>
+      <div class="credits-body"></div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
