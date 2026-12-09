@@ -63,7 +63,8 @@ function renderTemplate(inner: string): string {
       return renderText(name === 'lang' ? args[1] ?? '' : args[0] ?? '');
     case 'ubl': case 'unbulleted list': case 'plainlist': case 'flatlist': case 'hlist': case 'plain list':
       return args.map(renderText).join('<br>');
-    case 'f1': return 'Formula One';
+    // {{F1|2002}} renders as the season year; bare {{F1}} as the series name.
+    case 'f1': return args[0] ? args[0] : 'Formula One';
     case 'gp': case 'f1 gp': case 'f1gp': return args.filter(Boolean).join(' ');
     default:
       return '';

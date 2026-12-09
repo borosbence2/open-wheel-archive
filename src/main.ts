@@ -5,11 +5,15 @@ import { targetLength } from './viewer/fit.ts';
 import { Timeline } from './ui/timeline.ts';
 import { renderPanel, modelCredit } from './ui/panel.ts';
 import { h, clear } from './ui/dom.ts';
+import { ViewSettings } from './ui/viewSettings.ts';
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
 const stage = $('#stage');
 const viewer = new Viewer($('#viewport'));
+const viewSettings = new ViewSettings(viewer, $('#stage'), () => current?.name ?? 'car');
+$('.stage-controls').append(viewSettings.button);
+$('#stage').append(viewSettings.panel);
 const embedHost = $('#embed');
 const status = $('#stage-status');
 const progress = $('#stage-progress');
@@ -43,7 +47,9 @@ const manifest: Promise<Manifest> = fetch(`${import.meta.env.BASE_URL}cars/manif
   .then((r) => (r.ok && (r.headers.get('content-type') ?? '').includes('json') ? r.json() : {}))
   .catch(() => ({}));
 
+const builtCars = new Set<string>();
 void manifest.then((m) => {
+  for (const id of Object.keys(m)) builtCars.add(id);
   for (const c of CARS) if (c.model?.kind === 'glb' && !m[c.id]) timeline.setKind(c.id, 'sketchfab');
 });
 
@@ -77,6 +83,9 @@ function select(id: string): void {
   document.title = `${car.name} (${car.year}) · Open-Wheel Archive`;
   timeline.setActive(car.id);
   renderPanel($('#panel'), car);
+  void manifest.then((m) => {
+    if (current === car) renderPanel($('#panel'), car, car.model?.kind === 'glb' && m[car.id] ? 'glb' : 'embed');
+  });
   $('#stage-title').textContent = car.name;
   $('#stage-year').textContent = String(car.year);
   stats.textContent = '';
@@ -102,17 +111,18 @@ function openCredits(): void {
   const body = dlg.querySelector('.credits-body')!;
   clear(body);
   body.append(
-    h('p', null, 'Specs and records are facts from Wikipedia infoboxes (each car links its article revision). Descriptions are original. ',
+    h('p', null, 'Specs and records are facts from Wikipedia infoboxes (each car links its article revision). Seasons, drivers and titles come from F1DB (CC BY 4.0). Descriptions are original or generated from those facts. ',
       'Team, sponsor and championship names and marks belong to their owners; this is a non-commercial fan project with no affiliation.'),
-    ...CARS.filter((c) => c.model).map((c) => h('div.credits-car', null, h('h3', null, `${c.name} (${c.year})`), modelCredit(c.model))),
+    ...CARS.filter((c) => c.model).map((c) => h('div.credits-car', null, h('h3', null, `${c.name} (${c.year})`), modelCredit(c.model, builtCars.has(c.id) ? 'glb' : 'embed'))),
   );
   dlg.showModal();
 }
 
 window.addEventListener('hashchange', () => select(location.hash.replace(/^#\/?/, '')));
 window.addEventListener('keydown', (e) => {
-  if ((e.target as HTMLElement).closest('input, textarea, dialog[open]')) return;
+  if ((e.target as HTMLElement | null)?.closest?.('input, textarea, dialog[open]')) return;
   if (e.key === '/') { e.preventDefault(); search.focus(); return; }
+  if (viewer.navMode === 'fly') return;
   if (e.key === 'ArrowRight') step(1);
   if (e.key === 'ArrowLeft') step(-1);
 });
@@ -127,14 +137,24 @@ $('#credits-btn').addEventListener('click', openCredits);
 
 const search = $('#search') as HTMLInputElement;
 search.placeholder = `Search ${CARS.length} cars: name, team or year`;
-search.addEventListener('input', () => timeline.filter(search.value));
+const champions = $('#champions');
+const championIds = new Set(CARS.filter((c) => c.champion).map((c) => c.id));
+let championsOnly = false;
+const applyFilter = () => timeline.filter(search.value, championsOnly ? championIds : undefined);
+champions.textContent = `Title winners (${championIds.size})`;
+champions.addEventListener('click', () => {
+  championsOnly = !championsOnly;
+  champions.setAttribute('aria-pressed', String(championsOnly));
+  applyFilter();
+});
+search.addEventListener('input', applyFilter);
 search.addEventListener('keydown', (e) => {
   if (e.key === 'Enter') {
-    const first = timeline.filter(search.value)[0];
+    const first = applyFilter()[0];
     if (first) location.hash = `#/${first}`;
   } else if (e.key === 'Escape') {
     search.value = '';
-    timeline.filter('');
+    applyFilter();
     search.blur();
   }
 });

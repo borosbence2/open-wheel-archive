@@ -44,6 +44,8 @@ export interface ModelSource {
   authorUrl: string;
   license: string;
   url: string;
+  /** Sketchfab preview image (their CDN), for timeline cards. */
+  thumb?: string;
   /** Provenance flags carried over from the catalogue (RESEARCH.md §1.1). */
   flags: string[];
   fit?: ModelFit;
@@ -52,4 +54,16 @@ export interface ModelSource {
    * written permission): where that permission is recorded. Uncleared models stay local-only.
    */
   cleared?: string;
+}
+
+/** Per-car facts joined from F1DB (src/data/f1db.json, written by tools/f1db.ts). */
+export interface F1dbCar {
+  chassis: string[];
+  seasons: number[];
+  /** Seasons where the entry also ran other chassis: drivers and titles there are shared. */
+  shared: number[];
+  entrants: string[];
+  drivers: Array<{ name: string; seasons: number[] }>;
+  constructorsTitles: number[];
+  driversTitles: Array<{ year: number; name: string }>;
 }

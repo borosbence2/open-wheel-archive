@@ -44,6 +44,7 @@ node tools/sketchfab-catalog.ts --extra research/wiki-f1-cars.json   # search Sk
 node tools/match-cars.ts                                 # models ↔ cars, ranked candidates → research/car-matches.json
 node tools/extend-roster.ts                              # review.json decisions → src/data/roster-extra.json + picks
 npm run cardata && node tools/apply-picks.ts && npm run download && npm run assets
+node tools/f1db.ts                                       # seasons, drivers, titles per car from F1DB (raw/f1db/f1db.json)
 ```
 
 Curated cars live in `src/data/roster.ts` with hand-written blurbs; generated ones in
@@ -60,14 +61,19 @@ download.
 Every push to `master` builds and deploys to GitHub Pages (`.github/workflows/pages.yml`):
 https://borosbence2.github.io/open-wheel-archive/
 
-Third-party models are not in the repo, so on the public site every car shows its Sketchfab embed.
-To publish a model of your own (self-made, commissioned, or bought with the seller's written OK for
-web display):
+Only **cleared** models are in the repo and on the public site; every other car shows its Sketchfab
+embed. A model is cleared in `src/data/cleared.json` (car id, model uid, and a note on why its licence
+allows public display). `node tools/apply-picks.ts` applies the clearance only while the pick still
+points at that exact model, and rewrites the `.gitignore` allow-list so exactly those cars' built
+GLBs are committed. Then build (`npm run assets -- <car-id>`), commit `public/cars/<car-id>/model.glb`
+and push. The current 11 cleared cars and the vetting criteria are in `research/publish-tier.json`.
 
-1. Put its GLB at `raw/<car-id>/<any-name>/model.glb` and run `npm run assets -- <car-id>`.
-2. In `src/data/picks.json`, set the car's `kind` to `glb` and add `"cleared": "<where the permission is recorded>"`,
-   then run `node tools/apply-picks.ts`.
-3. Add `!public/cars/<car-id>/` to `.gitignore`, commit `public/cars/<car-id>/model.glb`, push.
+## Viewer options
+
+The **View** button (cars shown in the site's own viewer) offers orbit or first-person navigation
+(drag to look, WASD/arrows, Q/E, Shift, Esc), lighting and background presets, exposure, depth of
+field (click the car to focus), ambient occlusion, bloom, vignette, clay and wireframe inspection,
+screenshot and fullscreen. Settings persist in the browser. Embedded cars use Sketchfab's own viewer.
 
 ## Licences and provenance
 
@@ -76,4 +82,5 @@ web display):
   catalogue's provenance flags, such as an identical mesh under another account or a game-rip
   keyword. **No model here has had its provenance verified** (see RESEARCH.md §1.1). Check each
   one before any public deployment. Liveries are shown as raced, tobacco sponsors included.
-- Specs and records are facts from Wikipedia infoboxes; descriptions are original.
+- Specs and records are facts from Wikipedia infoboxes; seasons, drivers and titles come from
+  [F1DB](https://github.com/f1db/f1db) (CC BY 4.0); descriptions are original or generated from those facts.

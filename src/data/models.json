@@ -7,6 +7,7 @@
   "authorUrl": "https://sketchfab.com/Stefania.Mantovani",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/43c889490f4f445ea0ff58613b96e101",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": []
  },
  "ferrari-375": {
@@ -17,6 +18,7 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9e1843d31ad54733af8e2e42bb8b7e9d",
+  "thumb": "https://media.sketchfab.com/models/9e1843d31ad54733af8e2e42bb8b7e9d/thumbnails/8d54cea83f514156af0193bfec1b7a5f/47c492955a5e49a5a98081bd4e00fbb2.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -29,7 +31,9 @@
   "authorUrl": "https://sketchfab.com/The_Nuke_Remolacha",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bc9f149fce8d449a988e5039f4da97cd",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/bc9f149fce8d449a988e5039f4da97cd/thumbnails/d7e27031b40b4dfc8ed39605f50d09f4/8cf4d636eed44ef29a94983fb4a44bc4.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "cooper-t51": {
   "kind": "sketchfab",
@@ -39,6 +43,7 @@
   "authorUrl": "https://sketchfab.com/ebanimations",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/5814e67541e44885be0c7b6916ed0154",
+  "thumb": "https://media.sketchfab.com/models/5814e67541e44885be0c7b6916ed0154/thumbnails/bf1952f7a8fd46dfafe420ebdaedc49c/f9bac3678aac421aa1e038fa2f0ee678.jpeg",
   "flags": [
    "stylised"
   ]
@@ -51,6 +56,7 @@
   "authorUrl": "https://sketchfab.com/GenusDigitise",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/467feb32cebd4d139173cd595a0a6b31",
+  "thumb": "https://media.sketchfab.com/models/467feb32cebd4d139173cd595a0a6b31/thumbnails/1815d2ea62ca42a9ac1cac98c56c0035/25a55b643a41476e831080063a8da7ac.jpeg",
   "flags": []
  },
  "honda-ra272": {
@@ -61,6 +67,7 @@
   "authorUrl": "https://sketchfab.com/Eccemania",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/45aaa9774fd34af197b90c1f2c9ef577",
+  "thumb": "https://media.sketchfab.com/models/45aaa9774fd34af197b90c1f2c9ef577/thumbnails/49cf40a5d8aa4596a8774d7744762a18/15b169b8dbd644a9853ad51e67e3eb85.jpeg",
   "flags": []
  },
  "lotus-49": {
@@ -71,6 +78,7 @@
   "authorUrl": "https://sketchfab.com/dark_igorek",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d08e707e8d4442469f3bfacd5d5d3441",
+  "thumb": "https://media.sketchfab.com/models/d08e707e8d4442469f3bfacd5d5d3441/thumbnails/9f0a1fa1f7f34fb9bd502ca7ee8e97f4/169dcb8741f74587a41c5f752e98b9a2.jpeg",
   "flags": [
    "near-dup-mesh"
   ]
@@ -83,6 +91,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3b1fafbc153746aebad4a245f4acdd52",
+  "thumb": "https://media.sketchfab.com/models/3b1fafbc153746aebad4a245f4acdd52/thumbnails/739346847c164b7db172d2387e0c8f68/14e05d4935754a6cbd524905b100a6d3.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -95,6 +104,7 @@
   "authorUrl": "https://sketchfab.com/JavierVRT",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/84d1206ccc004631a6b20c018d9e3a45",
+  "thumb": "https://media.sketchfab.com/models/84d1206ccc004631a6b20c018d9e3a45/thumbnails/29888971745842d59817aeda6877a55a/55ad36b049284bec911ec3502f8e5087.jpeg",
   "flags": []
  },
  "ferrari-312t": {
@@ -105,6 +115,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/b82c13cee0d24966ae66d0324ac12054",
+  "thumb": "https://media.sketchfab.com/models/b82c13cee0d24966ae66d0324ac12054/thumbnails/edbe5677b4184d5aa4766e5de28f141c/b0340e953212413abe6b413142cf9752.jpeg",
   "flags": [
    "dup-mesh:F5Fury|heynic|escuderiatelmex",
    "dup-mesh-licence-mismatch",
@@ -119,6 +130,7 @@
   "authorUrl": "https://sketchfab.com/mixmamo.studio",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3dd0b744d1c74f81b4e26d8d4bda1170",
+  "thumb": "https://media.sketchfab.com/models/3dd0b744d1c74f81b4e26d8d4bda1170/thumbnails/e5cdec6ce3e346528d6a9d68b505cabe/5e58571e594d4a4c98ab60e82935ba37.jpeg",
   "flags": [
    "game-asset-names"
   ]
@@ -131,6 +143,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/76965dcb6d464d188f80089f6bb7081d",
+  "thumb": "https://media.sketchfab.com/models/76965dcb6d464d188f80089f6bb7081d/thumbnails/0bf6b67dcc8649bb926e1b025e3c2b2b/696e6ff9adf54e8a9c2e102e7064ca85.jpeg",
   "flags": [
    "watermark-site",
    "non-commercial",
@@ -145,6 +158,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/18e99a321aca4670a56659b498a2236d",
+  "thumb": "https://media.sketchfab.com/models/18e99a321aca4670a56659b498a2236d/thumbnails/1587220b08834fb49de8e1201c23aa66/505e16d79ef84c3f8ee203709484722e.jpeg",
   "flags": [
    "dup-mesh:Qwertyazzertyx|Qwertyazzertyx",
    "volume-uploader:163"
@@ -158,7 +172,9 @@
   "authorUrl": "https://sketchfab.com/RickPG001",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bb4fe0e40ee740d38be4696c1a75a05d",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/bb4fe0e40ee740d38be4696c1a75a05d/thumbnails/bd37d17f11ef4b66990e35c05cf7467c/827b67e10aca428791ceb35eb6c3a62c.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "williams-fw14b": {
   "kind": "glb",
@@ -168,6 +184,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3f5bce9286154ac38f2010ea931a9fb2",
+  "thumb": "https://media.sketchfab.com/models/3f5bce9286154ac38f2010ea931a9fb2/thumbnails/e5423e9f5b8f4a9e875fd4db5ad2dc23/d7f5bf14b5df44daa7808245d6a7e643.jpeg",
   "flags": [
    "dup-mesh:jordansingh2008",
    "volume-uploader:163"
@@ -181,6 +198,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/827e64acecba4f008759ae30a5bfeecc",
+  "thumb": "https://media.sketchfab.com/models/827e64acecba4f008759ae30a5bfeecc/thumbnails/03e00d94365242d5b40bb3a4aeb0cd5a/6c283822e4904a3a9191ff5bbba1e4bd.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -193,7 +211,9 @@
   "authorUrl": "https://sketchfab.com/chwashere123",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/fe961100dcd140fb8d8e7545cbb10bd4",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/fe961100dcd140fb8d8e7545cbb10bd4/thumbnails/87ef488bf96d44159e6bde288336d8a3/ff3850e463014ae6b16cfac78643d815.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "red-bull-rb9": {
   "kind": "glb",
@@ -203,6 +223,7 @@
   "authorUrl": "https://sketchfab.com/JUSTGAME",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3c44792002c94d3887ebdce30cfec797",
+  "thumb": "https://media.sketchfab.com/models/3c44792002c94d3887ebdce30cfec797/thumbnails/cf2a448f276f44aea102fa60890e46f8/271495dff1e548da8442e00cef2a13bf.jpeg",
   "flags": [
    "dup-mesh:heynic|rishuvan",
    "dup-mesh-licence-mismatch"
@@ -216,6 +237,7 @@
   "authorUrl": "https://sketchfab.com/attix84work",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/aeb8ed9bd3e24741a3b06029e8454d54",
+  "thumb": "https://media.sketchfab.com/models/aeb8ed9bd3e24741a3b06029e8454d54/thumbnails/35958f5a37e8481390d22733c340a696/383bdf610db9465d9ceebb1c76113b15.jpeg",
   "flags": []
  },
  "red-bull-rb19": {
@@ -226,6 +248,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e4afe46f3aab4b23a418da06fc163821",
+  "thumb": "https://media.sketchfab.com/models/e4afe46f3aab4b23a418da06fc163821/thumbnails/bc90275decbb4148a04facb0039f3c60/fa1d1c8d38b441a9b40f21d1b3f692b3.jpeg",
   "flags": []
  },
  "mercedes-w17": {
@@ -236,6 +259,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/b806f1e70aa343219e7158169549b97b",
+  "thumb": "https://media.sketchfab.com/models/b806f1e70aa343219e7158169549b97b/thumbnails/179137beeb2d48ea87c15ac836a6b790/0a841d2af7b84a7c86a755698bac34af.jpeg",
   "flags": [
    "dup-mesh:abuhossain844",
    "volume-uploader:163"
@@ -249,7 +273,9 @@
   "authorUrl": "https://sketchfab.com/prudence",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/454ed3d581ac4f929ff34022afa4c662",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/454ed3d581ac4f929ff34022afa4c662/thumbnails/79a12276336a4ea881e110f7a3c68ac3/4784abe22626415c93816393b4679537.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "lotus-16": {
   "kind": "glb",
@@ -259,6 +285,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d468d0cabfbb48438d3d345839ccdf2c",
+  "thumb": "https://media.sketchfab.com/models/d468d0cabfbb48438d3d345839ccdf2c/thumbnails/7a2b8d1f82324337a638e5838d00d0d4/95baa4c25b6c451baad5c388561d30a2.jpeg",
   "flags": [
    "rip-keyword",
    "watermark-site",
@@ -273,6 +300,7 @@
   "authorUrl": "https://sketchfab.com/guit0",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/e74946714ef3463dafa2358914a38b08",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": []
  },
  "mclaren-m2b": {
@@ -283,7 +311,9 @@
   "authorUrl": "https://sketchfab.com/547330",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/50782e6acefd46c7880c218f5059ac36",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/50782e6acefd46c7880c218f5059ac36/thumbnails/06a07ba6adaf4fff88436c19b0e9740c/826007f922494b4482851cfadde8c757.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "ferrari-312": {
   "kind": "glb",
@@ -293,6 +323,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/105683345dbb441a8b28b71b713f2110",
+  "thumb": "https://media.sketchfab.com/models/105683345dbb441a8b28b71b713f2110/thumbnails/913c6de4bb2648a29c727f0c443af781/65375e1382d24ef5b2d1a7f0f690758e.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -305,6 +336,7 @@
   "authorUrl": "https://sketchfab.com/billydanuarta4",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/3ac4605d74ba4f798d9b346a8db338af",
+  "thumb": "https://media.sketchfab.com/models/3ac4605d74ba4f798d9b346a8db338af/thumbnails/da33720b93b9412d864163b1176647e1/f0507c0e310f4748879d59a4a20f8d1a.jpeg",
   "flags": []
  },
  "mclaren-m14a": {
@@ -315,6 +347,7 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a5f1233b6bfe44c98838373224d6b980",
+  "thumb": "https://media.sketchfab.com/models/a5f1233b6bfe44c98838373224d6b980/thumbnails/c4f586073ac74cf79ee61bf2859606cd/70f2e9f1c0414dd5a35c28be20d5a03e.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -327,6 +360,7 @@
   "authorUrl": "https://sketchfab.com/JavierVRT",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/dbc3136510d04d2ba6cdf95dfce78783",
+  "thumb": "https://media.sketchfab.com/models/dbc3136510d04d2ba6cdf95dfce78783/thumbnails/ac774da3990741ce91779a593dbf377a/f492f0578a944d39a9f8eda6927194a8.jpeg",
   "flags": []
  },
  "brabham-bt44": {
@@ -337,6 +371,7 @@
   "authorUrl": "https://sketchfab.com/jdaniel_gz",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/1f39393270274ad5bb1b5a8af52e0cf6",
+  "thumb": "https://media.sketchfab.com/models/1f39393270274ad5bb1b5a8af52e0cf6/thumbnails/954dcb1d14334faeac38f43db3fb1f39/720x405.jpeg",
   "flags": []
  },
  "williams-fw07": {
@@ -347,6 +382,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/db7dece06d8b410d8ac923cff93eca28",
+  "thumb": "https://media.sketchfab.com/models/db7dece06d8b410d8ac923cff93eca28/thumbnails/472c8679ae444e04a27c3ae04bd7bd6b/897917daf2364803bf2de1e6bf827f47.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -359,6 +395,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/ba25a83f5f6c4380bb382f5e0fe6cf5f",
+  "thumb": "https://media.sketchfab.com/models/ba25a83f5f6c4380bb382f5e0fe6cf5f/thumbnails/d57b028de3df46fea0f9395ef7c533e6/2c2ad7c2c4794c6ab28ac0fd8f49caff.jpeg",
   "flags": [
    "watermark-site",
    "non-commercial",
@@ -373,6 +410,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/f277a80464364931be6ae4ac0b52c311",
+  "thumb": "https://media.sketchfab.com/models/f277a80464364931be6ae4ac0b52c311/thumbnails/3302c4fe995842e993d2d956c22cb5cd/591c6df2ea1440c68d7c0cd85c22352f.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -385,6 +423,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/85f35e105d8341b5a04d92e6fe29f030",
+  "thumb": "https://media.sketchfab.com/models/85f35e105d8341b5a04d92e6fe29f030/thumbnails/6b52e2a020cb4adcab22e59787e540c5/d92b6d43428b4577934566e8927a6046.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -397,6 +436,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/87836e8c9be54299b44f73c0e5546606",
+  "thumb": "https://media.sketchfab.com/models/87836e8c9be54299b44f73c0e5546606/thumbnails/3c5aa29db35d4180ba73d3c0fee867a7/1ae5f6ae3be747afad5eb9abf2202090.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -409,6 +449,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/fb5eb650f4584192bf7d6b25d39d3688",
+  "thumb": "https://media.sketchfab.com/models/fb5eb650f4584192bf7d6b25d39d3688/thumbnails/85059db3e78345548333c91b54dd0ca0/e34347e7f1b24a6d970160031559196c.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -421,6 +462,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/714feca6bee448ee8aae33b8a25495c5",
+  "thumb": "https://media.sketchfab.com/models/714feca6bee448ee8aae33b8a25495c5/thumbnails/94c5f6e65c3b4b949a4bb51d9c939135/ffc241d5cdb3435e8179c77ba51ab018.jpeg",
   "flags": [
    "watermark-site",
    "volume-uploader:29"
@@ -434,7 +476,9 @@
   "authorUrl": "https://sketchfab.com/polygora",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a7abd20ad2704fdc8149b265fdca9e57",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/a7abd20ad2704fdc8149b265fdca9e57/thumbnails/976cd8f1d70d46fe803f4d9493d86ab3/2823da47f8c74f8181e6302586e1bc4b.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "lotus-98t": {
   "kind": "sketchfab",
@@ -444,6 +488,7 @@
   "authorUrl": "https://sketchfab.com/Tiaan.Pretorius",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/f46eed62ec6f4027b358330ed8edb798",
+  "thumb": "https://media.sketchfab.com/models/f46eed62ec6f4027b358330ed8edb798/thumbnails/6403c772db684285bf4676aa5d5c23dc/32c66279170e46bc887722b9ab80c720.jpeg",
   "flags": []
  },
  "tyrrell-015": {
@@ -454,6 +499,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/17fa9b71321647bf99545328bd1e0ddd",
+  "thumb": "https://media.sketchfab.com/models/17fa9b71321647bf99545328bd1e0ddd/thumbnails/5561ae77182a48cfad8cf71f062dc28a/0119ed1780a5430cb9f39589034f5f89.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -466,6 +512,7 @@
   "authorUrl": "https://sketchfab.com/debastiani89",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/e6559ecd24ac474787092bf3a5a67012",
+  "thumb": "https://media.sketchfab.com/models/e6559ecd24ac474787092bf3a5a67012/thumbnails/68fe3e1320c4408e825678ac287e548d/1571feb0a67b4283a409a76fe16067f5.jpeg",
   "flags": []
  },
  "benetton-b188": {
@@ -476,6 +523,7 @@
   "authorUrl": "https://sketchfab.com/maikchaos",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/11c25ee49b204ed7b6459a89274a3c08",
+  "thumb": "https://media.sketchfab.com/models/11c25ee49b204ed7b6459a89274a3c08/thumbnails/f91897f4a04d4bd698e59db0438ef1a7/1348f56e60c44862adc1b850367d8b66.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -488,6 +536,7 @@
   "authorUrl": "https://sketchfab.com/dark_igorek",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3059d4532ecd48ca8da41e1cac971f22",
+  "thumb": "https://media.sketchfab.com/models/3059d4532ecd48ca8da41e1cac971f22/thumbnails/092a523c073c45f686413f0502c311e4/1471a67f8e6e496ea4c4e41b83621a8c.jpeg",
   "flags": [
    "dup-mesh:heynic"
   ]
@@ -500,6 +549,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/058b376937df4eb88193f3024bf6455d",
+  "thumb": "https://media.sketchfab.com/models/058b376937df4eb88193f3024bf6455d/thumbnails/85e5460dd6c04856bac77ddaed333f41/a44d4f312d7447d09c6e4a3153b2e009.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -512,6 +562,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/60f11f4cfb25422b9bb6c8a7b72c4444",
+  "thumb": "https://media.sketchfab.com/models/60f11f4cfb25422b9bb6c8a7b72c4444/thumbnails/0272007d4ec7422c9eea4ed7fb93d737/9722152c7d9041d98ca063b9e9da6699.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -524,7 +575,9 @@
   "authorUrl": "https://sketchfab.com/hwong9000",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/47ead8639cc84630bd2f98b34c646c25",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/47ead8639cc84630bd2f98b34c646c25/thumbnails/8b283f1d5d7f4d3dab0b38042475a64e/c3449ab06cb9438da29f76e608509c02.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "jordan-191": {
   "kind": "glb",
@@ -534,6 +587,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/5202bca7872d403888c595a84dc0776f",
+  "thumb": "https://media.sketchfab.com/models/5202bca7872d403888c595a84dc0776f/thumbnails/de38997cfdf340ec91baffc1e2058861/72b8dc1dd12f49c7861ebb60645c2335.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -546,6 +600,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bff5ac39599f4927b55d7a4b54b56938",
+  "thumb": "https://media.sketchfab.com/models/bff5ac39599f4927b55d7a4b54b56938/thumbnails/6c343a59a49246ac861f559cd4d56e47/d176001ffbf14e56a296ddd49915edb2.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -558,6 +613,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/0522b7ead6d148cab7c9970c48e1c198",
+  "thumb": "https://media.sketchfab.com/models/0522b7ead6d148cab7c9970c48e1c198/thumbnails/17f53f8cb4484043949dd4c7a5b99152/a101f7c3e92744faa1e5c716d14b37fb.jpeg",
   "flags": [
    "rip-keyword",
    "volume-uploader:21"
@@ -571,6 +627,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9f0e3609278143dd908e52305cca475f",
+  "thumb": "https://media.sketchfab.com/models/9f0e3609278143dd908e52305cca475f/thumbnails/4f925b30ca2a42e5b03c69ced6e3fa8a/76462112588b4a88b0d6f324e7f30a08.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -583,6 +640,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/55056ddc80ff4da7be35ff0c79953c34",
+  "thumb": "https://media.sketchfab.com/models/55056ddc80ff4da7be35ff0c79953c34/thumbnails/5554c0d5273f47f6bcaa2c38d4b8b1aa/3f4f3c1b8fdd4b1c9a89f2178aa547b7.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -595,6 +653,7 @@
   "authorUrl": "https://sketchfab.com/GRIP420",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ba86f97de7184b6b836458815897156f",
+  "thumb": "https://media.sketchfab.com/models/ba86f97de7184b6b836458815897156f/thumbnails/a2622cb7986045f6b4811ce2ab86f406/821cc8100cf3465fa281949ab47624dc.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -607,6 +666,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/05d456e841884e9c87326b68844a483d",
+  "thumb": "https://media.sketchfab.com/models/05d456e841884e9c87326b68844a483d/thumbnails/9afdff46244a419da07b208ad51d258d/405b0a5c30d144d7bc35e82e11013081.jpeg",
   "flags": [
    "volume-uploader:21"
   ]
@@ -619,6 +679,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/b484d18bf1de40f5b664e30ac5e55efa",
+  "thumb": "https://media.sketchfab.com/models/b484d18bf1de40f5b664e30ac5e55efa/thumbnails/ad74b0c7b608481991c24ff6234af0ac/d1c8f4fc9f424201b2b0534736ca9d6d.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -631,6 +692,7 @@
   "authorUrl": "https://sketchfab.com/Kefla",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/837cde571cdb472e8ad172ce16e8dbd0",
+  "thumb": "https://media.sketchfab.com/models/837cde571cdb472e8ad172ce16e8dbd0/thumbnails/d487f190426747bcbe35412a663da67b/79196690b7094221be2adac080d23200.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -643,6 +705,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/19831266941a4a7697fe29a3f9154e47",
+  "thumb": "https://media.sketchfab.com/models/19831266941a4a7697fe29a3f9154e47/thumbnails/b6eb55c9b9b048198238943cdeffb27a/4e11d6b4efdd463b8fcb1a10f321e1cc.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -655,6 +718,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d4747f8373a6405aa8d5d187a05fee76",
+  "thumb": "https://media.sketchfab.com/models/d4747f8373a6405aa8d5d187a05fee76/thumbnails/1679979b6a63452aad218f8592ea7f1a/f29e37b9b85e4e3ba955c7c6933548e2.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -667,6 +731,7 @@
   "authorUrl": "https://sketchfab.com/GuillaumeDGNS",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/784e13838ce749f799fd1216fd11f67c",
+  "thumb": "https://media.sketchfab.com/models/784e13838ce749f799fd1216fd11f67c/thumbnails/8a333f973f524102bf24066ae3f087a4/c12cd91c656544deb31b0d26aab97746.jpeg",
   "flags": []
  },
  "mclaren-mp4-12": {
@@ -677,6 +742,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/08f50f9c28624a63b772a7a1d1f49b60",
+  "thumb": "https://media.sketchfab.com/models/08f50f9c28624a63b772a7a1d1f49b60/thumbnails/49ddba55c7e54469acfba3a73d5fb6b1/ef4ef6b823a5429596fe5fe77026909b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -689,6 +755,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9d5de03c27ee42f498245e810f87af9c",
+  "thumb": "https://media.sketchfab.com/models/9d5de03c27ee42f498245e810f87af9c/thumbnails/80af7d3f5493406f89329b599bbddbbd/492e2b58294c44c1bd89a85a23876f5d.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -701,6 +768,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/47fdc5f77e7b4f2591d4156f5181b08a",
+  "thumb": "https://media.sketchfab.com/models/47fdc5f77e7b4f2591d4156f5181b08a/thumbnails/e32339d55f3f41cdb308e49deaad0700/85fc9956fbcf4ce8837143a7ef20efe4.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -713,6 +781,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/cd7fd55dc6794479b25c155760d44068",
+  "thumb": "https://media.sketchfab.com/models/cd7fd55dc6794479b25c155760d44068/thumbnails/54892a0942e24f4791aed635e5a6bf4a/ef12afe99a144ff2b88b8069c53fc089.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -726,6 +795,7 @@
   "authorUrl": "https://sketchfab.com/ricardokakazu",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/eb47fd8f39954d619b935746445a83e2",
+  "thumb": "https://media.sketchfab.com/models/eb47fd8f39954d619b935746445a83e2/thumbnails/eb7217f61f764c18b7c218f60e93951b/049fe400724647fab45539c5e054f258.jpeg",
   "flags": []
  },
  "ferrari-f1-2000": {
@@ -736,6 +806,7 @@
   "authorUrl": "https://sketchfab.com/aeroux",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e0487ddba7af48d29f4fac63cba3a838",
+  "thumb": "https://media.sketchfab.com/models/e0487ddba7af48d29f4fac63cba3a838/thumbnails/0596f1136978474f8fef118f4ff5f72d/d6adff02f0844489804b504485f1472c.jpeg",
   "flags": []
  },
  "jordan-ej11": {
@@ -746,6 +817,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/c0c761df6f2244aa9f5936cfef02163f",
+  "thumb": "https://media.sketchfab.com/models/c0c761df6f2244aa9f5936cfef02163f/thumbnails/0a98689b6e9846dbbb37d9b81bad206e/1f6f31200ebc42bdbdb245eac53499d4.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -758,6 +830,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/185cc98fe27049d7bc73a395582f1ba7",
+  "thumb": "https://media.sketchfab.com/models/185cc98fe27049d7bc73a395582f1ba7/thumbnails/dd7f2cf7e95a4c81af35499e338177f6/241db20a64d9471496948c9875c67f40.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -770,6 +843,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ferrari-f2001-dafd84748fa44e49bc2bbe9411b52ac6",
+  "thumb": "https://media.sketchfab.com/models/dafd84748fa44e49bc2bbe9411b52ac6/thumbnails/14109d9307b04ce8ad906ff790eff9d7/c02b2e742340484da29da827bb403e3b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -782,7 +856,9 @@
   "authorUrl": "https://sketchfab.com/Metazeon",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/fa0e3c2d037e4256811b03595333083f",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/fa0e3c2d037e4256811b03595333083f/thumbnails/1a1a0ac3993e4618805176bbecfa1749/af9d3c713ec04fa8a36b9f3c114199e0.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (own photogrammetry scan; no duplicate-mesh, game or re-upload signs)."
  },
  "ferrari-f2002": {
   "kind": "glb",
@@ -792,6 +868,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/cf638e7ccd4d42a4bcfdbd4de7eaeddf",
+  "thumb": "https://media.sketchfab.com/models/cf638e7ccd4d42a4bcfdbd4de7eaeddf/thumbnails/064143f010384e638930dd6492237309/41fb147545a941d28c3c5a404e28f1b9.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -804,6 +881,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/126f423e5bda4361b274bc9e974e5770",
+  "thumb": "https://media.sketchfab.com/models/126f423e5bda4361b274bc9e974e5770/thumbnails/41e9b0ad7c6d4b19b963906132222795/cfe00092f9e1462abffe7ac8c592c430.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -816,6 +894,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bc7a8682038c46c8adc975f38d3da0d2",
+  "thumb": "https://media.sketchfab.com/models/bc7a8682038c46c8adc975f38d3da0d2/thumbnails/db31554cf745432ca31a11105f3ef7e4/dc8ab92f500b4d15b41b9ed64ce8d284.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -828,6 +907,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/cbe7eb771ead4589adc2ff3264275a00",
+  "thumb": "https://media.sketchfab.com/models/cbe7eb771ead4589adc2ff3264275a00/thumbnails/8b8d33b23b8942d4ab39ef0f4a427552/dd98105b151e49678dc6aa6217a9dc9e.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -840,6 +920,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bce93554b3dd46ed9e80b79d299d10b6",
+  "thumb": "https://media.sketchfab.com/models/bce93554b3dd46ed9e80b79d299d10b6/thumbnails/5901ebb90ffe417e8ca463ce7febe72e/b472fc5ac0884c3689db33017ca5ed7b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -852,6 +933,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/dc15caec6e864c189749376186a3740f",
+  "thumb": "https://media.sketchfab.com/models/dc15caec6e864c189749376186a3740f/thumbnails/2832762e3b4e4787815e43377d3afb5d/389c95086f214f63bc9bdaeae1549354.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -864,6 +946,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/c092255c5031416e82b6f6c3ef79c2b1",
+  "thumb": "https://media.sketchfab.com/models/c092255c5031416e82b6f6c3ef79c2b1/thumbnails/10e278748ac94e989b6761316bae5074/b3d69ec631c34f3a8072c25c1c4f421e.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -876,6 +959,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/1c441316437d43e3b9a4f1b65c0e1547",
+  "thumb": "https://media.sketchfab.com/models/1c441316437d43e3b9a4f1b65c0e1547/thumbnails/86e0aa7ebc8c4ff2a87156207e68ef12/38d4101795f74c5a929a9219346376b1.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -888,6 +972,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/05caa6f052f3475793c704ee12b924c8",
+  "thumb": "https://media.sketchfab.com/models/05caa6f052f3475793c704ee12b924c8/thumbnails/ec00597ce87b41d0820457733f572b5a/efec1487dd7e4cb9afaf60b535754ca8.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -900,6 +985,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bfc4b8cb1422443b8ea76a9fb172bd49",
+  "thumb": "https://media.sketchfab.com/models/bfc4b8cb1422443b8ea76a9fb172bd49/thumbnails/495e5ed2fa3d4e99afd35b5629d82c30/3594f5a581114199803a6cb220d48d92.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -912,6 +998,7 @@
   "authorUrl": "https://sketchfab.com/428147128417",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/5f136b1bcb514169ba327cc0fd00a826",
+  "thumb": "https://media.sketchfab.com/models/5f136b1bcb514169ba327cc0fd00a826/thumbnails/10423d4916ee4e09b5f77e2b75c30d02/649be0c83ce24d07b3b880630eaf638b.jpeg",
   "flags": []
  },
  "renault-r24": {
@@ -922,6 +1009,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e2e0866d169f4a19bc0feea7d963f301",
+  "thumb": "https://media.sketchfab.com/models/e2e0866d169f4a19bc0feea7d963f301/thumbnails/448aaadcc0554d8686c230d4ea5867ec/f8d77cf654dc46a2983ad6dac613aef4.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -934,6 +1022,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0bd6ab9a9e284de5b103a34be3fff371",
+  "thumb": "https://media.sketchfab.com/models/0bd6ab9a9e284de5b103a34be3fff371/thumbnails/5313f01f851e4be6b3e9a65cc5eba3b9/df51a623d64f425e9a8360acfde3be22.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -946,6 +1035,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/2eb7135620654047b07818769b11f311",
+  "thumb": "https://media.sketchfab.com/models/2eb7135620654047b07818769b11f311/thumbnails/aca562d2751b4286a186a05f8844a4db/e913e43092dc475d8c5295ec06a70ade.jpeg",
   "flags": [
    "rip-keyword",
    "volume-uploader:21"
@@ -959,6 +1049,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0d58fe125f5b41a2b8482576723120c4",
+  "thumb": "https://media.sketchfab.com/models/0d58fe125f5b41a2b8482576723120c4/thumbnails/854155fb7d4b4e498e569daba773cf99/ccb1034d9c1842689d8160566f303a4a.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -971,6 +1062,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/2422962ebf87496b8497ab19789a88e0",
+  "thumb": "https://media.sketchfab.com/models/2422962ebf87496b8497ab19789a88e0/thumbnails/527bcc2499304f738c036b437ec97fc3/9812b8d2cfab44ffa710bdbdfb1f4e55.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -983,6 +1075,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/95e5c4c4fc8542bcb98e6b33ecf6c2f2",
+  "thumb": "https://media.sketchfab.com/models/95e5c4c4fc8542bcb98e6b33ecf6c2f2/thumbnails/146f3aadfc3c4352a55445a00220505c/7e6a28b19b18469c97028e7bcb69a255.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -995,6 +1088,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/271096708f244c5eba56f7a3c53fe375",
+  "thumb": "https://media.sketchfab.com/models/271096708f244c5eba56f7a3c53fe375/thumbnails/2c454136df6c413b89509bc687a940c4/7100e2117d414eb590ba837191de91fa.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1007,6 +1101,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/630908b3713e4dde818d5af3e43ebda4",
+  "thumb": "https://media.sketchfab.com/models/630908b3713e4dde818d5af3e43ebda4/thumbnails/2cff34707aff4c6d96d3a67c909703af/d056de0fb69047c58ee8b4a98e126833.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1019,6 +1114,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/42587147465547eeba3a80d0fd21d459",
+  "thumb": "https://media.sketchfab.com/models/42587147465547eeba3a80d0fd21d459/thumbnails/3b2569724e5e424698c094481f15b435/a107cd2b80f44286947787adc721a9be.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1031,6 +1127,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/894994be744a4621b2d997a690ddc57d",
+  "thumb": "https://media.sketchfab.com/models/894994be744a4621b2d997a690ddc57d/thumbnails/983c925b843a484388065fc16508d03b/9f36527888514c3ca8e08a50e2aaf63a.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1043,6 +1140,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4dae6d39b2854884b14b1cfcb2708fbf",
+  "thumb": "https://media.sketchfab.com/models/4dae6d39b2854884b14b1cfcb2708fbf/thumbnails/b183d1a770644004acd18a69eec2a54c/a4d0fa682ed2415e9d7c3a5f726d6e37.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1055,6 +1153,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ec338073ad854a639636f2e6b8b75698",
+  "thumb": "https://media.sketchfab.com/models/ec338073ad854a639636f2e6b8b75698/thumbnails/a7ed6c8fe3ad41b8ba0b4f5dd037a2d1/e88faf30c6c14942b834d4b9a2da6ed5.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1067,6 +1166,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d3ff4f90affc49eb92ab0b456bf62c77",
+  "thumb": "https://media.sketchfab.com/models/d3ff4f90affc49eb92ab0b456bf62c77/thumbnails/f4daacdaeeec48419c8d0ab73f9e0e6a/0d4eb2bc50ff47cd84d93aacd1fa5b28.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1079,6 +1179,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/131a0c6ec09743aba9e5b2abf80c83ba",
+  "thumb": "https://media.sketchfab.com/models/131a0c6ec09743aba9e5b2abf80c83ba/thumbnails/9b14c97d721c411381f08ceabc679570/fcd39e1f60dd4f9f9cec505924a9a037.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1091,6 +1192,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9a92ae63616b41019b0059a428d8f6f5",
+  "thumb": "https://media.sketchfab.com/models/9a92ae63616b41019b0059a428d8f6f5/thumbnails/bd755df8d92a47718bfecc52083060f0/d832f735060647169acdd1f4b3f2d35b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1103,6 +1205,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/27be0ec0b332444e9221f0746ac79471",
+  "thumb": "https://media.sketchfab.com/models/27be0ec0b332444e9221f0746ac79471/thumbnails/a48bf14e711244ad9837b4b095135485/91529169496e4576b51131a0bb9b1360.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1115,6 +1218,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/23a73ec3a9234017b393362fc58b6c10",
+  "thumb": "https://media.sketchfab.com/models/23a73ec3a9234017b393362fc58b6c10/thumbnails/3a541fe4624a49e8b3bd7a1be7b9e72a/8fad41ad8e7c4eafba2ceb4aca9ed86c.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1127,6 +1231,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/f7364bc4c6a848ba8b3c56a8b1a0e30d",
+  "thumb": "https://media.sketchfab.com/models/f7364bc4c6a848ba8b3c56a8b1a0e30d/thumbnails/b2f27721a86e42dcb19742255e2a836a/810b2d40836c45b4837e1a7ccc8977a0.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1139,6 +1244,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ce46bed4535149febd5d7ebb042a4681",
+  "thumb": "https://media.sketchfab.com/models/ce46bed4535149febd5d7ebb042a4681/thumbnails/e75483f7a03f42fea5eb0f6617b67e1e/0b77669ab6234f66b026d2200de0f291.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1151,6 +1257,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4b244d24f9b447598917597a6178eb34",
+  "thumb": "https://media.sketchfab.com/models/4b244d24f9b447598917597a6178eb34/thumbnails/6f03b64331434f6ab524a541d6280acb/c87954d66646492699bc31a131f99f61.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1163,6 +1270,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/7832bf9ea39d44c296d5c14bbf85759c",
+  "thumb": "https://media.sketchfab.com/models/7832bf9ea39d44c296d5c14bbf85759c/thumbnails/56b8bc682bd7407ba77c81564acdc60a/eaff2f216a7b4040a35ce3be53863622.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1175,6 +1283,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/d3162726a0c94d78b5f8ad99dc79a12d",
+  "thumb": "https://media.sketchfab.com/models/d3162726a0c94d78b5f8ad99dc79a12d/thumbnails/036e0f41e772494d810d44dd980fb635/5161b09773d84f97b7cecf65a18998b4.jpeg",
   "flags": [
    "rip-keyword",
    "volume-uploader:21"
@@ -1188,6 +1297,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/c1de968c94ce4a8296c77874c6625725",
+  "thumb": "https://media.sketchfab.com/models/c1de968c94ce4a8296c77874c6625725/thumbnails/6bb8d6395420428695f59200e72f842d/06c380a296c74dcd99bff48acb842f8a.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1200,6 +1310,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/34b3cbeee987493587872fd6b40aa2d2",
+  "thumb": "https://media.sketchfab.com/models/34b3cbeee987493587872fd6b40aa2d2/thumbnails/5c4777dd82c74201925f2e344e27c37f/4266f88646024c74b3bc56a5a20fb1b4.jpeg",
   "flags": [
    "rip-keyword",
    "volume-uploader:21"
@@ -1213,6 +1324,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/f6b9ce724c054b93af6e8acaede6aadf",
+  "thumb": "https://media.sketchfab.com/models/f6b9ce724c054b93af6e8acaede6aadf/thumbnails/4e2f44bf82174a42b333a9c2d3eddc96/6ca933d6a01d42d99746102ba7db46c8.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1225,6 +1337,7 @@
   "authorUrl": "https://sketchfab.com/ctdp",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/49b35c0478bc4174a16e622bf3f7586b",
+  "thumb": "https://media.sketchfab.com/models/49b35c0478bc4174a16e622bf3f7586b/thumbnails/f6244f4bbb844fd3ab1751172e4c6a67/7c27bab49aba4bedb7a845d304ba4cb1.jpeg",
   "flags": [
    "rip-keyword",
    "dup-mesh:dahie",
@@ -1239,6 +1352,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/29d106867882476da70c3d9164f1bdb3",
+  "thumb": "https://media.sketchfab.com/models/29d106867882476da70c3d9164f1bdb3/thumbnails/f798f8a2c79b4e4c87cd70b2c85f4d66/b6d7f9a168264214bf70653d85919963.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1251,6 +1365,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0476bd73b8d84e0e99d5197140bc22d6",
+  "thumb": "https://media.sketchfab.com/models/0476bd73b8d84e0e99d5197140bc22d6/thumbnails/201f16b3781648069890ed125ca0b8ad/f741ced704fa401fa5cd1f669a76b414.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1263,6 +1378,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/bf1096b47dab4cefaedb46006125670e",
+  "thumb": "https://media.sketchfab.com/models/bf1096b47dab4cefaedb46006125670e/thumbnails/ca60b8e02640417d9782a842458262a0/75de9a325b6d4c1d8a61a2d26e73d31b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1275,6 +1391,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/5bf3feb19ea24856af8deae8789c088e",
+  "thumb": "https://media.sketchfab.com/models/5bf3feb19ea24856af8deae8789c088e/thumbnails/cd1231062d304af3a56cddf533cb575f/2f2d2fc76d894b45800ae22a0ddcacf8.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1287,6 +1404,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ce19a4094d7c4003ba7adeee79ea0900",
+  "thumb": "https://media.sketchfab.com/models/ce19a4094d7c4003ba7adeee79ea0900/thumbnails/dcfe494df6214084aa05f7f2beb5d66c/dad66affdf024d5c9c561ff11bb9baf8.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1299,6 +1417,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/cc94e533747e4edbb4a5b698a9fc25e2",
+  "thumb": "https://media.sketchfab.com/models/cc94e533747e4edbb4a5b698a9fc25e2/thumbnails/0e2d8d7de84f45c2b3bf126a11614a35/a12f7185c4784d91a3e657ce6311cf24.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1311,6 +1430,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/35f64cdaf8cd48b78ae7e0beb41814af",
+  "thumb": "https://media.sketchfab.com/models/35f64cdaf8cd48b78ae7e0beb41814af/thumbnails/cc127b92d12a40c0810a480f4c229735/770a8f5898d543e0b1306a7a96c3871b.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1323,6 +1443,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/6a2c798d6fc44b57893c04dc74922111",
+  "thumb": "https://media.sketchfab.com/models/6a2c798d6fc44b57893c04dc74922111/thumbnails/85df0c7a4a3640fba73b39f67d30353b/792da8f5674a484094ade0af5d2193e7.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1335,6 +1456,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4c33e6f7501041cc99f19c2447732403",
+  "thumb": "https://media.sketchfab.com/models/4c33e6f7501041cc99f19c2447732403/thumbnails/f3929d81b60347cc8cd2739c7b52b1ad/2d50a1f0cf53473bba51a6033eb40330.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1347,6 +1469,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d16c0497b3f548cd89d1d5d8eb544c60",
+  "thumb": "https://media.sketchfab.com/models/d16c0497b3f548cd89d1d5d8eb544c60/thumbnails/1e3ae8f71a654b139ab61176d71504f3/cab51fa5e893426c8b17b8e8c1d726a4.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1359,6 +1482,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4f26608bbee54724ac05bd917c7a400f",
+  "thumb": "https://media.sketchfab.com/models/4f26608bbee54724ac05bd917c7a400f/thumbnails/482b99a746434d0f88d09277525445d0/53695dbecbd94545889c260ad6c934d7.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1371,6 +1495,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0986bda764f04e3b8c8597186b07cda9",
+  "thumb": "https://media.sketchfab.com/models/0986bda764f04e3b8c8597186b07cda9/thumbnails/43610ac41ffd4e1ab1133f915adecc90/55078b116e084cfca79ffbf31fb96e56.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1383,6 +1508,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/8a9b80a1a2544537b8917049dc1aa7f5",
+  "thumb": "https://media.sketchfab.com/models/8a9b80a1a2544537b8917049dc1aa7f5/thumbnails/5833d459aec3464e86f267113ae10ace/c8ccd626f7c945b18b3269b0111fc366.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1395,6 +1521,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/5992f695d42e4620a65d7a8dfed4377f",
+  "thumb": "https://media.sketchfab.com/models/5992f695d42e4620a65d7a8dfed4377f/thumbnails/4aeed9096c3f45ba9060776256e99ab2/ba0feebf0dbd45f1bacb58d5910e23d7.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1407,6 +1534,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/6f47b7df946d4b4fa564bba361e1b520",
+  "thumb": "https://media.sketchfab.com/models/6f47b7df946d4b4fa564bba361e1b520/thumbnails/db7e809654d441f6803a95ea3b22ef07/a347a592a4c248a4bb6d8e57969a21ca.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1419,6 +1547,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/be9765b6d321483a872ef1c69c2af34f",
+  "thumb": "https://media.sketchfab.com/models/be9765b6d321483a872ef1c69c2af34f/thumbnails/b818ecfeff5a4995b9f6202f03126c2c/0aee6f6381ac4983a71939cf9a62596f.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1431,6 +1560,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/7ae43257b15c4c8fb59b49f8fc6eb5b4",
+  "thumb": "https://media.sketchfab.com/models/7ae43257b15c4c8fb59b49f8fc6eb5b4/thumbnails/1e0275a9065d4ed6b24dc0954d1c02f2/43ff5b9bb8ce4a74ab05f9ad83be8a98.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1443,6 +1573,7 @@
   "authorUrl": "https://sketchfab.com/CasacadeOperations",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/7ba1ee5ca7544e46b6a652b4186f11b6",
+  "thumb": "https://media.sketchfab.com/models/7ba1ee5ca7544e46b6a652b4186f11b6/thumbnails/6be2bbcc8d4e42fa8d44bcbb30b5c4c8/0fd3d926a3744811bd85578d442e02bd.jpeg",
   "flags": [
    "dup-mesh:luis.adrian.designs3D",
    "dup-mesh-licence-mismatch"
@@ -1456,6 +1587,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e0db4319b39b4928a6335b12c7e222a6",
+  "thumb": "https://media.sketchfab.com/models/e0db4319b39b4928a6335b12c7e222a6/thumbnails/efcedbb533f44f89b6b6733c31cba6b6/6e3ea495421d4fad8e919512ec470af9.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1468,6 +1600,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/2eccbabbadf34f0db567c19d687a0d5e",
+  "thumb": "https://media.sketchfab.com/models/2eccbabbadf34f0db567c19d687a0d5e/thumbnails/29bed920945d43d1bdfa7e935f4c99b8/c59aa6cfd6e44d75aa7b4572a169ce13.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1480,6 +1613,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4e8e73c1bb1e46cea9b556437f50b592",
+  "thumb": "https://media.sketchfab.com/models/4e8e73c1bb1e46cea9b556437f50b592/thumbnails/71023c4b0d504a7b8de5dfcce1138c95/8e73cb83cf0f4e72b9ac33fa156da019.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1492,6 +1626,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/fc589ec41ed14ad0819e78d8bb8a8cbd",
+  "thumb": "https://media.sketchfab.com/models/fc589ec41ed14ad0819e78d8bb8a8cbd/thumbnails/e32d8a9211ba42809fae0744e97c03b0/eeaa5510bd3144d7ae7f4b98c1fcb3b1.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1504,6 +1639,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d8fe5b09f87b499b9da0eb0182111666",
+  "thumb": "https://media.sketchfab.com/models/d8fe5b09f87b499b9da0eb0182111666/thumbnails/b0007bfa73b749d1995f3d196cacfaeb/d7cc7c30ac124e97bc1f414913275009.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1516,6 +1652,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/6af8d4f589284c319d91259da7ab80ef",
+  "thumb": "https://media.sketchfab.com/models/6af8d4f589284c319d91259da7ab80ef/thumbnails/a6d7431a9b0042c69fef44b048d42b98/6a7deff7c1f94d1f980b994734bc1d64.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1528,6 +1665,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e50a58e71c364f3e817803fed9d1deee",
+  "thumb": "https://media.sketchfab.com/models/e50a58e71c364f3e817803fed9d1deee/thumbnails/216f9001046042daafe9ee481ed37fda/ceb604aabfb44efc83fb9003fcd3759f.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1540,6 +1678,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/8fea3279f3134f64904c1187ebb9dcf8",
+  "thumb": "https://media.sketchfab.com/models/8fea3279f3134f64904c1187ebb9dcf8/thumbnails/e291873bee8d4ea4861d5d47650f5d8c/b06128851d3d48828f16b9ee4c053452.jpeg",
   "flags": [
    "dup-mesh:Tyler_Dave|its_sahil_0010",
    "dup-mesh-licence-mismatch",
@@ -1554,6 +1693,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9c39c3309a18400392529f53ece89cf2",
+  "thumb": "https://media.sketchfab.com/models/9c39c3309a18400392529f53ece89cf2/thumbnails/2ff89d547eb34c0883f15767747d7eaa/f3b0a8bb5bf04d27b40e0c30deb620ef.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1566,6 +1706,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/90c7cc319392442c97beb5b968657476",
+  "thumb": "https://media.sketchfab.com/models/90c7cc319392442c97beb5b968657476/thumbnails/b12fe9e2141141ab92f749f224fc13b1/cbe00d5e2b8443e3855adf735c2b8d5d.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1578,6 +1719,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3d158f34ec824115b353824b8500bda1",
+  "thumb": "https://media.sketchfab.com/models/3d158f34ec824115b353824b8500bda1/thumbnails/190fbe5cb2ca43e19e88b175193bac2b/f6b9a369e4ed43fe9d7d00e5bb58481e.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1590,6 +1732,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/5016dd981afa484493aad6d291051e01",
+  "thumb": "https://media.sketchfab.com/models/5016dd981afa484493aad6d291051e01/thumbnails/523a7c7bbd0f4fd6b8c9870238a2b6e3/2adb01b1c29e4bcba4d9611e01664c13.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1602,6 +1745,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/18c734c84cc1433d8edb68fb41da37dc",
+  "thumb": "https://media.sketchfab.com/models/18c734c84cc1433d8edb68fb41da37dc/thumbnails/be4c85d406b046f89632790153579f69/d70ead5b73724a13b179f9224984fb98.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1614,6 +1758,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4dea11419d754486bed43e9190fcf957",
+  "thumb": "https://media.sketchfab.com/models/4dea11419d754486bed43e9190fcf957/thumbnails/694e695c1011412eaba820cae1aac925/3e94416f99e948818d1026014658ec42.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1626,6 +1771,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3bb0f476ca5e409e928864e856097ab8",
+  "thumb": "https://media.sketchfab.com/models/3bb0f476ca5e409e928864e856097ab8/thumbnails/e720195ab1734a9ebba768e1a24ce5ab/bc36f4e7154a4e91b8b28fda59e7e2e6.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1638,6 +1784,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/77c2c734249e4bbfadba189c98881356",
+  "thumb": "https://media.sketchfab.com/models/77c2c734249e4bbfadba189c98881356/thumbnails/5f5b40b220384718a1ef92da19806831/ecdf008bbe3d4a39b149515a9f8a4204.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1650,6 +1797,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3a2b5b58f67e46aa8fc7aa216b253328",
+  "thumb": "https://media.sketchfab.com/models/3a2b5b58f67e46aa8fc7aa216b253328/thumbnails/d2c8add1527a4278a60c405793bfc69c/6d0faf213d75452ebc5f76ec8ea70800.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1662,6 +1810,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/b74446dcd93a49879546d756e3093b3f",
+  "thumb": "https://media.sketchfab.com/models/b74446dcd93a49879546d756e3093b3f/thumbnails/a77ba185a8c54cbeb7b8914968139593/c4109f11fd9f4e9caa4c9197aea7445d.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1674,6 +1823,7 @@
   "authorUrl": "https://sketchfab.com/VTX_car",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/4f63c579368349628e0b6d2fd5b59422",
+  "thumb": "https://media.sketchfab.com/models/4f63c579368349628e0b6d2fd5b59422/thumbnails/2ad4df10b667478c98a7faf8b89f3417/3c7e8975fb554f76a86b15623b1aa323.jpeg",
   "flags": [
    "reupload",
    "non-commercial"
@@ -1687,6 +1837,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4eebc03336bf4316809216b1cb20a1f0",
+  "thumb": "https://media.sketchfab.com/models/4eebc03336bf4316809216b1cb20a1f0/thumbnails/acdf0af13b79434bad3fdd5353f83004/13e907e37b8f4a1e9492c2f68dcc6e25.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1699,6 +1850,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/03e75edc6fa748cca5b35b0c427fdba6",
+  "thumb": "https://media.sketchfab.com/models/03e75edc6fa748cca5b35b0c427fdba6/thumbnails/fa88a9908b284befa3972a59646d1ae0/678d13636ec7451683ad24717be139ee.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1711,6 +1863,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3c34928c4a364ccfa8d810fe067426c8",
+  "thumb": "https://media.sketchfab.com/models/3c34928c4a364ccfa8d810fe067426c8/thumbnails/142322f8f94f48f2be8c8332a5bd31d3/4d4b95ccd390483cb6bbb8a4bd7063ad.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1723,6 +1876,7 @@
   "authorUrl": "https://sketchfab.com/ahurig",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/2ae85115ccb5404eaa5fce6fe5e5744b",
+  "thumb": "https://media.sketchfab.com/models/2ae85115ccb5404eaa5fce6fe5e5744b/thumbnails/2f2069ef06024d468e49e0d9a9b11cb8/a7b671a6a69a4413886544c827024ed2.jpeg",
   "flags": []
  },
  "marussia-mr01": {
@@ -1733,6 +1887,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a0222429b1ff4f0086a078ca00bf85ba",
+  "thumb": "https://media.sketchfab.com/models/a0222429b1ff4f0086a078ca00bf85ba/thumbnails/37bc3304337c44418ee80d4c44c6605a/ed05a03b048544e7ae6fa252a94c5231.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1745,6 +1900,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0af98ca7ffa041b6aff780e3d74d2af0",
+  "thumb": "https://media.sketchfab.com/models/0af98ca7ffa041b6aff780e3d74d2af0/thumbnails/4c15442130d54a23832d9fb19ca5e19a/67f1860099744c90ae65c66d74b202e6.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1757,6 +1913,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a5dac040680540438a53995805f08b04",
+  "thumb": "https://media.sketchfab.com/models/a5dac040680540438a53995805f08b04/thumbnails/9ba37047c4cf4375b2036039e9644048/a72daab45dad421d890ee2f269170b77.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1769,6 +1926,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a293e5aeb8c04a1e9f38eacc5edb1d38",
+  "thumb": "https://media.sketchfab.com/models/a293e5aeb8c04a1e9f38eacc5edb1d38/thumbnails/6766609de15a46b1899300caabb0ebe2/daef9512f09448f7a82ca03c18347212.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1781,6 +1939,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/7df0190e75f2430298cb816001a67779",
+  "thumb": "https://media.sketchfab.com/models/7df0190e75f2430298cb816001a67779/thumbnails/4067ffa7c5da4e0e9104388611bdb91b/01147be84a3f4c99b558ead5eee22033.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1793,6 +1952,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/9ee6f44f9a56438886c1f86634513927",
+  "thumb": "https://media.sketchfab.com/models/9ee6f44f9a56438886c1f86634513927/thumbnails/55b51b86af734aa3abe7896dbaae3fac/673a6da325ba443993638e1bb1c8f730.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1805,6 +1965,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/3b7c78c908264ccfa5153e9d6e1b77b9",
+  "thumb": "https://media.sketchfab.com/models/3b7c78c908264ccfa5153e9d6e1b77b9/thumbnails/14160ca7e92c4092a9d6f81eb1283fa9/0c6adf77c74841209dbbe7aad05d81d3.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1817,6 +1978,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/54b7f34434884c7595bb0c8eadc0dfb1",
+  "thumb": "https://media.sketchfab.com/models/54b7f34434884c7595bb0c8eadc0dfb1/thumbnails/4920ee4f89bc4d10acee3e4b4333f7a0/8237e4cfcdab49878682d8cc475f72a7.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -1829,6 +1991,7 @@
   "authorUrl": "https://sketchfab.com/Samuel_M.V",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/fe8bc2f6965c4c9f8ad88b074f9ddb63",
+  "thumb": "https://media.sketchfab.com/models/fe8bc2f6965c4c9f8ad88b074f9ddb63/thumbnails/a1b37b2103214c749f9d0939e62ccccc/b2fc75feadc34221b59bdba503c78b09.jpeg",
   "flags": [
    "ai-generated"
   ]
@@ -1841,6 +2004,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/5b3578d021034eb689137c68fae929bd",
+  "thumb": "https://media.sketchfab.com/models/5b3578d021034eb689137c68fae929bd/thumbnails/438c657e62c243bd82f44661e12c0eba/f422007a49a9462cb6102edbaabd5e29.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:30"
@@ -1854,6 +2018,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/cac2f1e0250e4a10bbda5859e5d72fb1",
+  "thumb": "https://media.sketchfab.com/models/cac2f1e0250e4a10bbda5859e5d72fb1/thumbnails/7444efb917f540b48d10921633799e93/500529342d984a38a8c77003036c3689.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -1866,6 +2031,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/dc2372e6510340c7a58efe91b8afcbfd",
+  "thumb": "https://media.sketchfab.com/models/dc2372e6510340c7a58efe91b8afcbfd/thumbnails/f36368d045954ee99ec7f63d541666da/381210b81d27499e89dd6affee26bb70.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1878,6 +2044,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4a6e8e56d3554a339ea2ce0860bf08e9",
+  "thumb": "https://media.sketchfab.com/models/4a6e8e56d3554a339ea2ce0860bf08e9/thumbnails/2ed41829602c4e9a80b395c13e14b630/a2fd7d07a56f4c95b0a3f0e66795f4bf.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1890,6 +2057,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/33c77afbb49149108e8be86f67f7db76",
+  "thumb": "https://media.sketchfab.com/models/33c77afbb49149108e8be86f67f7db76/thumbnails/151efab9913c454580dbf26a9b44a557/9d0a5d89ab9047c48d3f21205a8b0662.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1902,6 +2070,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/2788072272584291b506febba5cf01ad",
+  "thumb": "https://media.sketchfab.com/models/2788072272584291b506febba5cf01ad/thumbnails/3b3750118b3f48d2bdf711139623d902/259224a79e78420ab8c5bc78135194e7.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -1915,6 +2084,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/a810add1e5b547a5b9a7df6f01333a61",
+  "thumb": "https://media.sketchfab.com/models/a810add1e5b547a5b9a7df6f01333a61/thumbnails/a69d78869b474396bf2ef77ef01dbd3f/b857b68b157b474cb730d81db9364094.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -1928,6 +2098,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/9497ce748fee4c929f0f7b33a64efcea",
+  "thumb": "https://media.sketchfab.com/models/9497ce748fee4c929f0f7b33a64efcea/thumbnails/94fc36b55e574ca189f549dd77f895a9/e94c19778658425d86c4dad6662ee835.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -1941,6 +2112,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/93ca3430888849ac939e3351d5f0b3de",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -1954,6 +2126,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/c0b6a41cf50c4743978df5f58834be2c",
+  "thumb": "https://media.sketchfab.com/models/c0b6a41cf50c4743978df5f58834be2c/thumbnails/c6eb4ab2f9a34046a0000fd405d5e6f0/481b5292d48b47d39a8394f9970589b4.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -1966,6 +2139,7 @@
   "authorUrl": "https://sketchfab.com/mikebibby",
   "license": "Editorial",
   "url": "https://sketchfab.com/3d-models/83a2d3ab4e0e48a383661b99c46103f1",
+  "thumb": "https://media.sketchfab.com/models/83a2d3ab4e0e48a383661b99c46103f1/thumbnails/3e0f96f7bd8f4aaea0fc9216cc3992ee/b8e82efcae6b43a1bb4486ce996543a5.jpeg",
   "flags": []
  },
  "sauber-c34": {
@@ -1976,7 +2150,9 @@
   "authorUrl": "https://sketchfab.com/LuizZed36",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/62bc73e015824154b310769e72d70004",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/62bc73e015824154b310769e72d70004/thumbnails/df80ce8d1c984af4a730c43bdd90cbe1/8e052be27099419eb8986762d97ec59e.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "williams-fw38": {
   "kind": "sketchfab",
@@ -1986,6 +2162,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/7ebb6f04d5a2448987cea0c5dc567bd6",
+  "thumb": "https://media.sketchfab.com/models/7ebb6f04d5a2448987cea0c5dc567bd6/thumbnails/90fd665515ee450c85a9ccb107ea50f7/f6ad11a39af2493383f849b16f4a587d.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -1998,6 +2175,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d9b5ce8c5d234deeb9cb57f5029dad57",
+  "thumb": "https://media.sketchfab.com/models/d9b5ce8c5d234deeb9cb57f5029dad57/thumbnails/5e208be1323f46168ed42e705ea8ada6/649c0be615774d0ca5c48909fe5cc80a.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2010,6 +2188,7 @@
   "authorUrl": "https://sketchfab.com/amogusstrikesback2",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/816fc708d5d7469091f25673122cc9c3",
+  "thumb": "https://media.sketchfab.com/models/816fc708d5d7469091f25673122cc9c3/thumbnails/0858a0fa07574497b93ca1ea8fe754ec/adafd839e8754b7db75c27f8ae9b279c.jpeg",
   "flags": [
    "rip-keyword"
   ]
@@ -2022,6 +2201,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/070ab510511c4916ade23c477a766204",
+  "thumb": "https://media.sketchfab.com/models/070ab510511c4916ade23c477a766204/thumbnails/2c7dde52f1f3490d981f3bebfb0ac716/37aae083456c4d53b0eb121c1ba1e366.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2034,6 +2214,7 @@
   "authorUrl": "https://sketchfab.com/dragonevercry",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/force-india-vjm10-0234c056234048f4aae524b8839ebb94",
+  "thumb": "https://media.sketchfab.com/models/0234c056234048f4aae524b8839ebb94/thumbnails/a5b81e05bb73400681e16769101323b1/720x405.jpeg",
   "flags": []
  },
  "williams-fw41": {
@@ -2044,6 +2225,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/757a04587c6b4fed849b32075e5b3c61",
+  "thumb": "https://media.sketchfab.com/models/757a04587c6b4fed849b32075e5b3c61/thumbnails/15d242ddf2de40ed818939583f61eb1d/8b1ddab2600a48c1980b82916d501527.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2056,6 +2238,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/6eb097a885504c5bb666bc13951c9dbf",
+  "thumb": "https://media.sketchfab.com/models/6eb097a885504c5bb666bc13951c9dbf/thumbnails/0f15ebc883fa4bf5869d6e525922fbb0/9e73b25e40144ed985a01ac44aa238f0.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2068,6 +2251,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/36ff37c900c8472c98da40a7f7256fc7",
+  "thumb": "https://media.sketchfab.com/models/36ff37c900c8472c98da40a7f7256fc7/thumbnails/0c13f84012da4167a6c77914b525391c/4d356c2e2995433cb6407e6282586adc.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2080,6 +2264,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/65e1f548c47247cd932d2c751c413601",
+  "thumb": "https://media.sketchfab.com/models/65e1f548c47247cd932d2c751c413601/thumbnails/14945d8552e547ad8a21fbd03dce8fb7/dd52db664e064000b8f475389ab46914.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2092,6 +2277,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e54b896bd21f478f8309eecf3726700e",
+  "thumb": "https://media.sketchfab.com/models/e54b896bd21f478f8309eecf3726700e/thumbnails/f6227244418f4345aee625de911d701d/75859435c6544ef193b6363e4c03ec2f.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2104,6 +2290,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/8bfd95d0d0164041b42ebaac0fcb65c1",
+  "thumb": "https://media.sketchfab.com/models/8bfd95d0d0164041b42ebaac0fcb65c1/thumbnails/1750ff29e1654763baafb7d385307de6/ed15c3a454a248ee8a684c3d274e2f36.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2116,6 +2303,7 @@
   "authorUrl": "https://sketchfab.com/dragonevercry",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/vjm11-force-india-2018-f2b43ed3f77a4fb2899d1b5ba9bd8c78",
+  "thumb": "https://media.sketchfab.com/models/f2b43ed3f77a4fb2899d1b5ba9bd8c78/thumbnails/8a63a4be2a424ec7a27e1c7dc858667f/d3ec0957df414815aadc17d77d404288.jpeg",
   "flags": []
  },
  "mclaren-mcl34": {
@@ -2126,6 +2314,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/73c3c2b88ef24fbca4d4e908c188ad36",
+  "thumb": "https://media.sketchfab.com/models/73c3c2b88ef24fbca4d4e908c188ad36/thumbnails/5ee743cc32084f9da2d234739bdd4622/e6531d87612145378228097d20bfeba2.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2140,6 +2329,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/1e0c67cbb9f24990990186c0c671845c",
+  "thumb": "https://media.sketchfab.com/models/1e0c67cbb9f24990990186c0c671845c/thumbnails/20ee76f521bc47499dde0ae5d9abd292/af5850dda6bd48b886574e75c1f2d960.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2154,6 +2344,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/01cc0020440e4b2c9323ee46627a7849",
+  "thumb": "https://media.sketchfab.com/models/01cc0020440e4b2c9323ee46627a7849/thumbnails/7d4305121cbe40428b497cd2d7b352ca/ea984b3cead2423d870fdf32e990e617.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2168,6 +2359,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/495c06d7afd34d848d1e8a36f77705ff",
+  "thumb": "https://media.sketchfab.com/models/495c06d7afd34d848d1e8a36f77705ff/thumbnails/33f3bd5d7817428ab2b3f30f5299b36c/e1a317d81aa94fcd9be4f83f06ca03f3.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2182,6 +2374,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/7e91db14c20e410caae45cf943f2e41b",
+  "thumb": "https://media.sketchfab.com/models/7e91db14c20e410caae45cf943f2e41b/thumbnails/49436c61a8b1407aa1e7a956b093f9ee/99f81c6e20074c12a9dc597c30006c20.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2196,6 +2389,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/0e0e7672d9d94d959ea9dd00787c72c6",
+  "thumb": "https://media.sketchfab.com/models/0e0e7672d9d94d959ea9dd00787c72c6/thumbnails/9704112b3d9a4b348b681ae2780a8f86/3a651d30fc8d4359b83ca72f07336dc4.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2210,6 +2404,7 @@
   "authorUrl": "https://sketchfab.com/iictest07",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/d79805ed134d48908333fbf90bfb909d",
+  "thumb": "https://media.sketchfab.com/models/d79805ed134d48908333fbf90bfb909d/thumbnails/f7dd4ba58a1043ad8129c8689ecef285/766e54c82b3a4a80836cc59f09d17f48.jpeg",
   "flags": []
  },
  "racing-point-rp19": {
@@ -2220,6 +2415,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/092735e3e81e48ada698e9e69e96de52",
+  "thumb": "https://media.sketchfab.com/models/092735e3e81e48ada698e9e69e96de52/thumbnails/9d5c749c3fc84488b85d1f65e256d83d/10f3833954dd4f2aa50e0c6250e96843.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2234,6 +2430,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/9f6e6e5830df430d9d940dacc7e12d15",
+  "thumb": "https://media.sketchfab.com/models/9f6e6e5830df430d9d940dacc7e12d15/thumbnails/03061c9979ec4588983adc7accc77218/2cc2799b53064016a53f26bbe413cf2d.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2248,6 +2445,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/b41d5f1096664601ad1f511ca4cd138f",
+  "thumb": "https://media.sketchfab.com/models/b41d5f1096664601ad1f511ca4cd138f/thumbnails/4c7c6d7b63c94f4296ca20fc217d7810/f52f475799514aaf8a3eb7a0bd765e30.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2262,6 +2460,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/967ecec37468412083c40c62b3d7234d",
+  "thumb": "https://media.sketchfab.com/models/967ecec37468412083c40c62b3d7234d/thumbnails/f75cfd8475a541d09123ddfc3a849e60/8fcfae2210194a2e964b57146dd7ffa0.jpeg",
   "flags": [
    "dup-mesh:heynic|heynic|buckygaming2019|buckygaming2019|fibape.co",
    "dup-mesh-licence-mismatch",
@@ -2276,6 +2475,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/9a908497f1674f8797264edd3c10077c",
+  "thumb": "https://media.sketchfab.com/models/9a908497f1674f8797264edd3c10077c/thumbnails/7daed95549b443bdb9f298dc355224bd/ca94e52ac5f24ffa92f590cd55ea68e8.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2290,6 +2490,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/17158b9541c94d73a9b7a9da1b278955",
+  "thumb": "https://media.sketchfab.com/models/17158b9541c94d73a9b7a9da1b278955/thumbnails/e4bef0762b1a43ae8508e94c91d61ecd/c6ab7b0d364c42749753e0d9153ee7e3.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2304,6 +2505,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/6d5a786a32414edd9a7753181684e78f",
+  "thumb": "https://media.sketchfab.com/models/6d5a786a32414edd9a7753181684e78f/thumbnails/8a87751982354f2b8e96e20a00b6b2eb/77671cd8396d472baa46fcc88df9ba3e.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2318,6 +2520,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/1e395a1dbeb645febeeffe5e14adf071",
+  "thumb": "https://media.sketchfab.com/models/1e395a1dbeb645febeeffe5e14adf071/thumbnails/91fd19fe24de43be9ef5eaebd868d883/64f1e0ed346942a6800edbb4e6e235b3.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2332,6 +2535,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/3854ade7db224b3ebfd1455f5c1abcab",
+  "thumb": "https://media.sketchfab.com/models/3854ade7db224b3ebfd1455f5c1abcab/thumbnails/bdb092dc8752412494270e9bacf0f983/1887a50b45684d71a96c08fd5f0fe668.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2346,6 +2550,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/williams-fw43-7eee03130d58432f9495a4c4c9bc0e9b",
+  "thumb": "https://media.sketchfab.com/models/7eee03130d58432f9495a4c4c9bc0e9b/thumbnails/b0309d41abfa4d9ca75b8d0b912d6209/2e4eccb14c4a4ae39c937bcdb8948fc4.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2359,6 +2564,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/b298d23cf8cf4546babcbc90754589fa",
+  "thumb": "https://media.sketchfab.com/models/b298d23cf8cf4546babcbc90754589fa/thumbnails/fad5c2dfeb1d4952963b221d28af8a18/9545516c3a7849e6b4d138734a3afb6c.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2373,6 +2579,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/e15675a76ea9422b877ea4145313584b",
+  "thumb": "https://media.sketchfab.com/models/e15675a76ea9422b877ea4145313584b/thumbnails/61614ca040bb4d8582a2058608132a71/3a4b19416b3d495c8c351b500a041fcd.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2385,7 +2592,9 @@
   "authorUrl": "https://sketchfab.com/Metazeon",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/6f24d76750484fb794f82a99582dd864",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/6f24d76750484fb794f82a99582dd864/thumbnails/544afa0591494c14b4eb0d558b0a45a7/930901e46f534a53b7a6ec4fd7b921d7.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (own photogrammetry scan; no duplicate-mesh, game or re-upload signs)."
  },
  "alfa-romeo-racing-c41": {
   "kind": "glb",
@@ -2395,6 +2604,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/2b848d08a30446b9af31da57d18ddb2c",
+  "thumb": "https://media.sketchfab.com/models/2b848d08a30446b9af31da57d18ddb2c/thumbnails/ede14a0c12c846e98db4dc8984bd9c7f/b77bee2adda64cc99379b1d62f8591d2.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2409,6 +2619,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/c16d7342ac2f4115903978539d71d046",
+  "thumb": "https://media.sketchfab.com/models/c16d7342ac2f4115903978539d71d046/thumbnails/9cb42cf4c538400fbae6806aa531d14b/957055fb8134437f907c4a449aebae11.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2423,6 +2634,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/484393a6bb684101b0ec60baa0f3f46e",
+  "thumb": "https://media.sketchfab.com/models/484393a6bb684101b0ec60baa0f3f46e/thumbnails/f1fb2976e45a4c3ea878b3d3443178b0/314ed3cca93341e787c153886b2ff704.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2437,6 +2649,7 @@
   "authorUrl": "https://sketchfab.com/outpiston",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/d9bcb7c626f341bf9c3b9b74421ac028",
+  "thumb": "https://media.sketchfab.com/models/d9bcb7c626f341bf9c3b9b74421ac028/thumbnails/0f6e99c4891e44c4872c92e8ec5d82fb/a10b88df7a8146c7ae8ca0eea354dd19.jpeg",
   "flags": [
    "rip-keyword",
    "non-commercial",
@@ -2451,6 +2664,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/alfa-romeo-c42-d2e1ab2dc2b047339878070578c4d69b",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2464,6 +2678,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/cd2ace0f8a2c4229952e5453b38d7cfe",
+  "thumb": "https://media.sketchfab.com/models/cd2ace0f8a2c4229952e5453b38d7cfe/thumbnails/c9b23011cd3b4a4e8564ebde3755ca3c/b59f47501d1d4ec98fc5b59d0ee35c9d.jpeg",
   "flags": [
    "watermark-site",
    "non-commercial",
@@ -2478,6 +2693,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/dfb6b01864d14fadaefb274d999b5311",
+  "thumb": "https://media.sketchfab.com/models/dfb6b01864d14fadaefb274d999b5311/thumbnails/fb42454eaa75492ab60e8980ff1482be/95590268662a4af99059bd18b43268c5.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2490,6 +2706,7 @@
   "authorUrl": "https://sketchfab.com/heynic",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/1a1f8d992a3f4e2185603c87a0087781",
+  "thumb": "https://media.sketchfab.com/models/1a1f8d992a3f4e2185603c87a0087781/thumbnails/10ebdfba810743518ebe38820e817c19/3f99f10c749a4d3b848af56fb5a2bb23.jpeg",
   "flags": [
    "watermark-site",
    "dup-mesh:DRIVER-FIRE|nickbroad",
@@ -2504,6 +2721,7 @@
   "authorUrl": "https://sketchfab.com/Federico.Oviedo",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/50ed23d77ad54cb2a07037868179e742",
+  "thumb": "https://media.sketchfab.com/models/50ed23d77ad54cb2a07037868179e742/thumbnails/95ae85df159748eea30ee22c17e40c8b/464883eaffdc446096ca28eccfdbe957.jpeg",
   "flags": []
  },
  "alpine-a522": {
@@ -2514,7 +2732,9 @@
   "authorUrl": "https://sketchfab.com/pablo.tain.santiag",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a522-de-alpine-9f0aa5985eb34a81b00487208652210d",
-  "flags": []
+  "thumb": "https://media.sketchfab.com/models/9f0aa5985eb34a81b00487208652210d/thumbnails/c4f50c56874d4d2c94eabfb70046981a/63c5a698360741ce90d9c77ef8d5b5f6.jpeg",
+  "flags": [],
+  "cleared": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
  },
  "red-bull-racing-rb18": {
   "kind": "sketchfab",
@@ -2524,6 +2744,7 @@
   "authorUrl": "https://sketchfab.com/workrobertoreyes",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/b9da436847cd482a89cf2a24d6b21c37",
+  "thumb": "https://media.sketchfab.com/models/b9da436847cd482a89cf2a24d6b21c37/thumbnails/000099acd6ce40ce8017fb8b6e25efda/179456e23f6240b1a95d470f7c2551e5.jpeg",
   "flags": []
  },
  "aston-martin-amr23": {
@@ -2534,6 +2755,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/f6ba825a43b146a9b669934a4e1fd529",
+  "thumb": "https://media.sketchfab.com/models/f6ba825a43b146a9b669934a4e1fd529/thumbnails/8c6818ee04004ddba663149a3a26e8b3/546ec3e4f3e14658974fc363a9e2f2ed.jpeg",
   "flags": [
    "dup-mesh:m.akif.tns|heynic|stidldv182",
    "dup-mesh-licence-mismatch"
@@ -2547,6 +2769,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/ecb0f812bc454331bbe721655b0780ec",
+  "thumb": "https://media.sketchfab.com/models/ecb0f812bc454331bbe721655b0780ec/thumbnails/24e8c2feba6746b6ba770c0f4fc6b42e/9d307048fa6b4083a234460285c00123.jpeg",
   "flags": []
  },
  "mclaren-mcl60": {
@@ -2557,6 +2780,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/8340e27c325345e4aa92a6a31cc34b1e",
+  "thumb": "https://media.sketchfab.com/models/8340e27c325345e4aa92a6a31cc34b1e/thumbnails/1b12d6f1b62e4e6cb63ae9558fc00d6a/b60450b7f8b2412eb18d272da008350d.jpeg",
   "flags": []
  },
  "mercedes-w14": {
@@ -2567,6 +2791,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution-NonCommercial-NoDerivs",
   "url": "https://sketchfab.com/3d-models/f210e49637fd49bfa52860d2e17dcf50",
+  "thumb": "https://media.sketchfab.com/models/f210e49637fd49bfa52860d2e17dcf50/thumbnails/0cff99331cd040e59ccb74a836692a9f/25b8e809af874fd0b5bfe6d3ac682465.jpeg",
   "flags": [
    "no-derivatives",
    "non-commercial"
@@ -2580,6 +2805,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/0269947a7ba04168b388cfb2bb4d8c65",
+  "thumb": "https://media.sketchfab.com/models/0269947a7ba04168b388cfb2bb4d8c65/thumbnails/70299fe652c5401caf52ad8316f52a64/384caed5988540b9b6947192c51eb67b.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2593,6 +2819,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a8003f86f7a24dfbad6cbc1c90069eaf",
+  "thumb": "https://media.sketchfab.com/models/a8003f86f7a24dfbad6cbc1c90069eaf/thumbnails/e01a8ff56a6f4c9dbde7f7bdd8ddf99b/b6061ec124a448359d5729d6d344fe64.jpeg",
   "flags": []
  },
  "alpine-a523": {
@@ -2603,6 +2830,7 @@
   "authorUrl": "https://sketchfab.com/redgrund",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e97c2bb620d8461c92a03d007d63188c",
+  "thumb": "https://media.sketchfab.com/models/e97c2bb620d8461c92a03d007d63188c/thumbnails/e316258bc9024bb09699d4f9ce955031/71a540b2f732482fa04469eeb9a9e685.jpeg",
   "flags": []
  },
  "williams-fw45": {
@@ -2613,6 +2841,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/f51320607f984603890ca1b8a838103c",
+  "thumb": "https://media.sketchfab.com/models/f51320607f984603890ca1b8a838103c/thumbnails/ca7b22a5cbd74eea81c2332c64b49865/013040a6c65c41c8bf069ff59a9ac7be.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2626,6 +2855,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/30cd984358d346c2a44f0debceaccc43",
+  "thumb": "https://media.sketchfab.com/models/30cd984358d346c2a44f0debceaccc43/thumbnails/59423ebe89da45e1855a3fe225c867d1/550c1f393bb54a68b7992e971e27b25b.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2639,6 +2869,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4315ff70ec694ef0b7ebfb84145ef48c",
+  "thumb": "https://media.sketchfab.com/models/4315ff70ec694ef0b7ebfb84145ef48c/thumbnails/3acb79b8da5c4ba0bc3b058e7ad99092/bc844781863b4e35bbdaa4cb3a138593.jpeg",
   "flags": [
    "dup-mesh:Barbo_65",
    "dup-mesh-licence-mismatch",
@@ -2653,6 +2884,7 @@
   "authorUrl": "https://sketchfab.com/sarvesh903",
   "license": "Standard",
   "url": "https://sketchfab.com/3d-models/90fb9bf749804fbcaf240f6815758e67",
+  "thumb": "https://media.sketchfab.com/models/90fb9bf749804fbcaf240f6815758e67/thumbnails/8798701354cf4685bcc2ba8573085dc2/cdd76864786d4de2af704a24c32b2d20.jpeg",
   "flags": [
    "volume-uploader:15"
   ]
@@ -2665,6 +2897,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/a0609c7c692a47ac8df2fc5150a13df7",
+  "thumb": "https://media.sketchfab.com/models/a0609c7c692a47ac8df2fc5150a13df7/thumbnails/f7849aace8d64ef1bbd75da091679de6/1401794e95b44a34b1a48158a864ae0d.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2678,6 +2911,7 @@
   "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0c6b95f5329f4a4e8c3f039d890ee193",
+  "thumb": "https://media.sketchfab.com/models/0c6b95f5329f4a4e8c3f039d890ee193/thumbnails/b4a9dc7c1af047009dc29dbb1172aa15/ad2545783b5744619b38815ed5f3d77b.jpeg",
   "flags": [
    "volume-uploader:52"
   ]
@@ -2690,6 +2924,7 @@
   "authorUrl": "https://sketchfab.com/sarvesh903",
   "license": "Standard",
   "url": "https://sketchfab.com/3d-models/1152c136adb84bf28e388dd9de1ef5bf",
+  "thumb": "https://media.sketchfab.com/models/1152c136adb84bf28e388dd9de1ef5bf/thumbnails/f12315aa3a9c4769ab70f752ae8bae30/b67c75fc6a13486f82337d38d8e45fce.jpeg",
   "flags": [
    "volume-uploader:15"
   ]
@@ -2702,6 +2937,7 @@
   "authorUrl": "https://sketchfab.com/sarvesh903",
   "license": "Standard",
   "url": "https://sketchfab.com/3d-models/1d57169333b34c92a39b2155327ddca7",
+  "thumb": "https://media.sketchfab.com/models/1d57169333b34c92a39b2155327ddca7/thumbnails/ba9e2c97e9b641faace6311ad54ba404/dec8df773900429fbeab56f6be27631a.jpeg",
   "flags": [
    "volume-uploader:15"
   ]
@@ -2714,6 +2950,7 @@
   "authorUrl": "https://sketchfab.com/sarvesh903",
   "license": "Standard",
   "url": "https://sketchfab.com/3d-models/426c63bab14e47c19748c4158e5822a3",
+  "thumb": "https://media.sketchfab.com/models/426c63bab14e47c19748c4158e5822a3/thumbnails/bff611afbb7641e08f1536d1fa77c74e/63fcef097db94421a8b509b460349180.jpeg",
   "flags": [
    "volume-uploader:15"
   ]
@@ -2726,19 +2963,23 @@
   "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/11b53fd8dc324ab7b7fed6b43c62e398",
+  "thumb": "https://media.sketchfab.com/models/11b53fd8dc324ab7b7fed6b43c62e398/thumbnails/8b71bc3af4ef44c99c39522ad5980563/f21b1dbf7a5248ceb960d3c809070514.jpeg",
   "flags": [
    "volume-uploader:52"
   ]
  },
  "mclaren-mcl39": {
   "kind": "glb",
-  "uid": "c6194270002b401bb25be7e35ab56e34",
-  "name": "F1 2025 McLaren MCL39",
-  "author": "shunqi",
-  "authorUrl": "https://sketchfab.com/shunqi",
+  "uid": "710fc591067848d0b3068ae3fb160ede",
+  "name": "2025 McLaren MCL39",
+  "author": "Abu Saif",
+  "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
-  "url": "https://sketchfab.com/3d-models/c6194270002b401bb25be7e35ab56e34",
-  "flags": []
+  "url": "https://sketchfab.com/3d-models/710fc591067848d0b3068ae3fb160ede",
+  "thumb": "https://media.sketchfab.com/models/710fc591067848d0b3068ae3fb160ede/thumbnails/66fb487f7f144067ba38ab1e59c34874/58e229edcf2e4e9585be4d97188754c1.jpeg",
+  "flags": [
+   "volume-uploader:52"
+  ]
  },
  "williams-fw47": {
   "kind": "sketchfab",
@@ -2748,6 +2989,7 @@
   "authorUrl": "https://sketchfab.com/excalibur",
   "license": "view-only (embed)",
   "url": "https://sketchfab.com/3d-models/0bdb3e2a1c244e0bb4851abd3ff7e492",
+  "thumb": "https://media.sketchfab.com/models/0bdb3e2a1c244e0bb4851abd3ff7e492/thumbnails/b99e1aeb8fef4b349a66d3169c0d8198/8833bd490d4440b8bd20186d815c69bd.jpeg",
   "flags": [
    "volume-uploader:60"
   ]
@@ -2760,6 +3002,7 @@
   "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/5f029644bc2d4eaebbec88712ea46dfa",
+  "thumb": "https://media.sketchfab.com/models/5f029644bc2d4eaebbec88712ea46dfa/thumbnails/4550e70e78e54e20905ac9260178ca1e/2b1c2de616474020930747c518b4ce84.jpeg",
   "flags": [
    "volume-uploader:52"
   ]
@@ -2772,6 +3015,7 @@
   "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/418c3b3cdf9d41ea8beb15076d875a86",
+  "thumb": "https://media.sketchfab.com/models/418c3b3cdf9d41ea8beb15076d875a86/thumbnails/94665de35d604a5584e40645657751b2/afd273e4d06347d0837bdecb33f25f92.jpeg",
   "flags": [
    "dup-mesh:MattDoesBlender",
    "dup-mesh-licence-mismatch",
@@ -2786,6 +3030,7 @@
   "authorUrl": "https://sketchfab.com/abuhossain844",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e08bed7713a346f4a252c8bb67eba046",
+  "thumb": "https://media.sketchfab.com/models/e08bed7713a346f4a252c8bb67eba046/thumbnails/b3b8485f526a44c1b2e7e2b26df52d0a/5bce08ab490249be8e86c345931441c4.jpeg",
   "flags": [
    "volume-uploader:52"
   ]
@@ -2798,6 +3043,7 @@
   "authorUrl": "https://sketchfab.com/MattDoesBlender",
   "license": "CC Attribution-NonCommercial-ShareAlike",
   "url": "https://sketchfab.com/3d-models/mercedes-w16-6378045a7dbe4a22b0ea3b0b72fc9524",
+  "thumb": "https://media.sketchfab.com/models/6378045a7dbe4a22b0ea3b0b72fc9524/thumbnails/bbe154022ab94be3a258e47d211a5857/c3843da7ad7b4aaca10fa319ccfc42b8.jpeg",
   "flags": [
    "non-commercial",
    "volume-uploader:20"
@@ -2811,6 +3057,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/0a3d24a58e0549d591a5a48c22eec383",
+  "thumb": "https://media.sketchfab.com/models/0a3d24a58e0549d591a5a48c22eec383/thumbnails/4beee314b4bb49d29963cb4cece83222/e9e73b40f4874ed5b93b5446a5c15005.jpeg",
   "flags": [
    "dup-mesh:abuhossain844",
    "volume-uploader:163"
@@ -2824,6 +3071,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/32bf228264b047669b100b0f1b8769ac",
+  "thumb": "https://media.sketchfab.com/models/32bf228264b047669b100b0f1b8769ac/thumbnails/d9e454e2bd304ae78d38f65272540876/e5789976d81f478a9c0c88f619c78f7f.jpeg",
   "flags": [
    "dup-mesh:abuhossain844",
    "volume-uploader:163"
@@ -2837,6 +3085,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/e5ca6cecdc42449283f4bed27360f2a7",
+  "thumb": "https://media.sketchfab.com/models/e5ca6cecdc42449283f4bed27360f2a7/thumbnails/e0e8eed1bb4e4a78aa3970e3354539d1/3823f2871b0e4c1898a5d2aa9d0f7f02.jpeg",
   "flags": [
    "dup-mesh:abuhossain844|heynic",
    "dup-mesh-licence-mismatch",
@@ -2851,6 +3100,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/95bcd37aa7c649779efc33b90b6c023e",
+  "thumb": "https://media.sketchfab.com/models/95bcd37aa7c649779efc33b90b6c023e/thumbnails/fea0dc0ee9054420a58ca9813db97497/cbe1813e1ac0463a961f8a672786e3e6.jpeg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2863,6 +3113,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/1f41e03886724bc6acd16c92402989bc",
+  "thumb": "https://media.sketchfab.com/models/1f41e03886724bc6acd16c92402989bc/thumbnails/8b463080e9cd4716a6bff4ec16050113/202ec4d388cf4e549bd6ad650b90b9f4.jpeg",
   "flags": [
    "dup-mesh:VTX_car|Tyler_Dave|MistyOctopus4643|GreenDude.",
    "dup-mesh-licence-mismatch",
@@ -2877,6 +3128,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/96214ad5624f42a0861f77008f8d29e7",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2889,6 +3141,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/a50d1c7bc086455c9412470d93fc3fc7",
+  "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
   "flags": [
    "volume-uploader:163"
   ]
@@ -2901,6 +3154,7 @@
   "authorUrl": "https://sketchfab.com/Tyler_Dave",
   "license": "CC Attribution",
   "url": "https://sketchfab.com/3d-models/4efa51e6d64a4192a83418f1b715c671",
+  "thumb": "https://media.sketchfab.com/models/4efa51e6d64a4192a83418f1b715c671/thumbnails/6efe62cc0cc246d1bbb98d6e0dd1ee3c/dd0da3f40a4f4cabb98c253278e2a388.jpeg",
   "flags": [
    "dup-mesh:Tyler_Dave|VTX_car|MistyOctopus4643|GreenDude.",
    "dup-mesh-licence-mismatch",

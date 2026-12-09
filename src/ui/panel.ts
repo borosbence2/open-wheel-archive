@@ -40,7 +40,7 @@ function joinParts(...parts: (string | undefined)[]): string | undefined {
   return xs.length ? xs.join(' · ') : undefined;
 }
 
-export function renderPanel(root: HTMLElement, car: Car): void {
+export function renderPanel(root: HTMLElement, car: Car, shownAs?: 'glb' | 'embed'): void {
   clear(root);
   const f = car.info?.fields ?? {};
 
@@ -80,35 +80,90 @@ export function renderPanel(root: HTMLElement, car: Car): void {
   const rows = specs.filter(([, v]) => v).map(([k, v]) => h('div.spec-row', null, h('dt', null, k), h('dd', null, flat(v!))));
   if (rows.length) root.append(h('section.panel-section', null, h('h2', null, 'Specifications'), h('dl.specs', null, ...rows)));
 
-  if (f.drivers) {
+  if (car.f1db) root.append(renderSeasons(car));
+  else if (f.drivers) {
     root.append(h('section.panel-section', null, h('h2', null, 'Drivers'),
       h('div.chips', null, ...f.drivers.split(/\n|,\s(?=[A-Z])/).map((d) => d.trim()).filter(Boolean).map((d) => h('span.chip', null, d)))));
   }
 
-  root.append(renderSources(car));
+  root.append(renderSources(car, shownAs));
 }
 
-function renderSources(car: Car): HTMLElement {
+/** "1967, 1968, 1969, 1970" -> "1967–1970"; gaps stay separate. */
+function yearRanges(years: number[]): string {
+  const ys = [...new Set(years)].sort((a, b) => a - b);
+  const out: string[] = [];
+  for (let i = 0; i < ys.length; i++) {
+    let j = i;
+    while (j + 1 < ys.length && ys[j + 1] === ys[j] + 1) j++;
+    out.push(j > i ? `${ys[i]}–${ys[j]}` : `${ys[i]}`);
+    i = j;
+  }
+  return out.join(', ');
+}
+
+/** Seasons, titles and drivers from F1DB. Titles in shared seasons get an asterisk. */
+function renderSeasons(car: Car): HTMLElement {
+  const db = car.f1db!;
+  const mark = (y: number) => (db.shared.includes(y) ? `${y}*` : `${y}`);
+  const rows: Array<[string, string]> = [['Seasons', yearRanges(db.seasons)]];
+  if (db.constructorsTitles.length) rows.push(["Constructors' title", db.constructorsTitles.map(mark).join(', ')]);
+  if (db.driversTitles.length) rows.push(["Drivers' title", db.driversTitles.map((t) => `${mark(t.year)} ${t.name}`).join(', ')]);
+  if (db.entrants.length) rows.push(['Entrants', db.entrants.join(', ')]);
+  const sec = h('section.panel-section', null, h('h2', null, 'Seasons and drivers'),
+    h('dl.specs', null, ...rows.map(([k, v]) => h('div.spec-row', null, h('dt', null, k), h('dd', null, v)))),
+    h('div.chips', null, ...db.drivers.map((d) => h('span.chip', { title: d.seasons.join(', ') }, d.name, h('span.chip-years', null, ` ${yearRanges(d.seasons)}`)))),
+  );
+  const sharedTitle = db.constructorsTitles.some((y) => db.shared.includes(y)) || db.driversTitles.some((t) => db.shared.includes(t.year));
+  if (sharedTitle) {
+    sec.append(h('p.muted.footnote', null, '* The team also raced another chassis that season, so the title was not won by this car alone.'));
+  } else if (db.shared.length) {
+    sec.append(h('p.muted.footnote', null, `In ${yearRanges(db.shared)} the team also raced another chassis; some of those drivers may not have driven this one.`));
+  }
+  return sec;
+}
+
+function renderSources(car: Car, shownAs?: 'glb' | 'embed'): HTMLElement {
   const sec = h('section.panel-section.sources', null, h('h2', null, 'Sources'));
   if (car.info) {
     sec.append(h('p', null, 'Specs and record: ',
       h('a', { href: `${car.info.url}?oldid=${car.info.revid}`, target: '_blank', rel: 'noopener' }, `Wikipedia, "${car.info.title}"`),
       ' (facts from the infobox).'));
   }
-  sec.append(modelCredit(car.model));
+  if (car.f1db) {
+    sec.append(h('p', null, 'Seasons, drivers and titles: ',
+      h('a', { href: 'https://github.com/f1db/f1db', target: '_blank', rel: 'noopener' }, 'F1DB'), ', ',
+      h('a', { href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener license' }, 'CC BY 4.0'), '.'));
+  }
+  sec.append(modelCredit(car.model, shownAs));
   return sec;
 }
 
-export function modelCredit(m: ModelSource | null): HTMLElement {
+const LICENCE_URL: { [label: string]: string } = {
+  'CC Attribution': 'https://creativecommons.org/licenses/by/4.0/',
+  'CC Attribution-ShareAlike': 'https://creativecommons.org/licenses/by-sa/4.0/',
+  'CC Attribution-NoDerivs': 'https://creativecommons.org/licenses/by-nd/4.0/',
+  'CC Attribution-NonCommercial': 'https://creativecommons.org/licenses/by-nc/4.0/',
+  'CC Attribution-NonCommercial-ShareAlike': 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+  'CC Attribution-NonCommercial-NoDerivs': 'https://creativecommons.org/licenses/by-nc-nd/4.0/',
+  'CC0 Public Domain': 'https://creativecommons.org/publicdomain/zero/1.0/',
+};
+
+/** Credit line: title, author, licence (linked), changes made. CC BY asks for all four. */
+export function modelCredit(m: ModelSource | null, shownAs?: 'glb' | 'embed'): HTMLElement {
   if (!m) return h('p.muted', null, 'No 3D model found for this car yet.');
+  const licUrl = LICENCE_URL[m.license];
   const p = h('div.credit', null,
     h('p', null, '3D model: ',
       h('a', { href: m.url, target: '_blank', rel: 'noopener' }, `"${m.name}"`), ' by ',
-      h('a', { href: m.authorUrl, target: '_blank', rel: 'noopener' }, m.author),
-      `, ${m.license}.`),
+      h('a', { href: m.authorUrl, target: '_blank', rel: 'noopener' }, m.author), ', ',
+      licUrl ? h('a', { href: licUrl, target: '_blank', rel: 'noopener license' }, m.license) : m.license, '.'),
   );
+  if (shownAs === 'glb') {
+    p.append(h('p.muted', null, 'Changes: optimised for this viewer (mesh simplified where needed, textures re-encoded as WebP, stray objects removed).'));
+  }
   if (m.cleared) {
-    p.append(h('p.muted', null, `Cleared for public display: ${m.cleared}`));
+    p.append(h('p.cleared', null, `Cleared for public display: ${m.cleared}`));
     return p;
   }
   const flags = m.flags.filter((f) => !f.startsWith('dup-mesh:') || !m.flags.includes('dup-mesh-licence-mismatch'));

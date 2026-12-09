@@ -1,0 +1,47 @@
+{
+ "_comment": "Models cleared for public deployment: carId -> {uid prefix, note}. Applied by tools/apply-picks.ts only while the pick's uid still matches; it also writes the .gitignore allow-list. Criteria in research/publish-tier.json.",
+ "mercedes-w196": {
+  "uid": "bc9f149fce8d",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "mclaren-mp4-4": {
+  "uid": "bb4fe0e40ee7",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "brawn-bgp-001": {
+  "uid": "fe961100dcd1",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "lancia-d50": {
+  "uid": "454ed3d581ac",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "mclaren-m2b": {
+  "uid": "50782e6acefd",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "lotus-97t": {
+  "uid": "a7abd20ad270",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "mclaren-mp4-6": {
+  "uid": "47ead8639cc8",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "mclaren-mp4-17": {
+  "uid": "fa0e3c2d037e",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (own photogrammetry scan; no duplicate-mesh, game or re-upload signs)."
+ },
+ "alpine-a521": {
+  "uid": "6f24d7675048",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (own photogrammetry scan; no duplicate-mesh, game or re-upload signs)."
+ },
+ "alpine-a522": {
+  "uid": "9f0aa5985eb3",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ },
+ "sauber-c34": {
+  "uid": "62bc73e01582",
+  "note": "CC Attribution allows redistribution with credit; vetted 2026-12-09 (original work per the author; no duplicate-mesh, game or re-upload signs)."
+ }
+}

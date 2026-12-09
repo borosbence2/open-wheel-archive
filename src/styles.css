@@ -1,4 +1,5 @@
 :root {
+  --card-w: 148px;
   --bg: #0b0d10;
   --bg-2: #12161b;
   --line: #232a33;
@@ -7,7 +8,7 @@
   --accent: #ff6a2b;
   --warn: #f2b84b;
   --panel-w: 380px;
-  --timeline-h: 112px;
+  --timeline-h: 178px;
   --topbar-h: 52px;
   font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
   color: var(--text);
@@ -78,6 +79,32 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 .stage-controls { display: flex; gap: 8px; }
 .stage-controls button { background: #0b0d10aa; backdrop-filter: blur(6px); }
 
+/* --- viewer options panel ---------------------------------------------------------------------- */
+.view-panel {
+  position: absolute; top: 58px; right: 18px; z-index: 6; width: 300px; max-height: calc(100% - 76px); overflow-y: auto;
+  background: #0f1216ee; backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 12px; padding: 6px 14px 14px;
+  box-shadow: 0 12px 32px #0008;
+}
+.view-panel h3 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin: 12px 0 6px; font-weight: 600; }
+.seg { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { flex: 1; border: 0; border-radius: 0; padding: 6px 4px; font-size: 13px; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-checked="true"] { background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--text); }
+.view-help { font-size: 12px; color: var(--muted); margin: 6px 0 0; line-height: 1.45; }
+.checks { display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; }
+.check { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.check input { accent-color: var(--accent); }
+.view-sub { display: grid; grid-template-columns: 64px 1fr; align-items: center; gap: 4px 8px; font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+.view-sub small { grid-column: 2; font-size: 11.5px; }
+.view-sub input[type=range] { width: 100%; accent-color: var(--accent); }
+.checks .view-sub { margin: 0 0 4px 22px; }
+.view-actions { display: flex; gap: 8px; margin-top: 14px; }
+.view-actions button { flex: 1; }
+.view-sub[hidden], .view-help[hidden], .view-panel[hidden] { display: none; }
+body.flying .viewer-canvas { cursor: crosshair; }
+.stage:fullscreen { background: #000; }
+
+
 .stage-status {
   position: absolute; inset: 0; display: grid; place-items: center;
   color: var(--muted); font-size: 15px; pointer-events: none;
@@ -115,10 +142,14 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 .spec-row dt { color: var(--muted); }
 .spec-row dd { margin: 0; line-height: 1.45; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip-years { color: var(--muted); font-size: 11.5px; }
+.footnote { font-size: 12px; margin: 8px 0 0; line-height: 1.45; }
+#champions[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
 .chip { font-size: 12.5px; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); }
 .sources p { font-size: 13px; line-height: 1.5; color: #c7cfd9; margin: 0 0 8px; }
 .muted { color: var(--muted); }
 .provenance { color: var(--warn) !important; font-weight: 600; margin-bottom: 4px !important; }
+.cleared { color: #6fd39b !important; }
 .flags { margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
 
 /* --- timeline ----------------------------------------------------------------------------- */
@@ -129,9 +160,14 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 .decade-cars { display: flex; gap: 8px; flex: 1; }
 .car-card {
   position: relative; display: flex; flex-direction: column; justify-content: flex-end;
-  width: 132px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line);
+  width: var(--card-w); padding: 0 0 7px; border-radius: 10px; border: 1px solid var(--line); overflow: hidden;
   background: var(--bg-2); text-decoration: none; transition: border-color 0.15s, transform 0.15s;
 }
+.car-card-thumb {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin-bottom: 6px;
+  background: linear-gradient(135deg, #1b2027, #12161b);
+}
+.car-card-year, .car-card-name { padding: 0 9px; }
 .car-card:hover { border-color: var(--muted); transform: translateY(-1px); color: var(--text); }
 .car-card.active { border-color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
 .car-card-year { font-size: 11px; color: var(--accent); font-weight: 700; }
@@ -152,7 +188,7 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 
 /* --- narrow screens ------------------------------------------------------------------------ */
 @media (max-width: 900px) {
-  :root { --timeline-h: 96px; }
+  :root { --timeline-h: 150px; --card-w: 124px; }
   /* The document scrolls, not body: a scrolling body would also capture the sticky timeline. */
   html { overflow-y: auto; height: auto; }
   body { overflow: visible; height: auto; }

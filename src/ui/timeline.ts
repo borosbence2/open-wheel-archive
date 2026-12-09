@@ -21,6 +21,9 @@ export class Timeline {
         track.append(group);
       }
       const card = h('a.car-card', { href: `#/${car.id}`, 'data-id': car.id, title: car.name },
+        car.model?.thumb
+          ? h('img.car-card-thumb', { src: car.model.thumb, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' })
+          : h('span.car-card-thumb'),
         h('span.car-card-year', null, car.year),
         h('span.car-card-name', null, car.name.replace(/\s*".*"$/, '')),
         h('span.car-card-model', { 'data-kind': car.model?.kind ?? 'none' }),
@@ -38,11 +41,11 @@ export class Timeline {
   }
 
   /** Show only cars whose name, team or year contains every word of the query. Returns the matches. */
-  filter(query: string): string[] {
+  filter(query: string, only?: Set<string>): string[] {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
     const shown: string[] = [];
     for (const [id, card] of this.cards) {
-      const ok = words.every((w) => this.haystack.get(id)!.includes(w));
+      const ok = (!only || only.has(id)) && words.every((w) => this.haystack.get(id)!.includes(w));
       card.hidden = !ok;
       if (ok) shown.push(id);
     }
