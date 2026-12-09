@@ -22,6 +22,8 @@ export interface InfoboxEntry {
   revid: number;
   fields: { [key: string]: string };
   parsed: ParsedSpecs;
+  /** Citations from the article's references. */
+  refs?: Citation[];
 }
 
 /** Orientation/scale fix-ups for a downloaded model, applied after auto-fit (see viewer/fit.ts). */
@@ -67,3 +69,34 @@ export interface F1dbCar {
   constructorsTitles: number[];
   driversTitles: Array<{ year: number; name: string }>;
 }
+
+/** A freely licensed photo from Wikimedia Commons, with what its licence asks us to show. */
+export interface Photo {
+  file: string;
+  /** Commons file page (the source link). */
+  page: string;
+  /** ~960 px thumbnail on upload.wikimedia.org. */
+  src: string;
+  width: number;
+  height: number;
+  author: string;
+  licence: string;
+  licenceUrl?: string;
+  caption?: string;
+}
+
+/** Wikidata / Commons links and photos per car (src/data/media.json, from tools/fetch-media.ts). */
+export interface CarMedia {
+  qid?: string;
+  commonsCategory?: string;
+  photos: Photo[];
+}
+
+/** One citation from the Wikipedia article's references. */
+export interface Citation {
+  title: string;
+  url?: string;
+  source?: string;
+  date?: string;
+}
+

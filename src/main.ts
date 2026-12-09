@@ -111,7 +111,7 @@ function openCredits(): void {
   const body = dlg.querySelector('.credits-body')!;
   clear(body);
   body.append(
-    h('p', null, 'Specs and records are facts from Wikipedia infoboxes (each car links its article revision). Seasons, drivers and titles come from F1DB (CC BY 4.0). Descriptions are original or generated from those facts. ',
+    h('p', null, 'Specs and records are facts from Wikipedia infoboxes (each car links its article revision). Seasons, drivers and titles come from F1DB (CC BY 4.0). Photos are freely licensed files from Wikimedia Commons, credited with author and licence where they appear. Descriptions are original or generated from those facts. ',
       'Team, sponsor and championship names and marks belong to their owners; this is a non-commercial fan project with no affiliation.'),
     ...CARS.filter((c) => c.model).map((c) => h('div.credits-car', null, h('h3', null, `${c.name} (${c.year})`), modelCredit(c.model, builtCars.has(c.id) ? 'glb' : 'embed'))),
   );

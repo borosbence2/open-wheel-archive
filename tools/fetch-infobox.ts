@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ROSTER } from '../src/data/roster.ts';
-import type { InfoboxEntry, ParsedSpecs } from '../src/data/types.ts';
+import type { Citation, InfoboxEntry, ParsedSpecs } from '../src/data/types.ts';
 
 const API = 'https://en.wikipedia.org/w/api.php';
 const UA = 'f1-viewer-infobox/0.1';
@@ -139,16 +139,48 @@ function parse(f: { [k: string]: string }): ParsedSpecs {
 
 /** GET a MediaWiki API URL as JSON, backing off when Wikipedia rate-limits us. */
 export async function wikiGet(url: string): Promise<any> {
-  for (let attempt = 1; attempt <= 6; attempt++) {
+  for (let attempt = 1; attempt <= 8; attempt++) {
     const res = await fetch(url, { headers: { 'User-Agent': UA } });
     const text = await res.text();
     if (res.ok && text.startsWith('{')) return JSON.parse(text);
-    await new Promise((r) => setTimeout(r, 5000 * attempt)); // 429 or "too many requests" page
+    // 429 / "too many requests": honour Retry-After, else back off hard (Wikimedia limits per IP).
+    const retry = Number(res.headers.get('retry-after')) || 30 * attempt;
+    process.stderr.write(`  wiki ${res.status}: waiting ${retry}s (attempt ${attempt})\n`);
+    await new Promise((r) => setTimeout(r, retry * 1000));
   }
   throw new Error(`gave up after retries: ${url.slice(0, 120)}`);
 }
 
 /** Parse one page's wikitext into an InfoboxEntry, or null when it has no racing-car infobox. */
+/**
+ * Citations from the article's {{cite web|news|book|journal|magazine|...}} templates: the sources
+ * Wikipedia editors used. Bibliographic facts (title, publisher, date, link), at most 15.
+ */
+function extractCitations(text: string): Citation[] {
+  const out: Citation[] = [];
+  const seen = new Set<string>();
+  const re = /\{\{\s*cite\s+(web|news|book|journal|magazine|press release|report|av media|encyclopedia)\b/gi;
+  for (let m = re.exec(text); m && out.length < 15; m = re.exec(text)) {
+    const end = closeBraces(text, m.index);
+    const params: { [k: string]: string } = {};
+    for (const part of splitTop(text.slice(m.index + 2, end - 2)).slice(1)) {
+      const eq = part.indexOf('=');
+      if (eq > 0) params[part.slice(0, eq).trim().toLowerCase()] = part.slice(eq + 1).trim();
+    }
+    re.lastIndex = end;
+    const title = renderText(params.title ?? '').replace(/\n/g, ' ');
+    if (!title) continue;
+    const url = (params.url || params['archive-url'] || '').trim();
+    const key = (url || title).toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const source = renderText(params.website || params.work || params.publisher || params.newspaper || params.magazine || params.journal || '').replace(/\n/g, ' ');
+    const date = renderText(params.date || params.year || '').replace(/\n/g, ' ');
+    out.push({ title, ...(/^https?:\/\//.test(url) ? { url } : {}), ...(source ? { source } : {}), ...(date ? { date } : {}) });
+  }
+  return out;
+}
+
 function toEntry(page: any): InfoboxEntry | null {
   const text: string | undefined = page?.revisions?.[0]?.slots?.main?.content;
   if (!text) return null;
@@ -170,6 +202,7 @@ function toEntry(page: any): InfoboxEntry | null {
     revid: page.revisions[0].revid,
     fields,
     parsed: parse(fields),
+    refs: extractCitations(text),
   };
 }
 

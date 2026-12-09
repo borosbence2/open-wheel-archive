@@ -2,6 +2,9 @@
 import type { Car } from '../data/cars.ts';
 import type { ModelSource } from '../data/types.ts';
 import { h, clear } from './dom.ts';
+import { Lightbox, renderGallery, renderHero, renderLinks, renderReferences } from './media.ts';
+
+let lightbox: Lightbox | null = null;
 
 const FLAG_TEXT: { [prefix: string]: string } = {
   'dup-mesh-licence-mismatch': 'Same mesh uploaded elsewhere under a different licence',
@@ -51,6 +54,12 @@ export function renderPanel(root: HTMLElement, car: Car, shownAs?: 'glb' | 'embe
       h('p.panel-blurb', null, car.blurb),
     ),
   );
+  const openPhoto = (i: number) => {
+    lightbox ??= new Lightbox();
+    lightbox.open(car.media?.photos ?? [], i);
+  };
+  const hero = renderHero(car, openPhoto);
+  if (hero) root.append(hero);
 
   const tiles: Array<[string, string | undefined]> = [
     ['Races', f.races], ['Wins', f.wins], ['Poles', f.poles], ['Fastest laps', f.fastest_laps],
@@ -80,12 +89,16 @@ export function renderPanel(root: HTMLElement, car: Car, shownAs?: 'glb' | 'embe
   const rows = specs.filter(([, v]) => v).map(([k, v]) => h('div.spec-row', null, h('dt', null, k), h('dd', null, flat(v!))));
   if (rows.length) root.append(h('section.panel-section', null, h('h2', null, 'Specifications'), h('dl.specs', null, ...rows)));
 
+  const gallery = renderGallery(car, openPhoto);
+  if (gallery) root.append(gallery);
   if (car.f1db) root.append(renderSeasons(car));
   else if (f.drivers) {
     root.append(h('section.panel-section', null, h('h2', null, 'Drivers'),
       h('div.chips', null, ...f.drivers.split(/\n|,\s(?=[A-Z])/).map((d) => d.trim()).filter(Boolean).map((d) => h('span.chip', null, d)))));
   }
 
+  const refs = renderReferences(car);
+  if (refs) root.append(refs);
   root.append(renderSources(car, shownAs));
 }
 
@@ -124,7 +137,7 @@ function renderSeasons(car: Car): HTMLElement {
 }
 
 function renderSources(car: Car, shownAs?: 'glb' | 'embed'): HTMLElement {
-  const sec = h('section.panel-section.sources', null, h('h2', null, 'Sources'));
+  const sec = h('section.panel-section.sources', null, h('h2', null, 'Sources and links'), renderLinks(car));
   if (car.info) {
     sec.append(h('p', null, 'Specs and record: ',
       h('a', { href: `${car.info.url}?oldid=${car.info.revid}`, target: '_blank', rel: 'noopener' }, `Wikipedia, "${car.info.title}"`),

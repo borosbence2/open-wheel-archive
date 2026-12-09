@@ -45,6 +45,7 @@ node tools/match-cars.ts                                 # models ↔ cars, rank
 node tools/extend-roster.ts                              # review.json decisions → src/data/roster-extra.json + picks
 npm run cardata && node tools/apply-picks.ts && npm run download && npm run assets
 node tools/f1db.ts                                       # seasons, drivers, titles per car from F1DB (raw/f1db/f1db.json)
+node tools/fetch-media.ts                                # Commons photos + licences, Wikidata links (slow, resumable)
 ```
 
 Curated cars live in `src/data/roster.ts` with hand-written blurbs; generated ones in
@@ -82,5 +83,8 @@ screenshot and fullscreen. Settings persist in the browser. Embedded cars use Sk
   catalogue's provenance flags, such as an identical mesh under another account or a game-rip
   keyword. **No model here has had its provenance verified** (see RESEARCH.md §1.1). Check each
   one before any public deployment. Liveries are shown as raced, tobacco sponsors included.
+- Photos are freely licensed files from Wikimedia Commons (non-free images never pass), shown with
+  author, linked licence and a link to the file page. References are the citations of each car's
+  Wikipedia article.
 - Specs and records are facts from Wikipedia infoboxes; seasons, drivers and titles come from
   [F1DB](https://github.com/f1db/f1db) (CC BY 4.0); descriptions are original or generated from those facts.
